@@ -83,6 +83,8 @@ td.nr{font-weight:700;white-space:nowrap}
 .chip:hover{border-color:var(--ink)}
 .links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
 .links li{border:1px solid var(--line);border-radius:10px;padding:14px 16px}.links a{font-weight:700}.links span{display:block;font-size:14px;color:var(--ink3);margin-top:4px}
+.tablewin{max-height:min(560px,70vh);overflow:auto;margin-top:8px}
+.tablewin th{z-index:1;box-shadow:0 1px 0 var(--line);white-space:nowrap}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 32px;font-size:14px;color:var(--ink2)}
 @media (max-width:640px){h1{font-size:30px}.goals{grid-template-columns:repeat(6,minmax(0,1fr))}}
 </style>
@@ -145,7 +147,8 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 
 <h2 id="tabell" style="margin-top:56px">Tabell</h2>
 <p style="margin:0;font-size:15px;color:#333;max-width:760px">Tabellen følger filtrene og målvalget over. Klikk på en rad for å se detaljene.</p>
-<div class="tablebox"><table><thead><tr><th scope="col">Nr.</th><th scope="col">Indikator</th><th scope="col">Type</th><th scope="col">Publisering</th><th scope="col">FN-revisjonen 2025</th><th scope="col">Produsent</th></tr></thead><tbody id="tbody"></tbody></table></div>
+<p class="shown" id="tcount" style="margin:12px 0 0"></p>
+<div class="tablebox tablewin" tabindex="0" role="region" aria-labelledby="tabell"><table><thead><tr><th scope="col">Nr.</th><th scope="col">Indikator</th><th scope="col">Type</th><th scope="col">Publisering</th><th scope="col">FN-revisjonen 2025</th><th scope="col">Produsent</th></tr></thead><tbody id="tbody"></tbody></table></div>
 
 
 <section class="sec" id="nivaer" aria-labelledby="h-nivaer">
@@ -323,6 +326,7 @@ function renderDetail(){
 }
 function renderTable(){
  const rows=sorted(IND.filter(i=>match(i)&&(S.goal==null||i.mal===S.goal+1))).sort((a,b)=>a.mal-b.mal);
+ $('tcount').textContent=`${rows.length} rader. Rull i tabellen for å se alle.`;
  $('tbody').innerHTML=rows.map(i=>`<tr data-k="${i.k}"${S.sel===i.k?' style="background:#eef3fa"':''}><td class="nr">${esc(i.id||'–')}</td><td>${esc(i.navn||i.navn_en||'')}</td><td>${esc(TY[i.type])}</td><td>${esc(ST[i.status])}</td><td>${esc(FNS[i.fn_samsvar]||'–')}</td><td>${esc(i.produsent||'–')}</td></tr>`).join('');
 }
 $('tbody').addEventListener('click',e=>{const r=e.target.closest('tr');if(r){const i=IND[+r.dataset.k];S.goal=i.mal-1;S.sel=i.k;render();$('oversikt').scrollIntoView({behavior:'smooth'})}});
