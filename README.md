@@ -10,7 +10,8 @@ Indikatorer, status og veiledning for SSBs arbeid med indikatorer til FNs bærek
 | --- | --- |
 | `status/` | Statusside med metainformasjon om indikatorene: publisering, metadata, FN-samsvar etter revisjonen i 2025, kvalitetsklasse og produsent |
 | `data/` | Indikatorlisten som CSV og JSON, én rad per indikator |
-| `scripts/` | Skript som lager datafilene og statussiden fra arbeidsboka |
+| `oppdater/` | Side som lager datafilene fra arbeidsboka, direkte i nettleseren |
+| `scripts/` | Samme rensing som Python-skript, for kjøring i terminal |
 | `veileder/` | Kommer |
 
 Statussiden viser **ikke** hvordan Norge ligger an med målene. Regjeringens vurdering står i [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/).
@@ -39,22 +40,20 @@ Kontaktpersoner, saksnumre, interne lenker og arbeidsnotater er tatt ut og skal 
 
 ## Oppdatere
 
-Kjør fra rotmappen i repoet. Første gang må `openpyxl` installeres:
+Statussiden henter dataene fra `data/indikatorer.json`. Å oppdatere den er derfor bare å bytte ut de to filene i `data/`.
 
-```
-pip install -r scripts/requirements.txt
-```
+1. Åpne **oppdater/** på GitHub Pages-adressen og slipp inn arbeidsboka. Filen leses i nettleseren og lastes ikke opp noe sted.
+2. Kontroller oppsummeringen og listen over endringer fra dagens data.
+3. Last ned `indikatorer.json` og `indikatorer.csv`.
+4. Last dem opp til `data/` på github.com (Add file → Upload files) og velg Commit changes.
 
-Deretter, hver gang arbeidsboka er oppdatert:
+Statussiden viser de nye tallene etter et par minutter.
 
-```
-python3 scripts/lag_indikatordata.py <arbeidsbok.xlsx> data 10.12.2026
-python3 scripts/bygg_status.py
-```
+Alternativt, i terminal: `pip install -r scripts/requirements.txt`, deretter `python3 scripts/lag_indikatordata.py <arbeidsbok.xlsx> data <dd.mm.åååå>`. Python-skriptet og `oppdater/rens.js` gir identiske filer.
 
-Det første skriptet leser fanen Vurdering og skriver `data/indikatorer.csv` og `data/indikatorer.json`. Datoen er datoen på arbeidsboka; utelates den, brukes dagens dato. Det andre skriptet setter dataene inn i `scripts/status_mal.html` og skriver `status/index.html`. Endringer i statussiden gjøres i malen, ikke i `status/index.html`.
+Begge forutsetter at fanen Vurdering har samme kolonneoppsett som arbeidsboka fra 10.12.2026. Arbeidsboka skal ikke legges i repoet. `.gitignore` stopper Excel-filer.
 
-Arbeidsboka skal ikke legges i repoet, fordi den inneholder kontaktpersoner og interne lenker.
+Statussiden må åpnes via GitHub Pages eller en lokal webserver (`python3 -m http.server`). Åpnet direkte som fil får den ikke hentet dataene.
 
 ## Kilder
 
