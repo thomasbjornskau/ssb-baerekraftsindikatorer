@@ -1,0 +1,92 @@
+/* Metadata i SSB – farger og layout fra konseptfigurene */
+:root {
+  --md-primary-fg-color: #274246;
+  --md-primary-fg-color--light: #3d5c60;
+  --md-primary-fg-color--dark: #1b2f32;
+  --md-accent-fg-color: #00824d;
+  --ssb-gronn1: #ecfeed;
+  --ssb-gronn2: #b6e8b8;
+  --ssb-mork1: #f0f8f9;
+  --ssb-mork2: #c3dcdc;
+  --ssb-gra: #5e787a;
+  --ssb-lilla: #4b2fb0;
+  --ssb-rod: #dc3400;
+}
+.md-grid { max-width: 1440px; }
+
+/* Brødtekst smal, figurer, tabeller og skjema i full bredde */
+.md-typeset > p, .md-typeset > ul, .md-typeset > ol, .md-typeset > h1,
+.md-typeset > h2, .md-typeset > h3, .md-typeset > blockquote,
+.md-typeset > .admonition, .md-typeset > details { max-width: 46rem; }
+
+.md-typeset .ingress { font-size: 1.15em; line-height: 1.55; color: var(--md-default-fg-color); }
+.md-typeset .kapittel-meta { color: var(--ssb-gra); font-size: .85em; margin-top: -.6em; }
+
+/* Figurer */
+.md-typeset figure.figur { margin: 1.6em 0; max-width: 100%; display: block; }
+.md-typeset figure.figur img, .figurkort img {
+  width: 100%; height: auto; background: #fff; border: 1px solid var(--ssb-mork2); border-radius: 2px;
+}
+.md-typeset figure.figur figcaption { font-size: .8em; color: var(--ssb-gra); text-align: left; max-width: none; margin-top: .4em; }
+.figurkort { margin: 0 0 2em; }
+.figurkort p { max-width: 60rem; }
+
+/* Merking av kvalitetssikringspunkter */
+.md-typeset .ks {
+  background: #f3f5f5; border: 1px dashed #b9c5c6; border-radius: 2px;
+  padding: 0 .35em; font-size: .85em; color: var(--ssb-gra);
+}
+
+/* Innspillsskjema */
+.md-typeset section.innspill {
+  background: var(--ssb-mork1); border-top: 5px solid var(--md-accent-fg-color);
+  padding: 1.2em 1.4em 1.4em; margin: 1em 0 2em; max-width: 60rem; color: #274246;
+}
+.md-typeset section.innspill h3 { margin: 1.2em 0 .6em; font-size: 1em; }
+.md-typeset .innspill-ingress { margin-top: 0; }
+.md-typeset fieldset.ks-punkt {
+  border: 1px solid var(--ssb-mork2); background: #fff; border-radius: 2px;
+  padding: .7em .9em .8em; margin: 0 0 .8em;
+}
+.md-typeset fieldset.ks-punkt legend { font-weight: 600; padding: 0 .3em; font-size: .9em; line-height: 1.4; }
+.md-typeset .valg { display: flex; flex-wrap: wrap; gap: .3em 1.2em; margin: .3em 0 .5em; font-size: .85em; }
+.md-typeset .valg label { display: inline-flex; align-items: center; gap: .35em; cursor: pointer; }
+.md-typeset section.innspill textarea,
+.md-typeset section.innspill input[type=text],
+.md-typeset section.innspill select {
+  width: 100%; box-sizing: border-box; font: inherit; font-size: .85em; color: #274246;
+  border: 1px solid #b9c5c6; border-radius: 2px; padding: .45em .55em; background: #fff;
+}
+.md-typeset section.innspill textarea:focus,
+.md-typeset section.innspill input:focus,
+.md-typeset section.innspill select:focus { outline: 2px solid var(--md-accent-fg-color); outline-offset: 0; }
+.md-typeset label.felt { display: block; font-size: .85em; font-weight: 600; margin: 0 0 .9em; }
+.md-typeset label.felt textarea, .md-typeset label.felt input, .md-typeset label.felt select { margin-top: .3em; font-weight: 400; }
+
+.md-typeset .knapper { display: flex; flex-wrap: wrap; gap: .5em; margin-top: 1em; }
+.md-typeset .knapper button, .md-typeset .knapp-fil {
+  font: inherit; font-size: .8em; padding: .5em .9em; cursor: pointer; border-radius: 2px;
+  border: 1px solid #274246; background: #fff; color: #274246;
+}
+.md-typeset .knapper button:hover, .md-typeset .knapp-fil:hover { background: var(--ssb-mork1); }
+.md-typeset .knapper button.primaer { background: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); color: #fff; }
+.md-typeset .knapper button.primaer:hover { background: #006b3f; }
+.md-typeset .knapper button.fare { border-color: var(--ssb-rod); color: var(--ssb-rod); margin-left: auto; }
+.md-typeset .knapper button[hidden] { display: none; }
+.md-typeset .knapp-fil input { display: none; }
+.md-typeset .status, .md-typeset .status-alle { font-size: .8em; color: var(--ssb-gra); min-height: 1.3em; margin: .6em 0 0; }
+
+.md-typeset table.innspill-oversikt td.teller { color: var(--ssb-gra); }
+
+[data-md-color-scheme="slate"] .md-typeset section.innspill { background: #1f2b2d; color: var(--md-default-fg-color); }
+[data-md-color-scheme="slate"] .md-typeset fieldset.ks-punkt { background: #263437; }
+
+@media (max-width: 600px) {
+  .md-typeset section.innspill { padding: 1em .9em; }
+  .md-typeset .knapper button.fare { margin-left: 0; }
+}
+
+@media print {
+  .md-header, .md-sidebar, .md-footer, .knapper, .md-top { display: none !important; }
+  .md-typeset section.innspill { break-inside: avoid; }
+}

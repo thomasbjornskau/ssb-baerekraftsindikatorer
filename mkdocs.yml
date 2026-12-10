@@ -1,0 +1,75 @@
+site_name: Bærekraftsindikatorene
+site_description: Veileder og status for SSBs indikatorer til FNs bærekraftsmål
+use_directory_urls: false
+copyright: Utkast til kvalitetssikring · Statistisk sentralbyrå
+
+theme:
+  name: material
+  language: nb
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Mørk visning
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Lys visning
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - toc.integrate
+    - search.highlight
+
+plugins:
+  - search:
+      lang: ["no"]
+
+extra_css:
+  - css/ssb.css
+extra_javascript:
+  - js/innspill-config.js
+  - js/innspill-sporsmal.js
+  - js/innspill.js
+
+markdown_extensions:
+  - tables
+  - footnotes
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.magiclink
+  - toc:
+      permalink: true
+
+nav:
+  - Forside: index.md
+  - "Fra 17 mål til én prikk": kapittel-0.md
+  - Veilederen:
+      - "1 Landskapet": kapittel-1.md
+      - "2 Indikatortypene": kapittel-2.md
+      - "3 Nummerering og FN-revisjoner": kapittel-3.md
+      - "4 Minstekrav til metadata": kapittel-4.md
+      - "5 Vurdere en indikator": kapittel-5.md
+      - "6 Prosess for endringer": kapittel-6.md
+      - "7 Presentasjon på ssb.no": kapittel-7.md
+      - "8 Koblinger til andre rammeverk og politikk": kapittel-8.md
+  - Vedlegg:
+      - "A Arbeidsboka": tillegg-a.md
+      - "B Slik er grunnlaget laget": tillegg-b.md
+      - "C Kvalitetskontroll og forbehold": tillegg-c.md
+      - "D Begreper": tillegg-d.md
+  - Status: status/index.html
+  - Oppdater data: oppdater/index.html
+  - Figurer: figurer.md
+  - Gi innspill: innspill.md
+  - Kilder: kilder.md

@@ -1,3 +1,5 @@
 # Arbeidsboka inneholder kontaktpersoner og interne lenker
 *.xlsx
 *.xls
+site/
+__pycache__/

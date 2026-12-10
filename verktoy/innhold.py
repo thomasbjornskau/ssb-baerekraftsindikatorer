@@ -1,0 +1,361 @@
+"""Innholdet i nettstedet: tekst per kapittel, figurer og kvalitetssikringspunkter.
+
+{{FIG:kode}} settes inn som figur. <span class="ks"> markerer det som må kvalitetssikres.
+Skjemanøklene bygger på nr og rekkefølgen i ks. Legg nye ks-punkter til nederst.
+"""
+
+UNDER_ARBEID = '''!!! info "Under arbeid"
+    Kapittelet er ikke skrevet ferdig. Punktene under viser hva det skal dekke. Innspill er velkomne allerede nå.
+'''
+
+KAPITLER = [
+# ------------------------------------------------------------------ 0
+dict(nr="0", fil="kapittel-0.md", tittel="Fra 17 mål til én prikk", lag="Fortelling",
+     sporsmal="Hva er bærekraftsindikatorene, og hvorfor er det SSB som lager dem?",
+     figurer=["B1"],
+     tekst=r"""
+### Et løfte
+
+I september 2015 ble FNs medlemsland enige om Agenda 2030: 17 mål for en bærekraftig utvikling, fra å utrydde fattigdom til å samarbeide om å nå målene. Under de 17 målene ligger 169 delmål.
+
+Mål 1 er å utrydde fattigdom. Delmål 1.2 er mer konkret: innen 2030 skal andelen som lever i fattigdom, slik hvert land definerer den, minst halveres.
+
+Et løfte er ikke et tall. For å vite om vi kommer nærmere, må noen måle.
+
+### Fra mål til måling
+
+I 2017 vedtok FN en liste med globale indikatorer. Hvert delmål fikk én eller flere. Delmål 1.2 fikk to. Den ene, 1.2.2, måler andelen menn, kvinner og barn som lever i fattigdom etter nasjonale definisjoner.
+
+Listen er felles for hele verden. Etter revisjonen i 2025 har den 234 unike indikatorer.
+
+{{FIG:B1}}
+
+En felles liste gjør land sammenlignbare. Men den er laget for alle land samtidig og passer ikke alltid norske forhold. Noen indikatorer er ikke relevante her. Andre sier lite om det som faktisk er utfordringen i Norge.
+
+### Norge lager sin egen versjon
+
+I stortingsmeldingen *Mål med mening* (Meld. St. 40 (2020–2021)) foreslo regjeringen norske målepunkter for delmålene. SSB lager indikatorene.
+
+Noen er norske varianter av de globale. 1.2.2 finnes i en norsk versjon som måler andelen personer i husholdninger med vedvarende lavinntekt. Andre er helt egne og får bokstav i stedet for løpenummer. 1.2.a er andelen innvandrere i husholdninger med vedvarende lavinntekt.
+
+Slik får ett delmål flere lag av indikatorer: den globale, den norske varianten og de nasjonale. Alle bærer delmålets nummer, så de kan følges på tvers av FN, ssb.no og status.
+
+### Hvem gjør hva
+
+SSB lager tallene. Det er ikke SSB som avgjør om Norge når målene. Den vurderingen gjør regjeringen, i stortingsmeldinger og i en årlig rapport til statsbudsjettet. Departementene rapporterer på sine områder. Hvilke indikatorer som legges til eller fjernes, avgjør en arbeidsgruppe.
+
+Skillet er viktig. En indikator er en måling. Om målingen viser nok framgang, er et politisk spørsmål.
+
+<span class="ks">KS: Arbeidsgruppens mandat og sammensetning beskrives i kapittel 1 når det er avklart.</span>
+
+### Tallet reiser
+
+Når indikatoren er laget, reiser tallet videre. Det publiseres i Statistikkbanken og vises på ssb.no under bærekraftsmålene. Det går inn i statistikkvedlegget til Norges frivillige rapport til FN, som sist kom i 2026. Derfra kan det havne i FNs globale database, side om side med tall fra andre land.
+
+Ett tall, mange mottakere. Derfor må det være ett tall, med én definisjon, uansett hvor det dukker opp.
+
+### Listen endrer seg
+
+Listen står ikke stille. FN gjennomgår den grundig hvert femte år. Etter revisjonen i 2025 må 35 av de globale indikatorene i SSBs liste følges opp: noen har fått ny ordlyd, noen er revidert, tre er erstattet, og fire nye mangler.
+
+På norsk side er 236 indikatorer som ble foreslått i Meld. St. 40, ennå ikke laget. For mange av dem finnes det ikke data, metode eller et målbart begrep.
+
+### Én prikk
+
+Alt dette samles i [status](status/index.html). Hjulet har 17 felt, ett per mål. Hver prikk er én indikator: de globale i den indre ringen, de nasjonale i den ytre. Formen på prikken viser hvor langt indikatoren har kommet: publisert med metadata, publisert uten, eller ikke publisert. 1.2.2 er en av prikkene.
+
+Statusen sier ikke om Norge ligger godt an. Den sier hvor godt vi måler.
+
+### Slik leser du videre
+
+Veilederen er skrevet for dem som lager, vurderer og endrer indikatorene. Kapitlene kan leses hver for seg:
+
+1. **[Landskapet](kapittel-1.md).** Hvem eier listen, tallet og vurderingen.
+2. **[Indikatortypene](kapittel-2.md).** Global, nasjonal variant, nasjonal, forslag og de andre radene i listen.
+3. **[Nummerering og FN-revisjoner](kapittel-3.md).** Hvordan en indikator får nummeret sitt, og hva vi gjør når FN endrer listen.
+4. **[Minstekrav til metadata](kapittel-4.md).** Hva som må være på plass før en indikator publiseres.
+5. **[Vurdere en indikator](kapittel-5.md).** Hvor brukbar er den? Taksonomien og kvalitetsklassene.
+6. **[Prosess for endringer](kapittel-6.md).** Hvordan en ny indikator kommer inn i listen, og en gammel går ut.
+7. **[Presentasjon på ssb.no](kapittel-7.md).** Hvordan en indikator vises for publikum.
+8. **[Koblinger til andre rammeverk og politikk](kapittel-8.md).** Hvor indikatorene møter EU, naturavtalen og norsk politikk.
+""",
+     ks=["Er 1.2.2 et godt eksempel, og stemmer beskrivelsen av den globale indikatoren, den norske varianten og 1.2.a?",
+         "Er det riktig at en arbeidsgruppe avgjør hvilke indikatorer som legges til eller fjernes?",
+         "Stemmer beskrivelsen av hvor tallet går: Statistikkbanken, ssb.no, statistikkvedlegget til VNR og FNs globale database? Leverer SSB direkte til FNs database?",
+         "Er det dekkende å si at det for mange av de 236 forslagene mangler data, metode eller et målbart begrep?"]),
+# ------------------------------------------------------------------ 1
+dict(nr="1", fil="kapittel-1.md", tittel="Landskapet", lag="Veileder",
+     sporsmal="Hvem eier listen, tallet og vurderingen?",
+     figurer=[],
+     tekst=UNDER_ARBEID + r"""
+Bærekraftsmålene måles på tre nivåer, og hvert har sin egen eier. Det viktigste skillet for SSB er mellom å levere indikatorer og å vurdere måloppnåelse.
+
+**Dette kommer:**
+
+- Globalt: FNs statistikkommisjon og IAEG-SDGs forvalter listen, nummereringen og tier-klassifiseringen.
+- Europa: Eurostats indikatorsett for EU og CES-veikartet for statistikkbyråene.
+- Nasjonalt: regjeringen vurderer måloppnåelse, departementene rapporterer, SSB lager indikatorene, arbeidsgruppen vedtar endringer.
+- Lokalt: KS og kommunene, og taksonomien SSB utviklet for KS.
+- Figur: Hvem gjør hva (tegnes når arbeidsgruppens rolle er avklart).
+
+Regjeringens vurdering av måloppnåelse står i [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/). Den er ikke en del av denne veilederen.
+""",
+     ks=["Hvem er med i arbeidsgruppen for bærekraftsindikatorer, og hva er mandatet?",
+         "Er rollefordelingen mellom regjeringen, departementene og SSB riktig beskrevet?"]),
+# ------------------------------------------------------------------ 2
+dict(nr="2", fil="kapittel-2.md", tittel="Indikatortypene", lag="Veileder",
+     sporsmal="Hva slags indikatorer har vi?",
+     figurer=[],
+     tekst=UNDER_ARBEID + r"""
+Indikatorlisten har 748 rader, men bare 499 av dem er indikatorer som vises i status. Resten er forslag som ikke er laget, og henvisninger til andre rader.
+
+| Type | Eksempel | Betyr | Antall |
+| --- | --- | --- | --- |
+| Global | 1.2.2 | Indikator fra FNs liste | 251 |
+| Global, tematisk | 4.3.2 | Tilleggsindikator fra UNESCO som Norge rapporterer | 2 |
+| Nasjonal variant | 1.2.2 | Norsk versjon av en global indikator, med samme nummer | 87 |
+| Nasjonal | 1.2.a | Egen norsk indikator for delmålet, fra målepunktene i Meld. St. 40 | 159 |
+| Forslag, ikke laget | – | Foreslått i Meld. St. 40, men ikke laget | 236 |
+| Henvisning | – | Peker til en indikator under et annet delmål | 13 |
+
+Tallene er fra arbeidsboka per 10.12.2026. De globale radene er 251, mens FN teller 234 unike indikatorer, fordi noen indikatorer står under flere delmål.
+
+**Dette kommer:** når hver type brukes, hvordan en nasjonal variant skiller seg fra en nasjonal indikator, og figuren «Seks typer rader».
+""",
+     ks=["Er skillet mellom nasjonal variant og nasjonal indikator riktig beskrevet?",
+         "Bør henvisningene vises i status, eller er det riktig å holde dem utenfor?"]),
+# ------------------------------------------------------------------ 3
+dict(nr="3", fil="kapittel-3.md", tittel="Nummerering og FN-revisjoner", lag="Veileder",
+     sporsmal="Hvordan får en indikator nummeret sitt, og hva gjør vi når FN endrer listen?",
+     figurer=[],
+     tekst=UNDER_ARBEID + r"""
+Alle indikatorer har FNs nummer: mål, delmål og løpenummer, som 1.2.2. Nasjonale indikatorer får bokstav i stedet for løpenummer, som 1.2.a. Nasjonale varianter har samme nummer som den globale indikatoren de bygger på.
+
+### Når FN endrer listen
+
+FN gjennomgår listen grundig hvert femte år og justerer den årlig. Ved revisjonen i 2025 ble SSBs liste sammenlignet tekst for tekst med gjeldende FN-liste. Utfallene, og hva hvert av dem krever:
+
+| Utfall | Antall i 2025 | Hva vi gjør |
+| --- | --- | --- |
+| Uendret | 216 | Ingenting |
+| Endret ordlyd | 19 | Oppdaterer navnet i listen og på ssb.no |
+| Revidert | 9 | Kontrollerer definisjon og beregning mot FNs metadata |
+| Erstattet med ny indikator med samme nummer | 3 | Behandler den som ny indikator. Opplysningene om den gamle gjelder ikke |
+| Ny, mangler i listen | 4 | Vurderer om den kan lages, og legger den inn i listen |
+
+<span class="ks">KS: Handlingene i høyre kolonne er et forslag og må vedtas av arbeidsgruppen.</span>
+
+**Dette kommer:** regler for nummerering av nye nasjonale indikatorer, hva som skjer med et nummer når en indikator fjernes, og figuren «Når FN endrer listen».
+""",
+     ks=["Er handlingene per utfall riktige, og hvem har ansvaret for hver av dem?",
+         "Finnes det en regel for hvilken bokstav en ny nasjonal indikator får, og om bokstaver gjenbrukes?"]),
+# ------------------------------------------------------------------ 4
+dict(nr="4", fil="kapittel-4.md", tittel="Minstekrav til metadata", lag="Veileder",
+     sporsmal="Hva må være på plass før en indikator publiseres?",
+     figurer=[],
+     tekst=UNDER_ARBEID + r"""
+Minstekravet skal bygge på FNs metadatastruktur for SDG-indikatorer (SDG-MSD) og feltene som allerede finnes i indikatorlisten og på ssb.no.
+
+**Dette kommer:**
+
+- Feltene som kreves: definisjon, enhet, geografisk nivå, kilde og produsent, tabell i Statistikkbanken, tidsserie, kobling til delmål, faglig eier og sist oppdatert.
+- Hvordan feltene henger sammen med SDG-MSD.
+- Hvordan status viser at metadata mangler.
+""",
+     ks=["Hvem eier minstekravet til metadata, SSB eller arbeidsgruppen?",
+         "Er feltlisten riktig, eller mangler det felt som SSB allerede bruker?"]),
+# ------------------------------------------------------------------ 5
+dict(nr="5", fil="kapittel-5.md", tittel="Vurdere en indikator", lag="Veileder",
+     sporsmal="Hvor brukbar er indikatoren?",
+     figurer=[],
+     tekst=UNDER_ARBEID + r"""
+Indikatorene vurderes med taksonomien SSB utviklet for KS i 2021 ([SSB Notater 2021/03](https://www.ssb.no/natur-og-miljo/artikler-og-publikasjoner/taksonomi-for-klassifisering-av-indikatorer-til-baerekraftsmalene)). Den klassifiserer indikatorer langs tre dimensjoner: mål, perspektiv og kvalitet.
+
+| Kvalitetsklasse | Betyr |
+| --- | --- |
+| 1 | Kan vurderes mot de europeiske kvalitetskriteriene: relevans, nøyaktighet, aktualitet, sammenlignbarhet og tilgjengelighet |
+| 2 | Under utvikling, under planlegging eller uavklart, med forventet tid |
+| 3 | Kan ikke lages nå fordi data, metode eller et målbart begrep mangler |
+
+I arbeidsboka er kvalitetsklasse satt for de nasjonale indikatorene og forslagene, men ikke for de globale. Kolonnene for perspektiv, samlet relevans og anbefaling er klare til bruk, men ikke fylt ut.
+
+**Dette kommer:** hvordan arket Vurdering brukes steg for steg, kriteriene for hver klasse, og figuren «Vurdere en indikator».
+""",
+     ks=["Skal de globale indikatorene også få kvalitetsklasse?",
+         "Hvem fyller ut perspektiv, samlet relevans og anbefaling, og når?"]),
+# ------------------------------------------------------------------ 6
+dict(nr="6", fil="kapittel-6.md", tittel="Prosess for endringer", lag="Veileder",
+     sporsmal="Hvordan kommer en endring inn i listen?",
+     figurer=[],
+     tekst=UNDER_ARBEID + r"""
+Ingen indikator legges til eller fjernes uten vedtak i arbeidsgruppen. Kapittelet skal beskrive den årlige syklusen fra kildene kommer inn til status er oppdatert.
+
+**Dette kommer:**
+
+- Kildene inn: FNs liste, statistikkvedlegget, indikatorrapporten og SSBs indikatorliste.
+- Vurdering med taksonomien, forslag til endring og vedtak i arbeidsgruppen.
+- Publisering på ssb.no.
+- Oppdatering av status med [oppdateringssiden](oppdater/index.html).
+- Figurene «Årssyklusen» og «Kildene bak status».
+
+Eurostats årlige gjennomgang av EUs indikatorsett er en mulig mal for prosessen.
+""",
+     ks=["Finnes det faste tidspunkter i året, for eksempel knyttet til statsbudsjettet, VNR eller FNs databaseoppdatering?",
+         "Hvem foreslår endringer, og hvordan kommer forslaget til arbeidsgruppen?"]),
+# ------------------------------------------------------------------ 7
+dict(nr="7", fil="kapittel-7.md", tittel="Presentasjon på ssb.no", lag="Veileder",
+     sporsmal="Hvordan vises en indikator for publikum?",
+     figurer=[],
+     tekst=UNDER_ARBEID + r"""
+SSB har to sider for indikatorene: [nasjonale indikatorer](https://www.ssb.no/baerekraftsmaalene) og [globale indikatorer](https://www.ssb.no/sdg). Kapittelet skal beskrive hvordan en indikatorblokk er bygd opp.
+
+Kapittelet skrives sammen med kommunikasjonsavdelingen og holdes kort inntil videre.
+""",
+     ks=["Skal kapittelet skrives nå, eller vente til det er avklart med kommunikasjonsavdelingen?"]),
+# ------------------------------------------------------------------ 8
+dict(nr="8", fil="kapittel-8.md", tittel="Koblinger til andre rammeverk og politikk", lag="Veileder",
+     sporsmal="Hvor møter indikatorene andre indikatorsett og norsk politikk?",
+     figurer=[],
+     tekst=UNDER_ARBEID + r"""
+Arbeidsboka kobler indikatorene til fire andre rammeverk og 23 politiske initiativ. 105 av 251 FN-indikatorer finnes også i minst ett av GBF, Eurostats SDG-sett eller Beyond GDP.
+
+!!! warning "Forbehold"
+    Koblingene til GBF og Eurostat er vurdert av KI og ikke kvalitetssikret. Koblingene til politiske initiativ er tematiske vurderinger på delmålsnivå. De sier ikke at initiativet bruker indikatoren.
+
+**Dette kommer:**
+
+- Rammeverkene: naturavtalens overvåkingsrammeverk (GBF), Eurostats SDG-indikatorer, FNs ekspertgruppe for Beyond GDP og sveitsiske MONET 2030 (bare som inspirasjon).
+- De politiske initiativene, nasjonalt og regionalt, og fylkeseksemplene.
+- Hva koblingene kan brukes til, og hva de ikke kan brukes til.
+""",
+     ks=["Hvem skal kvalitetssikre koblingene til GBF og Eurostat?",
+         "Hører de politiske initiativene hjemme i veilederen, eller bare i arbeidsboka?"]),
+]
+
+TILLEGG = [
+# ------------------------------------------------------------------ A
+dict(nr="A", fil="tillegg-a.md", tittel="Arbeidsboka", lag="Vedlegg",
+     sporsmal="Hva inneholder arbeidsboka, og hvordan er den bygd opp?",
+     figurer=[],
+     tekst=r"""
+Grunnlaget for status og veilederen er arbeidsboka «Bærekraftsindikatorer – all informasjon». Den har 14 faner. Vurdering er hovedarket. De andre fanene er grunnlag og oppsummeringer.
+
+Arbeidsboka ligger ikke i repoet, fordi den inneholder kontaktpersoner og interne lenker. Den rensede indikatorlisten ligger i [data](data/indikatorer.csv).
+
+| Fane | Innhold | Omfang |
+| --- | --- | --- |
+| Veiledning | Bruk av malen, fargekoder og forklaring av fanene | – |
+| Vurdering | Én rad per indikator, i kolonnegruppene ID, Rapport, Rammeverk, Mål, Perspektiv, Kvalitet, Samlet og Kontroll | 748 rader, plass til 860 |
+| Oversikt | Tellinger per bærekraftsmål, som formler mot Vurdering | 17 mål, 23 nøkkeltall |
+| Strategiske prioriteringer | Prioriteringer og tiltak fra Meld. St. 40, Meld. St. 35 og VNR 2026 | 383 rader |
+| Status Meld. St. 35 | Måloppnåelse og utvikling som tekst | 169 delmål |
+| Ikke nådd – delmål | Delmål der Norge ikke når målet, er nær eller har negativ utvikling | 75 delmål |
+| Utfordringer – mål | Hovedutfordringer per mål fra Meld. St. 35 og VNR 2026 | 17 mål |
+| Politiske initiativ | Initiativ koblet til delmål | 23 initiativ, 11 fylkeseksempler |
+| GBF | Indikatorer i naturavtalens overvåkingsrammeverk | 375 rader |
+| Eurostat EU SDG | EUs SDG-indikatorsett | 145 rader, 111 unike |
+| Beyond GDP | Foreslåtte indikatorer fra FNs ekspertgruppe | 31 rader, 15 med SDG-kode |
+| MONET 2030 | Sveits' indikatorsystem, bare som inspirasjon | 117 rader |
+| Indikatorliste SharePoint | SSBs liste over globale indikatorer, eksportert 10.12.2026 | – |
+| Eksempler og Lister | Eksempelrader og verdier til nedtrekkslistene | – |
+
+**Fargekoder i Vurdering:** grønn er en global indikator som finnes i Statistical Annex 2026. Blå er en rad fra den nasjonale indikatorrapporten. Lilla er en indikator der FHI er nasjonal produsent.
+
+Fanene om måloppnåelse (Status Meld. St. 35, Ikke nådd og Utfordringer) brukes ikke i status eller veilederen.
+""",
+     ks=["Hva skal arbeidsboka hete i veilederen? Dokumentasjonsrapporten bruker et annet filnavn enn arbeidsboka som er i bruk.",
+         "Hvem eier arbeidsboka, og hvor ligger gjeldende versjon?"]),
+# ------------------------------------------------------------------ B
+dict(nr="B", fil="tillegg-b.md", tittel="Slik er grunnlaget laget", lag="Vedlegg",
+     sporsmal="Hvordan ble arbeidsboka bygd opp?",
+     figurer=[],
+     tekst=r"""
+Arbeidsboka ble bygd i ni steg i desember 2026. Hvert steg bygger på det forrige. Dokumentasjonsrapporten er datert 9.12.2026, og steg 9 kom 10.12.2026.
+
+| Steg | Hva ble gjort | Resultat |
+| --- | --- | --- |
+| 1 | Mal for SSBs taksonomi i Excel | Arket Vurdering med kolonner for perspektiv, utviklingsområde, kvalitetsklasse, samlet relevans, anbefaling og kontroll |
+| 2 | FNs indikatorliste og Statistical Annex 2026 | Alle FN-indikatorer etter siste revisjon. De som er med i Statistical Annex, er merket grønne |
+| 3 | Strategiske prioriteringer | Prioriteringer fra Meld. St. 40, Meld. St. 35 og VNR 2026, og lister over delmål Norge ikke når |
+| 4 | Strategiske mål | Nedtrekkslisten for strategisk prioritering bygger på Meld. St. 35 |
+| 5 | Status fra Meld. St. 35 | Måloppnåelse og utvikling for 169 delmål, lest av symbolene i PDF-en |
+| 6 | Indikatorrapporten for de nasjonale indikatorene | Nasjonale indikatorer, nasjonale varianter og 236 forslag som ikke er laget |
+| 7 | Andre rammeverk | Én fane per rammeverk: GBF, Eurostat EU SDG, Beyond GDP og MONET 2030 |
+| 8 | Politiske initiativ | 23 initiativ koblet til delmål, nasjonalt og regionalt |
+| 9 | SSBs indikatorliste i SharePoint | Koblet på de globale radene og sammenlignet med gjeldende FN-liste: 216 uendret, 19 endret ordlyd, 9 revidert, 3 erstattet, 4 nye mangler |
+
+Open SDG ble ikke brukt som kilde, fordi indikatorene der ikke er identiske med FNs liste.
+
+### Fra arbeidsbok til status
+
+Status bygger bare på fanen Vurdering. [Oppdateringssiden](oppdater/index.html) leser fanen i nettleseren, tar ut kontaktpersoner, saksnumre, interne lenker og arbeidsnotater, og lager [indikatorlisten](data/indikatorer.csv) som status henter. Det samme kan gjøres med Python-skriptet i repoet.
+""",
+     ks=["Er beskrivelsen av stegene riktig og fullstendig?"]),
+# ------------------------------------------------------------------ C
+dict(nr="C", fil="tillegg-c.md", tittel="Kvalitetskontroll og forbehold", lag="Vedlegg",
+     sporsmal="Hva er kontrollert, og hva kan vi ikke stole helt på?",
+     figurer=[],
+     tekst=r"""
+Alle tall i arbeidsboka er formler eller hentet direkte fra kildene.
+
+### Kontroller som er gjort
+
+- Formlene er regnet om etter hver versjon: 2 776 formler og ingen feilverdier.
+- Tellingene i Oversikt bruker én betingelse per klasse, slik at ingen rader telles dobbelt.
+- Status fra Meld. St. 35 er lest av symbolene i PDF-en, ikke tolket fra tekst.
+- Utfordringene fra VNR 2026 er kontrollert setning for setning: alle 108 setningene står i regjeringens avsnitt, ingen i sivilsamfunnets vurderinger.
+- Kildene til de politiske initiativene ble åpnet og kontrollert 9.12.2026. Påstander som ikke kunne bekreftes, er tatt ut eller merket.
+- Oppdateringssiden og Python-skriptet gir identiske datafiler fra samme arbeidsbok.
+
+### Forbehold
+
+- Koblingene til GBF (der kilden ikke markerer SDG) og Eurostat er vurdert av KI og bør kvalitetssikres. Samsvar er merket «Lik» eller «Nær».
+- Koblingene til politiske initiativ er i hovedsak tematiske vurderinger på delmålsnivå. De sier ikke at initiativet bruker indikatoren.
+- MONET 2030 er bare koblet på delmålsnivå, som inspirasjon.
+- To indikatornavn i Beyond GDP er avkortet i kilden og merket «[…]».
+- Integreringsmeldinga, Industrimeldingen og Perspektivmeldingen er hentet fra Meld. St. 35 og ikke statuskontrollert separat.
+- Fylkeseksemplene er ikke en fullstendig oversikt.
+- SSBs indikatorliste i SharePoint er ikke oppdatert etter revisjonen i 2025. Publiseringsstatus for globale indikatorer kan derfor være utdatert.
+""",
+     ks=["Mangler det forbehold som brukerne av status bør kjenne til?"]),
+# ------------------------------------------------------------------ D
+dict(nr="D", fil="tillegg-d.md", tittel="Begreper", lag="Vedlegg",
+     sporsmal="Hva betyr ordene vi bruker?",
+     figurer=[],
+     tekst=r"""
+| Begrep | Betydning |
+| --- | --- |
+| Bærekraftsmål | Ett av de 17 målene i Agenda 2030 |
+| Delmål | Ett av de 169 konkrete målene under de 17 bærekraftsmålene, nummerert som 1.2 |
+| Indikator | En måling som følger utviklingen for et delmål, nummerert som 1.2.2 |
+| Global indikator | Indikator fra FNs globale indikatorrammeverk |
+| Nasjonal variant | Norsk versjon av en global indikator, med samme nummer |
+| Nasjonal indikator | Egen norsk indikator for et delmål, med bokstav som 1.2.a |
+| Forslag | Indikator foreslått i Meld. St. 40 som ikke er laget |
+| Målepunkt | Det Meld. St. 40 foreslår å måle for et delmål. SSB lager indikatorene som svarer til målepunktene |
+| Statistical Annex | Statistikkvedlegget SSB lager til Norges frivillige rapport til FN (VNR) |
+| VNR | Voluntary National Review, Norges frivillige rapport til FN om oppfølgingen av målene |
+| Custodian agency | FN-organisasjonen som har ansvaret for en global indikator |
+| Tier-klassifisering | FNs inndeling av globale indikatorer etter hvor godt data finnes globalt |
+| Kvalitetsklasse | Klasse 1–3 i taksonomien: hvor brukbar en indikator er til formålet |
+| Taksonomien | SSBs klassifisering av indikatorer etter mål, perspektiv og kvalitet (Notater 2021/03) |
+| Arbeidsgruppen | Arbeidsgruppen for bærekraftsindikatorer, som vedtar endringer i listen |
+| Status | Metainformasjon om indikatorene: publisering, metadata, samsvar med FN og kvalitet. Ikke måloppnåelse |
+""",
+     ks=["Er definisjonene riktige, og mangler det begreper?"]),
+]
+
+KILDER = r"""
+- [FNs globale indikatorrammeverk og IAEG-SDGs](https://unstats.un.org/sdgs/), med [2025 Comprehensive Review](https://unstats.un.org/sdgs/iaeg-sdgs/2025-comprehensive-review/) og [tier-klassifiseringen](https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification).
+- [SDMX for SDG-indikatorene](https://unstats.un.org/sdgs/iaeg-sdgs/sdmx-working-group/): datastruktur (DSD) og metadatastruktur (MSD).
+- [Eurostat: EUs SDG-indikatorer](https://ec.europa.eu/eurostat/web/sdi).
+- [UNECE: CES Road Map on Statistics for SDGs, 2. utgave](https://unece.org/statistics/publications/CES-roadmap-sdg-2), 2021.
+- Meld. St. 40 (2020–2021) *Mål med mening*.
+- [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/).
+- [Oppfølging av berekraftsmåla i Noreg](https://www.regjeringen.no/no/dokumenter/oppfolging-av-berekraftsmala-i-noreg/id3174026/), vedlegg til statsbudsjettet.
+- [SSB: Nasjonale indikatorer](https://www.ssb.no/baerekraftsmaalene) og [globale indikatorer](https://www.ssb.no/sdg).
+- [SSB: Statistikkvedlegg til VNR 2026](https://www.ssb.no/natur-og-miljo/forurensning-og-klima/artikler/sustainable-development-goals.indicators-for-norway), Rapporter 2026/16.
+- [SSB: Taksonomi for klassifisering av indikatorer til bærekraftsmålene](https://www.ssb.no/natur-og-miljo/artikler-og-publikasjoner/taksonomi-for-klassifisering-av-indikatorer-til-baerekraftsmalene), Notater 2021/03.
+- [KS: Måling, kartlegging og analyse av bærekraft](https://www.ks.no/fagomrader/barekraftsmalene/maling-kartlegging-og-analyse-av-barekraft/).
+- Arbeidsboka «Bærekraftsindikatorer – all informasjon» (10.12.2026) og dokumentasjonsrapporten for indikatorsettet (9.12.2026). Interne.
+"""

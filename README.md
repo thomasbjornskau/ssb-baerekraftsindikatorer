@@ -6,19 +6,25 @@ Indikatorer, status og veiledning for SSBs arbeid med indikatorer til FNs bærek
 
 ## Innhold
 
+Nettstedet bygges med MkDocs Material og publiseres på GitHub Pages med GitHub Actions ved hver push til main.
+
 | Mappe | Innhold |
 | --- | --- |
-| `status/` | Statusside med metainformasjon om indikatorene: publisering, metadata, FN-samsvar etter revisjonen i 2025, kvalitetsklasse og produsent |
-| `data/` | Indikatorlisten som CSV og JSON, én rad per indikator |
-| `oppdater/` | Side som lager datafilene fra arbeidsboka, direkte i nettleseren |
+| `verktoy/innhold.py` | All tekst i kapitlene, figurplassering og kvalitetssikringspunktene. **Rediger her.** |
+| `verktoy/bygg.py` | Lager `docs/*.md` fra innhold.py. Kjør `cd verktoy && python bygg.py` etter endringer |
+| `docs/figurer/` | Konseptfigurene som SVG (1920 × 1080), navngitt B1, B2 … |
+| `docs/status/` | Statussiden. Henter `docs/data/indikatorer.json` |
+| `docs/oppdater/` | Siden som lager datafilene fra arbeidsboka, direkte i nettleseren |
+| `docs/data/` | Indikatorlisten som CSV og JSON |
 | `scripts/` | Samme rensing som Python-skript, for kjøring i terminal |
-| `veileder/` | Kommer |
+
+Lokalt: `pip install -r requirements.txt` og `mkdocs serve`.
 
 Statussiden viser **ikke** hvordan Norge ligger an med målene. Regjeringens vurdering står i [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/).
 
 ## Data
 
-`data/indikatorer.csv` og `data/indikatorer.json` har 499 indikatorer: 251 globale, 2 tematiske (UNESCO), 87 nasjonale varianter og 159 nasjonale indikatorer. De 236 forslagene fra Meld. St. 40 som ikke er laget, er bare med som antall per mål (`meta.forslag_per_mal` i JSON-filen).
+`docs/data/indikatorer.csv` og `docs/data/indikatorer.json` har 499 indikatorer: 251 globale, 2 tematiske (UNESCO), 87 nasjonale varianter og 159 nasjonale indikatorer. De 236 forslagene fra Meld. St. 40 som ikke er laget, er bare med som antall per mål (`meta.forslag_per_mal` i JSON-filen).
 
 Felt:
 
@@ -40,16 +46,16 @@ Kontaktpersoner, saksnumre, interne lenker og arbeidsnotater er tatt ut og skal 
 
 ## Oppdatere
 
-Statussiden henter dataene fra `data/indikatorer.json`. Å oppdatere den er derfor bare å bytte ut de to filene i `data/`.
+Statussiden henter dataene fra `docs/data/indikatorer.json`. Å oppdatere den er derfor bare å bytte ut de to filene i `docs/data/`.
 
 1. Åpne **oppdater/** på GitHub Pages-adressen og slipp inn arbeidsboka. Filen leses i nettleseren og lastes ikke opp noe sted.
 2. Kontroller oppsummeringen og listen over endringer fra dagens data.
 3. Last ned `indikatorer.json` og `indikatorer.csv`.
-4. Last dem opp til `data/` på github.com (Add file → Upload files) og velg Commit changes.
+4. Last dem opp til `docs/data/` på github.com (Add file → Upload files) og velg Commit changes.
 
 Statussiden viser de nye tallene etter et par minutter.
 
-Alternativt, i terminal: `pip install -r scripts/requirements.txt`, deretter `python3 scripts/lag_indikatordata.py <arbeidsbok.xlsx> data <dd.mm.åååå>`. Python-skriptet og `oppdater/rens.js` gir identiske filer.
+Alternativt, i terminal: `pip install -r scripts/requirements.txt`, deretter `python3 scripts/lag_indikatordata.py <arbeidsbok.xlsx> docs/data <dd.mm.åååå>`. Python-skriptet og `oppdater/rens.js` gir identiske filer.
 
 Begge forutsetter at fanen Vurdering har samme kolonneoppsett som arbeidsboka fra 10.12.2026. Arbeidsboka skal ikke legges i repoet. `.gitignore` stopper Excel-filer.
 

@@ -1,0 +1,25 @@
+# Kilder og kvalitetssikring
+
+## Kilder
+
+- [FNs globale indikatorrammeverk og IAEG-SDGs](https://unstats.un.org/sdgs/), med [2025 Comprehensive Review](https://unstats.un.org/sdgs/iaeg-sdgs/2025-comprehensive-review/) og [tier-klassifiseringen](https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification).
+- [SDMX for SDG-indikatorene](https://unstats.un.org/sdgs/iaeg-sdgs/sdmx-working-group/): datastruktur (DSD) og metadatastruktur (MSD).
+- [Eurostat: EUs SDG-indikatorer](https://ec.europa.eu/eurostat/web/sdi).
+- [UNECE: CES Road Map on Statistics for SDGs, 2. utgave](https://unece.org/statistics/publications/CES-roadmap-sdg-2), 2021.
+- Meld. St. 40 (2020–2021) *Mål med mening*.
+- [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/).
+- [Oppfølging av berekraftsmåla i Noreg](https://www.regjeringen.no/no/dokumenter/oppfolging-av-berekraftsmala-i-noreg/id3174026/), vedlegg til statsbudsjettet.
+- [SSB: Nasjonale indikatorer](https://www.ssb.no/baerekraftsmaalene) og [globale indikatorer](https://www.ssb.no/sdg).
+- [SSB: Statistikkvedlegg til VNR 2026](https://www.ssb.no/natur-og-miljo/forurensning-og-klima/artikler/sustainable-development-goals.indicators-for-norway), Rapporter 2026/16.
+- [SSB: Taksonomi for klassifisering av indikatorer til bærekraftsmålene](https://www.ssb.no/natur-og-miljo/artikler-og-publikasjoner/taksonomi-for-klassifisering-av-indikatorer-til-baerekraftsmalene), Notater 2021/03.
+- [KS: Måling, kartlegging og analyse av bærekraft](https://www.ks.no/fagomrader/barekraftsmalene/maling-kartlegging-og-analyse-av-barekraft/).
+- Arbeidsboka «Bærekraftsindikatorer – all informasjon» (10.12.2026) og dokumentasjonsrapporten for indikatorsettet (9.12.2026). Interne.
+
+## Merking
+
+Det som er tolkning, eksempel eller ikke bekreftet, er merket på to måter:
+
+- I teksten med <span class="ks">KS: …</span>.
+- I figurene med grå stiplede felt, «?» eller etikettene FORSLAG, Diskusjon og Scenario. Bunnlinjen i hver figur sier hva som er tolkning.
+
+Punktene vi trenger svar på, står i skjemaet nederst i hvert kapittel. Se [Gi innspill](innspill.md).
