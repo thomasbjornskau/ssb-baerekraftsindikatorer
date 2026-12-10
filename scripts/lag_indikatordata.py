@@ -1,5 +1,10 @@
-import openpyxl, json, re, csv, sys, collections
+"""Lager data/indikatorer.csv og data/indikatorer.json fra arbeidsboka.
+
+Bruk: python3 scripts/lag_indikatordata.py <arbeidsbok.xlsx> data [dato, f.eks. 10.12.2026]
+"""
+import openpyxl, json, re, csv, sys, collections, datetime
 src=sys.argv[1]; out=sys.argv[2]
+dato=sys.argv[3] if len(sys.argv)>3 else datetime.date.today().strftime('%d.%m.%Y')
 wb=openpyxl.load_workbook(src,data_only=True)
 ws=wb['Vurdering']
 ci=lambda L: openpyxl.utils.column_index_from_string(L)-1
@@ -52,7 +57,7 @@ for r in rows:
       'produsent': s(r[ci('U')]), 'ssb_seksjon': (None if s(r[ci('V')])=='N/A' else s(r[ci('V')])),
       'custodian': s(r[ci('X')]), 'unsd_kode': s(r[ci('J')]), 'lenke': publink(r[ci('R')]) if t!='global' else None,
     })
-meta={'kilde':'Bærekraftsindikatorer – all informasjon (arbeidsbok, 10.12.2026), fanen Vurdering','generert':'2026-12-10','forslag_per_mal':{str(k):forslag[k] for k in range(1,18)},'henvisninger':henv}
+meta={'kilde':f'Bærekraftsindikatorer – all informasjon (arbeidsbok, {dato}), fanen Vurdering','dato':dato,'forslag_per_mal':{str(k):forslag[k] for k in range(1,18)},'henvisninger':henv}
 json.dump({'meta':meta,'indikatorer':inds},open(out+'/indikatorer.json','w'),ensure_ascii=False,indent=1)
 with open(out+'/indikatorer.csv','w',newline='') as f:
     w=csv.DictWriter(f,fieldnames=list(inds[0].keys())); w.writeheader(); w.writerows(inds)

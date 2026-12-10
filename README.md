@@ -39,11 +39,22 @@ Kontaktpersoner, saksnumre, interne lenker og arbeidsnotater er tatt ut og skal 
 
 ## Oppdatere
 
+Kjør fra rotmappen i repoet. Første gang må `openpyxl` installeres:
+
 ```
-python3 scripts/lag_indikatordata.py <arbeidsbok.xlsx> data
+pip install -r scripts/requirements.txt
 ```
 
-Deretter settes `data/indikatorer.json` inn i `scripts/status_mal.html` der det står `__DATA__`, og resultatet lagres som `status/index.html`.
+Deretter, hver gang arbeidsboka er oppdatert:
+
+```
+python3 scripts/lag_indikatordata.py <arbeidsbok.xlsx> data 10.12.2026
+python3 scripts/bygg_status.py
+```
+
+Det første skriptet leser fanen Vurdering og skriver `data/indikatorer.csv` og `data/indikatorer.json`. Datoen er datoen på arbeidsboka; utelates den, brukes dagens dato. Det andre skriptet setter dataene inn i `scripts/status_mal.html` og skriver `status/index.html`. Endringer i statussiden gjøres i malen, ikke i `status/index.html`.
+
+Arbeidsboka skal ikke legges i repoet, fordi den inneholder kontaktpersoner og interne lenker.
 
 ## Kilder
 
