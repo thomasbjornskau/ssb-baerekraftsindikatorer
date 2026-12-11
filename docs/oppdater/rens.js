@@ -67,10 +67,34 @@
     const metaObj = { kilde: `Bærekraftsindikatorer – all informasjon (arbeidsbok, ${datoTekst}), fanen Vurdering`, dato: datoTekst, forslag_per_mal: forslag, henvisninger: henv };
     return { data: { meta: metaObj, indikatorer: inds }, feil };
   }
+
+  // Tilleggsark: regjeringens vurdering (Meld. St. 35), strategiske prioriteringer og KS' anbefalte indikatorer.
+  // ark: { status, prio, ks } med rader som i rens(). Manglende ark gir tomme lister.
+  const liste = v => String(v == null ? '' : v).split(',').map(x => x.trim()).filter(Boolean);
+  function tillegg(ark) {
+    const delmal = [], prioriteringer = [], ks = [];
+    (ark.status || []).slice(4).forEach(r => {
+      if (!r || !s(r[2])) return;
+      delmal.push({ mal: parseInt(r[0], 10), delmal: s(r[2]), tekst: s(r[3]), maloppnaelse: s(r[5]), utvikling: s(r[6]),
+        vurdering: s(r[7]), side: r[8] == null ? null : String(r[8]) });
+    });
+    (ark.prio || []).slice(4).forEach(r => {
+      if (!r || !s(r[0])) return;
+      prioriteringer.push({ kilde: s(r[0]), niva: s(r[1]), tema: s(r[2]), delomrade: s(r[3]), tekst: s(r[4]),
+        omfang: s(r[5]), mal: liste(r[6]).map(x => parseInt(x, 10)).filter(x => x >= 1 && x <= 17),
+        delmal: liste(r[7]), side: r[8] == null ? null : String(r[8]), sprak: s(r[9]) });
+    });
+    (ark.ks || []).slice(4).forEach(r => {
+      if (!r || !s(r[0]) || s(r[0]) === 'Kilde:') return;
+      ks.push({ navn: s(r[0]), sett: s(r[1]), delmal: liste(r[11] || r[3]), fn_indikatorer: liste(r[12]),
+        tbl: s(r[4]), tidsintervall: s(r[7]), niva: s(r[8]), kvalitet: s(r[9]), kilde: s(r[10]), merknad: s(r[13]) });
+    });
+    return { delmal, prioriteringer, ks };
+  }
   function tilCsv(inds) {
     const q = v => { if (v === null || v === undefined) return ''; const t = String(v); return /[",\r\n]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t; };
     return [FELT.join(',')].concat(inds.map(i => FELT.map(f => q(i[f])).join(','))).join('\r\n') + '\r\n';
   }
-  const api = { rens, tilCsv, FELT };
+  const api = { rens, tillegg, tilCsv, FELT };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Rens = api;
 })(typeof window !== 'undefined' ? window : this);

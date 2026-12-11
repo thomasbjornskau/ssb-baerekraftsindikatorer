@@ -64,7 +64,7 @@ På norsk side er 236 indikatorer som ble foreslått i Meld. St. 40, ennå ikke 
 
 Alt dette samles i [status](status/index.html). Hjulet har 17 felt, ett per mål. Hver prikk er én indikator, telt én gang. Rene globale indikatorer står i den indre ringen, kombinerte i den midtre og rene nasjonale i den ytre. En kombinert indikator er en global indikator som også har en norsk variant, slik 1.2.2 har. SSBs sett har 253 indikatorer. Formen på prikken viser hvor langt indikatoren har kommet: publisert med metadata, publisert uten, eller ikke publisert. 1.2.2 er en av prikkene.
 
-Statusen sier ikke om Norge ligger godt an. Den sier hvor godt vi måler.
+Prikkene sier ikke om Norge ligger godt an. De sier hvor godt vi måler. Regjeringens egen vurdering av hvert delmål står i en egen del av status, tydelig merket som regjeringens.
 
 ### Slik leser du videre
 
@@ -98,7 +98,7 @@ Bærekraftsmålene måles på tre nivåer, og hvert har sin egen eier. Det vikti
 - Lokalt: KS og kommunene, og taksonomien SSB utviklet for KS.
 - Figur: Hvem gjør hva (tegnes når arbeidsgruppens rolle er avklart).
 
-Regjeringens vurdering av måloppnåelse står i [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/). Den er ikke en del av denne veilederen.
+Regjeringens vurdering av måloppnåelse står i [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/). Status gjengir vurderingen i en egen seksjon, merket som regjeringens, ved siden av hvor godt SSB måler hvert delmål.
 """,
      ks=["Hvem er med i arbeidsgruppen for bærekraftsindikatorer, og hva er mandatet?",
          "Er rollefordelingen mellom regjeringen, departementene og SSB riktig beskrevet?"]),
@@ -272,11 +272,12 @@ Arbeidsboka ligger ikke i repoet, fordi den inneholder kontaktpersoner og intern
 | Beyond GDP | Foreslåtte indikatorer fra FNs ekspertgruppe | 31 rader, 15 med SDG-kode |
 | MONET 2030 | Sveits' indikatorsystem, bare som inspirasjon | 117 rader |
 | Indikatorliste SharePoint | SSBs liste over globale indikatorer, eksportert 10.12.2026 | – |
+| KS anbefalte indikatorer | Indikatorene KS anbefaler i Bærekraftsindikatorbanken, koblet til delmål | 32 indikatorer |
 | Eksempler og Lister | Eksempelrader og verdier til nedtrekkslistene | – |
 
 **Fargekoder i Vurdering:** grønn er en global indikator som finnes i Statistical Annex 2026. Blå er en rad fra den nasjonale indikatorrapporten. Lilla er en indikator der FHI er nasjonal produsent.
 
-Fanene om måloppnåelse (Status Meld. St. 35, Ikke nådd og Utfordringer) brukes ikke i status eller veilederen.
+Status bruker fanene Vurdering, Status Meld. St. 35, Strategiske prioriteringer og KS anbefalte indikatorer. Fanene Ikke nådd og Utfordringer brukes ikke.
 """,
      ks=["Hva skal arbeidsboka hete i veilederen? Dokumentasjonsrapporten bruker et annet filnavn enn arbeidsboka som er i bruk.",
          "Hvem eier arbeidsboka, og hvor ligger gjeldende versjon?"]),

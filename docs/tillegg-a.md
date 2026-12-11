@@ -21,11 +21,12 @@ Arbeidsboka ligger ikke i repoet, fordi den inneholder kontaktpersoner og intern
 | Beyond GDP | Foreslåtte indikatorer fra FNs ekspertgruppe | 31 rader, 15 med SDG-kode |
 | MONET 2030 | Sveits' indikatorsystem, bare som inspirasjon | 117 rader |
 | Indikatorliste SharePoint | SSBs liste over globale indikatorer, eksportert 10.12.2026 | – |
+| KS anbefalte indikatorer | Indikatorene KS anbefaler i Bærekraftsindikatorbanken, koblet til delmål | 32 indikatorer |
 | Eksempler og Lister | Eksempelrader og verdier til nedtrekkslistene | – |
 
 **Fargekoder i Vurdering:** grønn er en global indikator som finnes i Statistical Annex 2026. Blå er en rad fra den nasjonale indikatorrapporten. Lilla er en indikator der FHI er nasjonal produsent.
 
-Fanene om måloppnåelse (Status Meld. St. 35, Ikke nådd og Utfordringer) brukes ikke i status eller veilederen.
+Status bruker fanene Vurdering, Status Meld. St. 35, Strategiske prioriteringer og KS anbefalte indikatorer. Fanene Ikke nådd og Utfordringer brukes ikke.
 
 ## Gi innspill {#innspill}
 

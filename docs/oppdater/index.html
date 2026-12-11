@@ -110,6 +110,8 @@ $('kjor').addEventListener('click',async()=>{
     if(!ws){msg('Fant ikke fanen Vurdering i arbeidsboka.','err');return}
     const rader=XLSX.utils.sheet_to_json(ws,{header:1,defval:null,raw:true,blankrows:true});
     const {data,feil}=Rens.rens(rader,dato);
+    const ark=n=>wb.Sheets[n]?XLSX.utils.sheet_to_json(wb.Sheets[n],{header:1,defval:null,raw:true,blankrows:true}):null;
+    Object.assign(data,Rens.tillegg({status:ark('Status Meld. St. 35'),prio:ark('Strategiske prioriteringer'),ks:ark('KS anbefalte indikatorer')}));
     if(feil.length){msg(`Fant ${feil.length} rader med ukjent indikatortype. Første: ${feil[0]}. Kolonnene kan være flyttet.`,'err');return}
     if(data.indikatorer.length<100){msg(`Fant bare ${data.indikatorer.length} indikatorer. Sjekk at fanen Vurdering har samme oppsett som før.`,'err');return}
     const json=JSON.stringify(data,null,1), csv=Rens.tilCsv(data.indikatorer);
@@ -127,7 +129,7 @@ function vis(data){
   const I=data.indikatorer;
   $('sum').innerHTML=Object.keys(TY).map(k=>{const l=I.filter(i=>i.type===k);return `<tr><td>${TY[k]}</td><td class="n">${l.length}</td><td class="n">${l.filter(i=>i.status.startsWith('pub_')).length}</td><td class="n">${l.filter(i=>i.status==='pub_meta').length}</td></tr>`}).join('');
   const fs=Object.values(data.meta.forslag_per_mal).reduce((a,b)=>a+b,0);
-  $('sum2').textContent=`I tillegg ${fs} forslag som ikke er laget og ${data.meta.henvisninger} henvisninger. Berørt av FNs revisjon i 2025: ${I.filter(i=>i.fn_samsvar&&i.fn_samsvar!=='Uendret').length}.`;
+  $('sum2').textContent=`I tillegg ${fs} forslag som ikke er laget og ${data.meta.henvisninger} henvisninger. Berørt av FNs revisjon i 2025: ${I.filter(i=>i.fn_samsvar&&i.fn_samsvar!=='Uendret').length}. Regjeringens vurdering: ${data.delmal.length} delmål${data.delmal.length?'':' (fant ikke fanen Status Meld. St. 35)'}. Strategiske prioriteringer: ${data.prioriteringer.length}. KS anbefalte indikatorer: ${data.ks.length}.`;
   $('res').classList.remove('hidden');
   fetch('../data/indikatorer.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(new Error('HTTP '+r.status))).then(gml=>{
     const key=i=>i.type+'|'+i.id+'|'+i.navn, A=new Map(gml.indikatorer.map(i=>[key(i),i])), B=new Map(I.map(i=>[key(i),i]));

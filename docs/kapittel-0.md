@@ -55,7 +55,7 @@ På norsk side er 236 indikatorer som ble foreslått i Meld. St. 40, ennå ikke 
 
 Alt dette samles i [status](status/index.html). Hjulet har 17 felt, ett per mål. Hver prikk er én indikator, telt én gang. Rene globale indikatorer står i den indre ringen, kombinerte i den midtre og rene nasjonale i den ytre. En kombinert indikator er en global indikator som også har en norsk variant, slik 1.2.2 har. SSBs sett har 253 indikatorer. Formen på prikken viser hvor langt indikatoren har kommet: publisert med metadata, publisert uten, eller ikke publisert. 1.2.2 er en av prikkene.
 
-Statusen sier ikke om Norge ligger godt an. Den sier hvor godt vi måler.
+Prikkene sier ikke om Norge ligger godt an. De sier hvor godt vi måler. Regjeringens egen vurdering av hvert delmål står i en egen del av status, tydelig merket som regjeringens.
 
 ### Slik leser du videre
 

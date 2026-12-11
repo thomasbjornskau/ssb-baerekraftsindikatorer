@@ -15,7 +15,7 @@ Bærekraftsmålene måles på tre nivåer, og hvert har sin egen eier. Det vikti
 - Lokalt: KS og kommunene, og taksonomien SSB utviklet for KS.
 - Figur: Hvem gjør hva (tegnes når arbeidsgruppens rolle er avklart).
 
-Regjeringens vurdering av måloppnåelse står i [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/). Den er ikke en del av denne veilederen.
+Regjeringens vurdering av måloppnåelse står i [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/). Status gjengir vurderingen i en egen seksjon, merket som regjeringens, ved siden av hvor godt SSB måler hvert delmål.
 
 ## Gi innspill {#innspill}
 

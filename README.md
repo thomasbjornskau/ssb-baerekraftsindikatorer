@@ -20,11 +20,11 @@ Nettstedet bygges med MkDocs Material og publiseres på GitHub Pages med GitHub 
 
 Lokalt: `pip install -r requirements.txt` og `mkdocs serve`.
 
-Statussiden viser **ikke** hvordan Norge ligger an med målene. Regjeringens vurdering står i [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/).
+Statussiden viser metainformasjon om indikatorene. Regjeringens vurdering av måloppnåelse fra [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/), de strategiske prioriteringene og KS' anbefalte indikatorer vises i en egen seksjon, merket med kilde.
 
 ## Data
 
-`docs/data/indikatorer.csv` og `docs/data/indikatorer.json` har 499 indikatorer: 251 globale, 2 tematiske (UNESCO), 87 nasjonale varianter og 159 nasjonale indikatorer. De 236 forslagene fra Meld. St. 40 som ikke er laget, er bare med som antall per mål (`meta.forslag_per_mal` i JSON-filen).
+`docs/data/indikatorer.csv` og `docs/data/indikatorer.json` har 499 indikatorer: 251 globale, 2 tematiske (UNESCO), 87 nasjonale varianter og 159 nasjonale indikatorer. De 236 forslagene fra Meld. St. 40 som ikke er laget, er bare med som antall per mål (`meta.forslag_per_mal` i JSON-filen). JSON-filen har også `delmal` (regjeringens vurdering av 169 delmål), `prioriteringer` (383 strategiske prioriteringer) og `ks` (32 indikatorer KS anbefaler).
 
 Felt:
 

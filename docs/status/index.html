@@ -67,7 +67,7 @@ dd.miss{color:var(--warn)}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #ececea;vertical-align:top}
 th{background:var(--panel);position:sticky;top:0;font-weight:700}
-#tbody tr{cursor:pointer}#tbody tr:hover{background:#f7f7f5}
+#tbody tr,#gap tr{cursor:pointer}#tbody tr:hover{background:#f7f7f5}
 td.nr{font-weight:700;white-space:nowrap}
 .flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:20px 0 12px}
 .lvl{border:1px solid var(--line);border-radius:10px;padding:18px;background:#fff}
@@ -86,6 +86,20 @@ td.nr{font-weight:700;white-space:nowrap}
 .links li{border:1px solid var(--line);border-radius:10px;padding:14px 16px}.links a{font-weight:700}.links span{display:block;font-size:14px;color:var(--ink3);margin-top:4px}
 .tablewin{max-height:min(560px,70vh);overflow:auto;margin-top:8px}
 .tablewin th{z-index:1;box-shadow:0 1px 0 var(--line);white-space:nowrap}
+.vlegend{list-style:none;margin:8px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px}
+.vlegend li{display:flex;align-items:center;gap:8px}
+.vsw{display:inline-block;width:22px;height:16px;border-radius:2px;border:1px solid #9aa7ad}
+.vgrid{display:flex;flex-direction:column;gap:6px;margin-bottom:20px}
+.vrow{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);gap:12px;align-items:start}
+.vrow .vm{font-size:14px;font-weight:600;padding-top:8px;line-height:1.3}
+.vcells{display:flex;flex-wrap:wrap;gap:4px}
+.vcell{min-width:56px;height:36px;padding:0 6px;border-radius:2px;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px;font-variant-numeric:tabular-nums}
+.vcell[aria-pressed=true]{outline:3px solid var(--accent);outline-offset:1px}
+.bars{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px;margin:12px 0}
+.bar{border:1px solid var(--line);border-radius:6px;background:#fff;padding:6px 6px 4px;cursor:pointer;text-align:left;font-size:13px;color:var(--ink);min-height:44px}
+.bar[aria-pressed=true]{border:2px solid var(--ink)}
+.bar .t{display:block;height:6px;background:#2c5e7a;border-radius:1px;margin-top:4px}
+@media(max-width:640px){.vrow{grid-template-columns:minmax(0,1fr)}.vrow .vm{padding-top:0}}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 32px;font-size:14px;color:var(--ink2)}
 @media (max-width:640px){h1{font-size:30px}.goals{grid-template-columns:repeat(6,minmax(0,1fr))}}
 </style>
@@ -97,13 +111,14 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <p class="draft">Utkast – ikke kvalitetssikret av arbeidsgruppen</p>
 </div>
 <h1>Bærekraftsindikatorene – status</h1>
-<p class="ingress">Hvilke indikatorer SSB har for FNs bærekraftsmål, hvor de er publisert, og hvor godt de er dokumentert. Siden viser metainformasjon om indikatorene, ikke hvordan Norge ligger an.</p>
+<p class="ingress">Hvilke indikatorer SSB har for FNs bærekraftsmål, hvor de er publisert, og hvor godt de er dokumentert. Siden viser metainformasjon om indikatorene. Regjeringens vurdering av måloppnåelse står i en egen seksjon, tydelig merket.</p>
 <div class="kpis" id="kpis"></div>
 <p class="note" id="kpinote"></p>
 <p class="intro">Indikatorene følger FNs nummerering. Globale indikatorer kommer fra FNs rammeverk, nasjonale fra indikatorrapporten for målepunktene i Meld. St. 40 (2020–2021). Nasjonale indikatorer har bokstav i stedet for siste siffer. Nasjonale varianter er norske versjoner av en global indikator.</p>
 <nav aria-label="Seksjoner">
 <a href="#oversikt">Oversikt</a>
 <a href="#tabell">Tabell</a>
+<a href="#vurdering">Regjeringens vurdering</a>
 <a href="#nivaer">Tre nivåer</a>
 <a href="#roller">Hvem gjør hva</a>
 <a href="#revisjon">FNs revisjon 2025</a>
@@ -151,6 +166,32 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <p class="shown" id="tcount" style="margin:12px 0 0"></p>
 <div class="tablebox tablewin" tabindex="0" role="region" aria-labelledby="tabell"><table><thead><tr><th scope="col">Nr.</th><th scope="col">Indikator</th><th scope="col">Type</th><th scope="col">Publisering</th><th scope="col">FN-revisjonen 2025</th><th scope="col">Produsent</th></tr></thead><tbody id="tbody"></tbody></table></div>
 
+
+
+<section class="sec" id="vurdering" aria-labelledby="h-vurdering" style="max-width:none">
+<h2 id="h-vurdering">Regjeringens vurdering og prioriteringer</h2>
+<p>I Meld. St. 35 (2024–2025) vurderer regjeringen om Norge når hvert av de 169 delmålene, og hvilken vei utviklingen går. Her vises vurderingen sammen med hvor godt SSB måler hvert delmål, regjeringens strategiske prioriteringer og indikatorene KS anbefaler for kommunene.</p>
+<div class="callout" style="margin-bottom:24px">Vurderingene er regjeringens, ikke SSBs. Kategoriene står slik de er i <a href="https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/">Meld. St. 35 (2024–2025)</a>. SSBs bidrag er indikatorene.</div>
+<div id="vurdering-mangler"></div>
+<h3 style="font-size:20px">Måloppnåelse per delmål</h3>
+<p style="font-size:15px;color:#333;max-width:760px">Hver rute er ett delmål. Fargen viser regjeringens vurdering av måloppnåelse, og pilen viser utviklingen. Velg et delmål for å se vurderingen og indikatorene.</p>
+<ul class="vlegend" id="vlegend"></ul>
+<div class="vgrid" id="vgrid"></div>
+<div class="panel detail" id="vdetail" aria-live="polite" style="max-width:980px"></div>
+<h3 style="font-size:20px;margin-top:40px">Forbedringspotensial og måling</h3>
+<p style="font-size:15px;color:#333;max-width:760px" id="gap-ingress"></p>
+<div class="tablebox tablewin" tabindex="0" role="region" aria-labelledby="h-vurdering"><table><thead><tr><th scope="col">Delmål</th><th scope="col">Måloppnåelse</th><th scope="col">Utvikling</th><th scope="col" style="text-align:right">Indikatorer i SSBs sett</th><th scope="col" style="text-align:right">Publisert med metadata</th><th scope="col" style="text-align:right">KS anbefaler</th></tr></thead><tbody id="gap"></tbody></table></div>
+<h3 style="font-size:20px;margin-top:40px">Strategiske prioriteringer</h3>
+<p style="font-size:15px;color:#333;max-width:760px" id="prio-ingress"></p>
+<div class="controls" style="margin-bottom:8px">
+<div class="field"><label for="p-q">Søk i teksten</label><input type="search" id="p-q" placeholder="For eksempel fattigdom"></div>
+<div class="field"><label for="p-kilde">Kilde</label><select id="p-kilde"><option value="alle">Alle</option></select></div>
+<div class="field"><label for="p-niva">Nivå</label><select id="p-niva"><option value="alle">Alle</option></select></div>
+</div>
+<div class="bars" id="pbars" role="group" aria-label="Antall prioriteringer per mål. Velg et mål for å filtrere."></div>
+<p class="shown" id="pshown" aria-live="polite"></p>
+<div class="tablebox tablewin" tabindex="0" role="region" aria-label="Strategiske prioriteringer"><table><thead><tr><th scope="col">Kilde</th><th scope="col">Tema</th><th scope="col">Prioritering eller tiltak</th><th scope="col">Mål</th><th scope="col" style="text-align:right">Side</th></tr></thead><tbody id="ptbody"></tbody></table></div>
+</section>
 
 <section class="sec" id="nivaer" aria-labelledby="h-nivaer">
 <h2 id="h-nivaer">Tre nivåer av indikatorer</h2>
@@ -385,6 +426,64 @@ render();
  const c=t=>IND.filter(i=>i.kat===t).length, fs=Object.values(D.meta.forslag_per_mal).reduce((a,b)=>a+b,0);
  const T=[['Ren global','1.1.1','Global indikator som SSB publiserer, uten nasjonal variant',c('ren_global')],['Kombinert','1.2.2','Global indikator med én eller flere nasjonale varianter. Telles én gang',c('kombinert')],['Ren nasjonal','1.2.a','Egen norsk indikator for delmålet, fra målepunktene i Meld. St. 40',c('ren_nasjonal')],['Forslag, ikke laget','–','Foreslått i Meld. St. 40, men ennå ikke laget. Vises bare som antall',fs]];
  $('typer-body').innerHTML=T.map(r=>`<tr><td><strong>${r[0]}</strong></td><td class="nr">${r[1]}</td><td>${r[2]}</td><td style="text-align:right">${r[3]}</td></tr>`).join('');
+})();
+
+// Regjeringens vurdering, prioriteringer og KS
+(function(){
+ const DM=D.delmal||[],PR=D.prioriteringer||[],KS=D.ks||[];
+ if(!DM.length){$('vurdering-mangler').innerHTML='<p class="shown">Dataene har ikke regjeringens vurdering ennå. Oppdater med en arbeidsbok som har fanen Status Meld. St. 35.</p>';}
+ const KAT=[['Nådd','#dbe8ef','#1a1a1a',''],['Nærme, men med forbedringspotensial','#8db4c9','#1a1a1a',''],['Ikke nådd, stort forbedringspotensial','#2c5e7a','#ffffff',''],['Ikke vurdert','#ffffff','#5c5c5c','1px dashed #8a8a8a']];
+ const kat=m=>KAT.find(k=>k[0]===m)||KAT[3];
+ const PIL={'Positiv':'↗','Stagnert':'→','Negativ':'↘'};
+ $('vlegend').innerHTML=KAT.map(k=>`<li><span class="vsw" style="background:${k[1]};${k[3]?'border:'+k[3]:''}"></span>${esc(k[0])}</li>`).join('')+'<li>Utvikling: ↗ positiv · → stagnert · ↘ negativ</li>';
+ const perDM=new Map();IND.forEach(i=>{const k=i.delmal;if(!perDM.has(k))perDM.set(k,[]);perDM.get(k).push(i)});
+ const ksDM=new Map();KS.forEach(x=>x.delmal.forEach(d=>{if(!ksDM.has(d))ksDM.set(d,[]);ksDM.get(d).push(x)}));
+ let valgt=null;
+ function grid(){
+  $('vgrid').innerHTML=G.map((x,g)=>{const l=DM.filter(d=>d.mal===g+1);if(!l.length)return'';
+   return `<div class="vrow"><div class="vm">${g+1} ${esc(x[0])}</div><div class="vcells">${l.map(d=>{const k=kat(d.maloppnaelse);const n=(perDM.get(d.delmal)||[]).length;
+    return `<button type="button" class="vcell" data-d="${esc(d.delmal)}" aria-pressed="${valgt===d.delmal}" title="${esc(d.delmal+': '+(d.maloppnaelse||'')+(d.utvikling?', utvikling '+d.utvikling.toLowerCase():'')+'. '+n+' indikatorer i SSBs sett')}" style="background:${k[1]};color:${k[2]};border:${k[3]||'1px solid '+k[1]}">${esc(d.delmal)}<span aria-hidden="true">${PIL[d.utvikling]||''}</span></button>`}).join('')}</div></div>`}).join('');
+ }
+ function detalj(){
+  const el=$('vdetail');
+  if(!valgt){el.innerHTML='<h3>Velg et delmål</h3><p>Her vises regjeringens vurdering av delmålet, indikatorene SSB har for det, og indikatorene KS anbefaler.</p>';return}
+  const d=DM.find(x=>x.delmal===valgt),inds=(perDM.get(valgt)||[]).slice().sort(byId),ks=ksDM.get(valgt)||[],np=PR.filter(p=>p.mal.includes(d.mal)).length;
+  el.innerHTML=`<p class="sub">Delmål ${esc(d.delmal)} · mål ${d.mal}</p><h3>${esc(d.tekst||'')}</h3>
+  <dl style="margin:12px 0 16px"><dt>Måloppnåelse</dt><dd>${esc(d.maloppnaelse||'Ikke oppgitt')}</dd><dt>Utvikling</dt><dd>${esc(d.utvikling||'Ikke oppgitt')}</dd><dt>Kilde</dt><dd>Meld. St. 35 (2024–2025)${d.side?', side '+esc(d.side):''}</dd></dl>
+  ${d.vurdering?`<p><strong>Regjeringens vurdering:</strong> ${esc(d.vurdering)}</p>`:''}
+  <p style="margin-top:16px"><strong>Indikatorer i SSBs sett (${inds.length})</strong></p>${inds.length?`<ul class="rows" style="max-height:none">${inds.map(i=>`<li><button class="row" type="button" data-k="${i.k}">${mini(i.status)}<span class="id">${esc(i.id)}</span><span class="nm">${esc(i.navn||'')}</span></button></li>`).join('')}</ul>`:'<p class="shown">SSB har ingen indikatorer i settet for dette delmålet.</p>'}
+  <p style="margin-top:16px"><strong>KS anbefaler (${ks.length})</strong></p>${ks.length?`<ul style="margin:0;padding-left:20px;font-size:15px">${ks.map(x=>`<li>${esc(x.navn)}${x.sett?' <span style="color:#5c5c5c">('+esc(x.sett)+')</span>':''}</li>`).join('')}</ul>`:'<p class="shown">Ingen anbefalte KS-indikatorer for dette delmålet.</p>'}
+  <p style="margin-top:16px"><button class="btn" type="button" id="vis-prio">Vis ${np} strategiske prioriteringer for mål ${d.mal}</button></p>`;
+ }
+ $('vgrid').addEventListener('click',e=>{const b=e.target.closest('.vcell');if(!b)return;valgt=valgt===b.dataset.d?null:b.dataset.d;grid();detalj()});
+ $('vdetail').addEventListener('click',e=>{const r=e.target.closest('.row');if(r){const i=IND[+r.dataset.k];S.goal=i.mal-1;S.sel=i.k;render();$('oversikt').scrollIntoView({behavior:'smooth'});return}
+  if(e.target.id==='vis-prio'){P.mal=DM.find(x=>x.delmal===valgt).mal;prio();$('prio-ingress').scrollIntoView({behavior:'smooth'})}});
+ // forbedringspotensial
+ const FB=['Nærme, men med forbedringspotensial','Ikke nådd, stort forbedringspotensial'];
+ const gap=DM.filter(d=>FB.includes(d.maloppnaelse)).map((d,o)=>{const l=perDM.get(d.delmal)||[];return {d,o,n:l.length,m:l.filter(i=>i.status==='pub_meta').length,k:(ksDM.get(d.delmal)||[]).length}}).sort((a,b)=>a.n-b.n||a.o-b.o);
+ const uten=gap.filter(x=>x.n===0).length;
+ $('gap-ingress').textContent=`Regjeringen ser forbedringspotensial i ${gap.length} delmål. For ${uten} av dem har SSB ingen indikator i settet. Tabellen viser delmålene med færrest indikatorer først. Velg en rad for å se delmålet.`;
+ $('gap').innerHTML=gap.map(x=>`<tr data-d="${esc(x.d.delmal)}"><td class="nr">${esc(x.d.delmal)}</td><td>${esc(x.d.maloppnaelse)}</td><td>${esc(x.d.utvikling||'–')}</td><td style="text-align:right${x.n===0?';font-weight:700':''}">${x.n}</td><td style="text-align:right">${x.m}</td><td style="text-align:right">${x.k}</td></tr>`).join('');
+ $('gap').addEventListener('click',e=>{const r=e.target.closest('tr');if(!r)return;valgt=r.dataset.d;grid();detalj();$('vgrid').scrollIntoView({behavior:'smooth'})});
+ // prioriteringer
+ const P={q:'',kilde:'alle',niva:'alle',mal:null};
+ [...new Set(PR.map(p=>p.kilde))].forEach(k=>{const o=document.createElement('option');o.value=k;o.textContent=k;$('p-kilde').appendChild(o)});
+ [...new Set(PR.map(p=>p.niva).filter(Boolean))].forEach(k=>{const o=document.createElement('option');o.value=k;o.textContent=k;$('p-niva').appendChild(o)});
+ const ukob=PR.filter(p=>!p.mal.length).length;
+ $('prio-ingress').textContent=`${PR.length} prioriteringer og tiltak fra Meld. St. 40, Meld. St. 35 og VNR 2026. De fleste er koblet til mål, ikke delmål. ${ukob} er ikke koblet til noe mål. Tekstene står på originalspråket.`;
+ const pm=p=>(P.kilde==='alle'||p.kilde===P.kilde)&&(P.niva==='alle'||p.niva===P.niva)&&(!P.q||((p.tekst||'')+' '+(p.tema||'')+' '+(p.delomrade||'')).toLowerCase().includes(P.q.toLowerCase()));
+ function prio(){
+  const base=PR.filter(pm),max=Math.max(1,...G.map((x,g)=>base.filter(p=>p.mal.includes(g+1)).length));
+  $('pbars').innerHTML=G.map((x,g)=>{const n=base.filter(p=>p.mal.includes(g+1)).length;return `<button type="button" class="bar" data-m="${g+1}" aria-pressed="${P.mal===g+1}" aria-label="Mål ${g+1}: ${n} prioriteringer"><strong>${g+1}</strong> · ${n}<span class="t" style="width:${Math.round(100*n/max)}%"></span></button>`}).join('')+`<button type="button" class="bar" data-m="0" aria-pressed="${P.mal===0}"><strong>Uten mål</strong> · ${base.filter(p=>!p.mal.length).length}</button>`;
+  const l=base.filter(p=>P.mal==null||(P.mal===0?!p.mal.length:p.mal.includes(P.mal)));
+  $('pshown').textContent=`Viser ${l.length} av ${PR.length}`+(P.mal?` · mål ${P.mal}`:P.mal===0?' · uten mål':'');
+  $('ptbody').innerHTML=l.map(p=>`<tr><td style="white-space:nowrap">${esc(p.kilde)}</td><td>${esc(p.tema||'')}${p.delomrade?'<br><span style="color:#5c5c5c">'+esc(p.delomrade)+'</span>':''}</td><td>${esc(p.tekst||'')}</td><td>${esc(p.mal.join(', '))}</td><td style="text-align:right">${esc(p.side||'')}</td></tr>`).join('');
+ }
+ $('pbars').addEventListener('click',e=>{const b=e.target.closest('.bar');if(!b)return;const m=+b.dataset.m;P.mal=P.mal===m?null:m;prio()});
+ $('p-q').addEventListener('input',e=>{P.q=e.target.value.trim();prio()});
+ $('p-kilde').addEventListener('change',e=>{P.kilde=e.target.value;prio()});
+ $('p-niva').addEventListener('change',e=>{P.niva=e.target.value;prio()});
+ grid();detalj();prio();
 })();
 }).catch(e=>{document.getElementById('shown').textContent='Klarte ikke å hente data/indikatorer.json ('+e.message+'). Siden må åpnes via GitHub Pages eller en lokal webserver.'});
 </script>

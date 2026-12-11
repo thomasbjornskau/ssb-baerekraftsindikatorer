@@ -21,6 +21,28 @@ def publink(v):
     for u in re.findall(r'https?://\S+',str(v or '')):
         if 'ssb.no' in u and 'sharepoint' not in u: return u.rstrip(').,')
     return None
+
+def liste(v):
+    return [x.strip() for x in str(v if v is not None else '').split(',') if x.strip()]
+def tillegg(wb):
+    def rader(navn):
+        return [list(r) for r in wb[navn].iter_rows(values_only=True)] if navn in wb.sheetnames else []
+    def tekst(v): return None if v is None else str(v)
+    delmal, prio, ks = [], [], []
+    for r in rader('Status Meld. St. 35')[4:]:
+        if not s(r[2]): continue
+        delmal.append({'mal': int(r[0]), 'delmal': s(r[2]), 'tekst': s(r[3]), 'maloppnaelse': s(r[5]), 'utvikling': s(r[6]),
+                       'vurdering': s(r[7]), 'side': tekst(r[8])})
+    for r in rader('Strategiske prioriteringer')[4:]:
+        if not s(r[0]): continue
+        mal = [int(x) for x in liste(r[6]) if x.isdigit() and 1 <= int(x) <= 17]
+        prio.append({'kilde': s(r[0]), 'niva': s(r[1]), 'tema': s(r[2]), 'delomrade': s(r[3]), 'tekst': s(r[4]),
+                     'omfang': s(r[5]), 'mal': mal, 'delmal': liste(r[7]), 'side': tekst(r[8]), 'sprak': s(r[9])})
+    for r in rader('KS anbefalte indikatorer')[4:]:
+        if not s(r[0]) or s(r[0]) == 'Kilde:': continue
+        ks.append({'navn': s(r[0]), 'sett': s(r[1]), 'delmal': liste(r[11] if r[11] else r[3]), 'fn_indikatorer': liste(r[12]),
+                   'tbl': s(r[4]), 'tidsintervall': s(r[7]), 'niva': s(r[8]), 'kvalitet': s(r[9]), 'kilde': s(r[10]), 'merknad': s(r[13])})
+    return delmal, prio, ks
 inds=[]; forslag=collections.Counter(); henv=0
 for r in rows:
     t=TYPEMAP[r[ci('G')]]
@@ -58,7 +80,8 @@ for r in rows:
       'custodian': s(r[ci('X')]), 'unsd_kode': s(r[ci('J')]), 'lenke': publink(r[ci('R')]) if t!='global' else None,
     })
 meta={'kilde':f'Bærekraftsindikatorer – all informasjon (arbeidsbok, {dato}), fanen Vurdering','dato':dato,'forslag_per_mal':{str(k):forslag[k] for k in range(1,18)},'henvisninger':henv}
-json.dump({'meta':meta,'indikatorer':inds},open(out+'/indikatorer.json','w'),ensure_ascii=False,indent=1)
+dm,pr,ksl=tillegg(wb)
+json.dump({'meta':meta,'indikatorer':inds,'delmal':dm,'prioriteringer':pr,'ks':ksl},open(out+'/indikatorer.json','w'),ensure_ascii=False,indent=1)
 with open(out+'/indikatorer.csv','w',newline='') as f:
     w=csv.DictWriter(f,fieldnames=list(inds[0].keys())); w.writeheader(); w.writerows(inds)
 print(len(inds), collections.Counter(i['type'] for i in inds), collections.Counter(i['status'] for i in inds), sum(forslag.values()), henv)
