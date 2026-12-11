@@ -81,6 +81,7 @@ td.nr{font-weight:700;white-space:nowrap}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{min-height:36px;padding:4px 10px;border:1px solid #9a9a9a;border-radius:6px;background:#fff;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}
 .chip:hover{border-color:var(--ink)}
+.chip.off{display:inline-flex;align-items:center;font-weight:600;color:#6b6b6b;border-style:dashed;cursor:default}
 .links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
 .links li{border:1px solid var(--line);border-radius:10px;padding:14px 16px}.links a{font-weight:700}.links span{display:block;font-size:14px;color:var(--ink3);margin-top:4px}
 .tablewin{max-height:min(560px,70vh);overflow:auto;margin-top:8px}
@@ -116,7 +117,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <div class="controls">
 <div class="field"><label for="f-q">Søk</label><input type="search" id="f-q" placeholder="Nummer eller navn"></div>
 <div class="field"><label for="f-type">Indikatortype</label>
-<select id="f-type"><option value="alle">Alle</option><option value="global">Globale (indre ring)</option><option value="nasjonal">Nasjonale og varianter (ytre ring)</option></select></div>
+<select id="f-type"><option value="alle">Alle</option><option value="ren_global">Rene globale (indre ring)</option><option value="kombinert">Kombinerte (midtre ring)</option><option value="ren_nasjonal">Rene nasjonale (ytre ring)</option></select></div>
 <div class="field"><label for="f-status">Publisering</label>
 <select id="f-status"><option value="alle">Alle</option></select></div>
 <div class="field"><label for="f-fn">FN-revisjonen 2025</label>
@@ -126,11 +127,11 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <p class="shown" id="shown" aria-live="polite"></p>
 
 <div class="overview">
-<div class="wheel"><svg id="wheel" viewBox="0 0 640 640" role="img" aria-labelledby="wheel-t"><title id="wheel-t">Hjul med 17 bærekraftsmål. Indre ring viser globale indikatorer, ytre ring nasjonale indikatorer og varianter. Hver prikk er én indikator, og formen viser publiseringsstatus.</title></svg></div>
+<div class="wheel"><svg id="wheel" viewBox="0 0 640 640" role="img" aria-labelledby="wheel-t"><title id="wheel-t">Hjul med 17 bærekraftsmål. Indre ring viser rene globale indikatorer, midtre ring kombinerte og ytre ring rene nasjonale. Hver prikk er én indikator, og formen viser publiseringsstatus.</title></svg></div>
 <div class="side">
 <div>
 <h3>Slik leser du hjulet</h3>
-<p style="margin:0 0 14px;font-size:15px;color:#333">Hvert felt er ett mål. Indre ring viser globale indikatorer, ytre ring nasjonale indikatorer og nasjonale varianter. Formen på prikken viser publiseringsstatus. Fargen viser bare hvilket mål det gjelder.</p>
+<p style="margin:0 0 14px;font-size:15px;color:#333">Hvert felt er ett mål, og hver prikk er én indikator. Indre ring viser rene globale indikatorer, midtre ring kombinerte (global med nasjonal variant) og ytre ring rene nasjonale. Formen på prikken viser publiseringsstatus. Fargen viser bare hvilket mål det gjelder.</p>
 <ul class="legend" id="legend"></ul>
 </div>
 <div>
@@ -156,7 +157,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <p>Bærekraftsmålene måles på tre nivåer. Hvert nivå har sin egen indikatorliste og sin egen eier. Denne siden dekker de to første. Det tredje er tatt med fordi kommunene kan bruke de samme indikatorene.</p>
 <div class="flow">
 <div class="lvl"><p class="tag">GLOBALT</p><h3>FNs indikatorrammeverk</h3><p class="big">234</p><p>unike indikatorer, revidert i 2025. Noen står under flere delmål, så listen har 251 plasser. Forvaltes av FNs statistikkommisjon og ekspertgruppen IAEG-SDGs.</p><p>Indre ring i hjulet.</p></div>
-<div class="lvl"><p class="tag">NASJONALT</p><h3>Norges nasjonale indikatorer</h3><p class="big" id="lvl-nat"></p><p>nasjonale indikatorer og varianter, bygd på målepunktene i Meld. St. 40 (2020–2021). SSB lager og publiserer dem.</p><p>Ytre ring i hjulet.</p></div>
+<div class="lvl"><p class="tag">NASJONALT</p><h3>SSBs indikatorsett</h3><p class="big" id="lvl-nat"></p><p>indikatorer, telt én gang hver: rene globale, kombinerte og rene nasjonale. De nasjonale bygger på målepunktene i Meld. St. 40 (2020–2021).</p><p>Alle tre ringene i hjulet.</p></div>
 <div class="lvl"><p class="tag">LOKALT</p><h3>Kommuner og fylker</h3><p class="big">7 sett</p><p>med rundt 1 100 indikatorer er klassifisert med taksonomien SSB utviklet for KS. Kommunene velger selv hvilke de bruker.</p><p>Ikke med i hjulet.</p></div>
 </div>
 <p style="font-size:14px;color:var(--ink3)">På europeisk nivå følger Eurostat EUs utvikling med 102 indikatorer. Mange av dem tilsvarer globale eller nasjonale indikatorer her.</p>
@@ -220,6 +221,9 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <div style="max-width:760px;font-size:15px;color:#333">
 <p>Dataene er hentet fra arbeidsboka «Bærekraftsindikatorer – all informasjon» (<span class="dato"></span>). Den samler FNs globale liste, indikatorrapporten for de nasjonale indikatorene og SSBs indikatorliste for de globale indikatorene.</p>
 <p>Publiseringsstatus for globale indikatorer kommer fra SSBs indikatorliste. Den registrerer ikke metadata, publiseringsdato eller kvalitetsklasse. Derfor står publiserte globale indikatorer med «metadata ikke registrert». Nasjonale varianter regnes som publisert fordi alle har lenke til ssb.no.</p>
+<p><strong>Slik telles indikatorene.</strong> Arbeidsboka har én rad per indikator og type, så samme indikator kan stå flere ganger: som global indikator og som én eller flere nasjonale varianter. Her telles hver indikator én gang, etter nummer. En global indikator med nasjonal variant er <em>kombinert</em>. En global indikator SSB publiserer uten variant er <em>ren global</em>. En nasjonal indikator med bokstav er <em>ren nasjonal</em>. FN-indikatorer som SSB ikke publiserer, er ikke med i settet.</p>
+<p>Disse radene passer ikke i reglene og er holdt utenfor til de er avklart:</p>
+<ul id="avklar"></ul>
 <p>Kontaktpersoner, saksnumre, interne lenker og arbeidsnotater er ikke med. Det er heller ikke regjeringens vurdering av måloppnåelse.</p>
 </div>
 
@@ -233,13 +237,39 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <script>
 fetch('../data/indikatorer.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(D=>{
 document.querySelectorAll('.dato').forEach(e=>e.textContent=D.meta.dato||'');
-const IND=D.indikatorer.map((x,i)=>Object.assign({k:i},x));
+// Én enhet per indikator: rene globale, kombinerte (global med nasjonal variant) og rene nasjonale
+const ROWS=D.indikatorer, isG=r=>r.type==='global'||r.type==='tematisk';
+const gIds=new Set(ROWS.filter(isG).map(r=>r.id)), vIds=new Set(ROWS.filter(r=>r.type==='variant').map(r=>r.id));
+const U=new Map(), AVKLAR=[];
+const add=(id,kat,r)=>{let u=U.get(id);if(!u){u={id,kat,mal:r.mal,delmal:r.delmal,rader:[]};U.set(id,u)}u.rader.push(r)};
+ROWS.forEach(r=>{
+ if(isG(r)){if(vIds.has(r.id))add(r.id,'kombinert',r);else if(r.publisert==='ja'||r.publisert==='delvis')add(r.id,'ren_global',r)}
+ else if(r.type==='variant'){if(gIds.has(r.id))add(r.id,'kombinert',r);else AVKLAR.push([r,'Nasjonal variant uten tilsvarende global indikator'])}
+ else if(r.type==='nasjonal'){if(!r.id)AVKLAR.push([r,'Mangler indikatornummer']);else if(gIds.has(r.id))AVKLAR.push([r,'Nasjonal indikator med globalt nummer']);else add(r.id,'ren_nasjonal',r)}
+});
+const first=(l,f)=>(l.find(r=>r[f])||{})[f]||null;
+const IND=[...U.values()].map((u,k)=>{
+ const g=u.rader.find(isG),nat=u.rader.filter(r=>!isG(r)),pubs=nat.filter(r=>r.status.startsWith('pub_'));
+ let status;
+ if(u.kat==='ren_global')status=g.status;
+ else if(pubs.length)status=pubs.some(r=>r.status==='pub_nometa')?'pub_nometa':pubs.some(r=>r.status==='pub_ukjent')?'pub_ukjent':'pub_meta';
+ else status=(g&&g.status.startsWith('pub_'))?g.status:(nat[0]?nat[0].status:'ukjent');
+ return {k,id:u.id,kat:u.kat,type:u.kat,mal:u.mal,delmal:u.delmal,status,
+  navn:g?(g.navn||g.navn_en):first(nat,'navn'),navn_en:g?g.navn_en:null,
+  varianter:u.kat==='kombinert'?[...new Set(nat.map(r=>r.navn).filter(Boolean))]:[],
+  metadata:nat.length?(nat.some(r=>r.metadata==='nei')?'nei':nat.some(r=>r.metadata==='ja')?'ja':null):null,
+  publisert_dato:nat.map(r=>r.publisert_dato).filter(Boolean).sort().pop()||null,
+  annex2026:g?g.annex2026:null,fn_samsvar:g?g.fn_samsvar:null,kvalitetsklasse:first(nat,'kvalitetsklasse'),
+  produsent:(g&&g.produsent)||first(nat,'produsent'),ssb_seksjon:(g&&g.ssb_seksjon)||first(nat,'ssb_seksjon'),
+  custodian:g?g.custodian:null,lenke:first(nat,'lenke')};
+});
+const UTENFOR=ROWS.filter(r=>isG(r)&&!U.has(r.id)).length;
 const G=[['Utrydde fattigdom','#E5243B'],['Utrydde sult','#DDA63A'],['God helse og livskvalitet','#4C9F38'],['God utdanning','#C5192D'],['Likestilling mellom kjønnene','#FF3A21'],['Rent vann og gode sanitærforhold','#26BDE2'],['Ren energi til alle','#FCC30B'],['Anstendig arbeid og økonomisk vekst','#A21942'],['Industri, innovasjon og infrastruktur','#FD6925'],['Mindre ulikhet','#DD1367'],['Bærekraftige byer og lokalsamfunn','#FD9D24'],['Ansvarlig forbruk og produksjon','#BF8B2E'],['Stoppe klimaendringene','#3F7E44'],['Livet i havet','#0A97D9'],['Livet på land','#56C02B'],['Fred, rettferdighet og velfungerende institusjoner','#00689D'],['Samarbeid for å nå målene','#19486A']];
 const ST={pub_meta:'Publisert med metadata',pub_nometa:'Publisert, metadata mangler',pub_ukjent:'Publisert, metadata ikke registrert',ikke_pub:'Ikke publisert på ssb.no',ukjent:'Publiseringsstatus ikke registrert'};
 const ORD={pub_meta:0,pub_nometa:1,pub_ukjent:2,ikke_pub:3,ukjent:4};
-const TY={global:'Global',tematisk:'Global (tematisk)',variant:'Nasjonal variant',nasjonal:'Nasjonal'};
+const TY={ren_global:'Ren global',kombinert:'Kombinert',ren_nasjonal:'Ren nasjonal'};
 const FNS={'Uendret':'Uendret','Endret ordlyd i 2025-revisjonen':'Endret ordlyd','Revidert i 2025-revisjonen – kontroller':'Revidert – kontrolleres','Ny – ikke i SharePoint-lista':'Ny – mangler i SSBs liste','Erstattet i 2025-revisjonen – SharePoint-info ikke overført':'Erstattet'};
-const ring=i=>(i.type==='global'||i.type==='tematisk')?'inner':'outer';
+const RINGS=['inner','middle','outer'],ring=i=>i.kat==='ren_global'?'inner':i.kat==='kombinert'?'middle':'outer';
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const S={q:'',type:'alle',status:'alle',fn:'alle',goal:null,sel:null};
 const $=id=>document.getElementById(id);
@@ -266,12 +296,12 @@ function place(list,g,r0,r1){
 }
 const byId=(a,b)=>a.delmal===b.delmal?(a.id<b.id?-1:a.id>b.id?1:0):(a.k-b.k);
 for(let g=0;g<17;g++){
- place(IND.filter(i=>i.mal===g+1&&ring(i)==='inner').sort(byId),g,74,198);
- place(IND.filter(i=>i.mal===g+1&&ring(i)==='outer').sort(byId),g,210,312);
+ place(IND.filter(i=>i.mal===g+1&&ring(i)==='inner').sort(byId),g,72,136);
+ place(IND.filter(i=>i.mal===g+1&&ring(i)==='middle').sort(byId),g,146,222);
+ place(IND.filter(i=>i.mal===g+1&&ring(i)==='outer').sort(byId),g,232,314);
 }
 function match(i){
- if(S.type==='global'&&ring(i)!=='inner')return false;
- if(S.type==='nasjonal'&&ring(i)!=='outer')return false;
+ if(S.type!=='alle'&&i.kat!==S.type)return false;
  if(S.status!=='alle'&&i.status!==S.status)return false;
  if(S.fn==='berort'&&!(i.fn_samsvar&&i.fn_samsvar!=='Uendret'))return false;
  if(S.fn==='Uendret'&&i.fn_samsvar!=='Uendret')return false;
@@ -280,13 +310,14 @@ function match(i){
 }
 // KPIs
 (function(){
- const n=f=>IND.filter(f).length,inner=i=>ring(i)==='inner',outer=i=>ring(i)==='outer';
- const split=f=>`${n(i=>f(i)&&inner(i))} globale · ${n(i=>f(i)&&outer(i))} nasjonale`;
+ const n=f=>IND.filter(f).length;
+ const split=f=>`${n(i=>f(i)&&i.kat==='ren_global')} rene globale · ${n(i=>f(i)&&i.kat==='kombinert')} kombinerte · ${n(i=>f(i)&&i.kat==='ren_nasjonal')} rene nasjonale`;
+ const fnAll=ROWS.filter(r=>isG(r)&&r.fn_samsvar&&r.fn_samsvar!=='Uendret').length;
  const pub=i=>i.status.startsWith('pub_'),pm=i=>i.status==='pub_meta',fn=i=>i.fn_samsvar&&i.fn_samsvar!=='Uendret';
- const K=[[IND.length,'Indikatorer i oversikten',split(()=>true)],[n(pub),'Publisert på ssb.no',split(pub)],[n(pm),'Publisert med metadata','Metadata er bare registrert for nasjonale indikatorer'],[n(fn),'Berørt av FNs revisjon i 2025','Globale indikatorer som må følges opp']];
+ const K=[[IND.length,'Indikatorer i SSBs sett',split(()=>true)],[n(pub),'Publisert på ssb.no',split(pub)],[n(pm),'Publisert med metadata','Metadata registreres bare for nasjonale indikatorer og varianter'],[n(fn),'Berørt av FNs revisjon i 2025',`I settet. ${fnAll} i hele FN-listen`]];
  $('kpis').innerHTML=K.map(k=>`<div class="kpi"><p class="v">${k[0]}</p><p class="l">${k[1]}</p><p class="s">${k[2]}</p></div>`).join('');
  const fs=Object.values(D.meta.forslag_per_mal).reduce((a,b)=>a+b,0);
- $('kpinote').textContent=`I tillegg kommer ${fs} forslag fra Meld. St. 40 som ikke er laget. De vises som antall per mål, ikke som prikker.`;
+ $('kpinote').textContent=`Hver indikator telles én gang. En global indikator med nasjonal variant er én kombinert indikator. Utenfor settet: ${UTENFOR} FN-indikatorer som SSB ikke publiserer, ${fs} forslag fra Meld. St. 40 som ikke er laget, og ${AVKLAR.length} rader som må avklares (se Om dataene).`;
 })();
 $('legend').innerHTML=Object.keys(ST).map(k=>`<li>${mini(k)}<span>${ST[k]}</span></li>`).join('');
 // goals
@@ -296,7 +327,7 @@ $('goals').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
 function sectorPath(g){const a0=g*TH,a1=(g+1)*TH,r0=54,r1=318,p=(r,a)=>pt(r,a).map(v=>v.toFixed(1)).join(' ');return `M ${p(r0,a0)} L ${p(r1,a0)} A ${r1} ${r1} 0 0 1 ${p(r1,a1)} L ${p(r0,a1)} A ${r0} ${r0} 0 0 0 ${p(r0,a0)} Z`}
 function renderWheel(){
  let h=G.map((x,g)=>`<path d="${sectorPath(g)}" fill="${x[1]}" fill-opacity="${S.goal===g?0.38:S.goal==null?0.16:0.06}" stroke="#fff" stroke-width="2" data-g="${g}" style="cursor:pointer"/>`).join('');
- h+=`<circle cx="${C}" cy="${C}" r="204" fill="none" stroke="#fff" stroke-width="5"/><circle cx="${C}" cy="${C}" r="52" fill="#fff"/>`;
+ h+=`<circle cx="${C}" cy="${C}" r="141" fill="none" stroke="#fff" stroke-width="5"/><circle cx="${C}" cy="${C}" r="227" fill="none" stroke="#fff" stroke-width="5"/><circle cx="${C}" cy="${C}" r="52" fill="#fff"/>`;
  h+=`<text x="${C}" y="${C-3}" text-anchor="middle" font-size="18" font-weight="700" fill="#1a1a1a">17 mål</text><text x="${C}" y="${C+16}" text-anchor="middle" font-size="12" fill="#5c5c5c">${IND.filter(match).length} vises</text>`;
  h+=G.map((x,g)=>{const p=pt(63,g*TH+TH/2);return `<text x="${p[0].toFixed(1)}" y="${p[1].toFixed(1)}" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="700" fill="#1a1a1a" pointer-events="none">${g+1}</text>`}).join('');
  h+=IND.map(i=>{const on=match(i)&&(S.goal==null||i.mal===S.goal+1);const sel=S.sel===i.k;
@@ -304,22 +335,21 @@ function renderWheel(){
  $('wheel').innerHTML=$('wheel').querySelector('title').outerHTML+h;
 }
 $('wheel').addEventListener('click',e=>{const d=e.target.closest('.dot');if(d){const i=IND[+d.dataset.k];S.goal=i.mal-1;S.sel=i.k;render();return}const s=e.target.closest('path[data-g]');if(s){const g=+s.dataset.g;S.goal=S.goal===g?null:g;S.sel=null;render()}});
-function sorted(list){return list.slice().sort((a,b)=>(ring(a)===ring(b)?0:ring(a)==='inner'?-1:1)||byId(a,b))}
+function sorted(list){return list.slice().sort((a,b)=>(RINGS.indexOf(ring(a))-RINGS.indexOf(ring(b)))||byId(a,b))}
 function renderList(){
  const el=$('list');
- if(S.goal==null){el.innerHTML=`<h3>Om indikatorsettet</h3><p>Oversikten samler SSBs globale indikatorer (ssb.no/sdg) og nasjonale indikatorer (ssb.no/baerekraftsmaalene) med felles nummerering.</p><p>Velg et mål i hjulet eller med knappene for å se indikatorene i målet. Velg så en indikator for å se detaljene. Du kan også klikke direkte på en prikk.</p>`;return}
+ if(S.goal==null){el.innerHTML=`<h3>Om indikatorsettet</h3><p>Settet er SSBs indikatorer på ssb.no/sdg og ssb.no/baerekraftsmaalene, telt én gang hver: rene globale, kombinerte (en global indikator med nasjonal variant) og rene nasjonale.</p><p>Velg et mål i hjulet eller med knappene for å se indikatorene i målet. Velg så en indikator for å se detaljene. Du kan også klikke direkte på en prikk.</p>`;return}
  const g=S.goal,rows=sorted(IND.filter(i=>i.mal===g+1&&match(i))),fs=D.meta.forslag_per_mal[String(g+1)]||0;
  const grp=(t,l)=>l.length?`<li><h4>${t} (${l.length})</h4></li>`+l.map(i=>`<li><button class="row" type="button" data-k="${i.k}" aria-pressed="${S.sel===i.k}">${mini(i.status)}<span class="id">${esc(i.id||'uten nr.')}</span><span class="nm">${esc(i.navn||i.navn_en||'')}</span></button></li>`).join(''):'';
- el.innerHTML=`<p class="sub">Mål ${g+1}</p><h3>${esc(G[g][0])}</h3><p>${rows.length} indikatorer passer med filtrene. ${fs} forslag fra Meld. St. 40 er ikke laget.</p><ul class="rows">${grp('Globale',rows.filter(i=>ring(i)==='inner'))}${grp('Nasjonale og varianter',rows.filter(i=>ring(i)==='outer'))}</ul>`;
+ el.innerHTML=`<p class="sub">Mål ${g+1}</p><h3>${esc(G[g][0])}</h3><p>${rows.length} indikatorer passer med filtrene. ${fs} forslag fra Meld. St. 40 er ikke laget.</p><ul class="rows">${grp('Rene globale',rows.filter(i=>i.kat==='ren_global'))}${grp('Kombinerte',rows.filter(i=>i.kat==='kombinert'))}${grp('Rene nasjonale',rows.filter(i=>i.kat==='ren_nasjonal'))}</ul>`;
 }
 $('list').addEventListener('click',e=>{const b=e.target.closest('.row');if(b){const k=+b.dataset.k;S.sel=S.sel===k?null:k;render()}});
 function renderDetail(){
  const el=$('detail');
  if(S.sel==null){el.innerHTML=`<h3>Detaljer</h3><p>Velg en indikator for å se publisering, metadata, FN-samsvar, kvalitetsklasse og hvem som produserer den.</p><p>Felt som ikke er registrert, står som det. Da er hullene synlige uten leting.</p>`;return}
  const i=IND[S.sel],ir=v=>v==null||v===''?'<dd class="miss">Ikke registrert</dd>':`<dd>${v}</dd>`;
- const f=[['Type',esc(TY[i.type])],['Delmål',esc(i.delmal)],['Publisering',esc(ST[i.status])],['Publisert dato',esc(i.publisert_dato)],['Metadata',i.metadata?(i.metadata==='ja'?'På plass':'Mangler'):null],['I Statistical Annex 2026',i.annex2026?(i.annex2026==='ja'?'Ja':'Nei'):null],['FN-revisjonen 2025',esc(FNS[i.fn_samsvar]||'')],['Kvalitetsklasse',i.kvalitetsklasse?'Klasse '+i.kvalitetsklasse:'Ikke vurdert'],['Nasjonal produsent',esc(i.produsent)],['SSB-seksjon',esc(i.ssb_seksjon)],['Custodian agency',esc(i.custodian)],['Lenke',i.lenke?`<a href="${esc(i.lenke)}">${i.lenke.includes('statbank')?'Tabell i Statistikkbanken':'Side på ssb.no'}</a>`:null]];
- const gl=i.type==='global'||i.type==='tematisk';
- const hide=gl?['Publisert dato','Metadata','Lenke']:['I Statistical Annex 2026','FN-revisjonen 2025','Custodian agency','Nasjonal produsent'];
+ const f=[['Kategori',esc(TY[i.type])],['Delmål',esc(i.delmal)],['Publisering',esc(ST[i.status])],['Publisert dato',esc(i.publisert_dato)],['Metadata',i.metadata?(i.metadata==='ja'?'På plass':'Mangler'):null],['Nasjonal variant',i.varianter.length?i.varianter.map(esc).join('<br>'):null],['I Statistical Annex 2026',i.annex2026?(i.annex2026==='ja'?'Ja':'Nei'):null],['FN-revisjonen 2025',esc(FNS[i.fn_samsvar]||'')],['Kvalitetsklasse',i.kvalitetsklasse?'Klasse '+i.kvalitetsklasse:'Ikke vurdert'],['Produsent',esc(i.produsent)],['SSB-seksjon',esc(i.ssb_seksjon)],['Custodian agency',esc(i.custodian)],['Lenke',i.lenke?`<a href="${esc(i.lenke)}">${i.lenke.includes('statbank')?'Tabell i Statistikkbanken':'Side på ssb.no'}</a>`:null]];
+ const hide=i.kat==='ren_global'?['Publisert dato','Metadata','Lenke','Nasjonal variant']:i.kat==='ren_nasjonal'?['I Statistical Annex 2026','FN-revisjonen 2025','Custodian agency','Nasjonal variant']:[];
  if(!(i.produsent||'').includes('SSB'))hide.push('SSB-seksjon');
  const show=f.filter(x=>!hide.includes(x[0]));
  el.innerHTML=`<p class="sub">${esc(TY[i.type])} · mål ${i.mal}</p><h3>${esc(i.id||'Uten nummer')}</h3><p style="font-weight:600">${esc(i.navn||'')}</p>${i.navn_en&&i.navn_en!==i.navn?`<p style="color:#5c5c5c">${esc(i.navn_en)}</p>`:''}<dl>${show.map(x=>`<dt>${x[0]}</dt>${ir(x[1])}`).join('')}</dl>`;
@@ -345,14 +375,15 @@ render();
 
 // sections
 (function(){
- $('lvl-nat').textContent=IND.filter(i=>ring(i)==='outer').length;
+ $('lvl-nat').textContent=IND.length;
+ $('avklar').innerHTML=AVKLAR.map(([r,g])=>`<li>${esc(r.id||'Uten nummer')} ${esc(r.navn||'')} (delmål ${esc(r.delmal)}): ${esc(g)}</li>`).join('');
  const G2=[['Ny – ikke i SharePoint-lista','Nye indikatorer som mangler i SSBs liste','Må legges inn og vurderes.'],['Erstattet i 2025-revisjonen – SharePoint-info ikke overført','Erstattet med ny indikator med samme nummer','SSBs opplysninger gjelder den gamle indikatoren og er ikke overført.'],['Revidert i 2025-revisjonen – kontroller','Revidert innhold','Definisjonen er endret. Beregningen må kontrolleres.'],['Endret ordlyd i 2025-revisjonen','Endret ordlyd','Bare formuleringen er endret. Navnet bør oppdateres.']];
  let tot=0;
- $('rev').innerHTML=G2.map(g=>{const l=IND.filter(i=>i.fn_samsvar===g[0]);tot+=l.length;return `<div class="grp"><h3>${g[1]} (${l.length})</h3><p>${g[2]}</p><div class="chips">${l.map(i=>`<button type="button" class="chip" data-k="${i.k}" title="${esc(i.navn||i.navn_en||'')}">${esc(i.id)}</button>`).join('')}</div></div>`}).join('');
+ $('rev').innerHTML=G2.map(g=>{const l=ROWS.filter(r=>isG(r)&&r.fn_samsvar===g[0]);tot+=l.length;const inn=l.filter(r=>U.has(r.id)).length;return `<div class="grp"><h3>${g[1]} (${l.length}, ${inn} i settet)</h3><p>${g[2]}</p><div class="chips">${l.map(r=>{const u=IND.find(i=>i.id===r.id);return u?`<button type="button" class="chip" data-k="${u.k}" title="${esc(r.navn||r.navn_en||'')}">${esc(r.id)}</button>`:`<span class="chip off" title="Ikke i SSBs sett: ${esc(r.navn||r.navn_en||'')}">${esc(r.id)}</span>`}).join('')}</div></div>`}).join('');
  $('rev-n').textContent=tot;
- $('rev').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const i=IND[+b.dataset.k];Object.assign(S,{q:'',type:'alle',status:'alle',fn:'alle',goal:i.mal-1,sel:i.k});['f-type','f-status','f-fn'].forEach(id=>$(id).value='alle');$('f-q').value='';render();$('oversikt').scrollIntoView({behavior:'smooth'})});
- const c=t=>IND.filter(i=>i.type===t).length, fs=Object.values(D.meta.forslag_per_mal).reduce((a,b)=>a+b,0);
- const T=[['Global','1.2.2','Indikator fra FNs liste',c('global')],['Global, tematisk','4.3.2','Tilleggsindikator fra UNESCO som Norge rapporterer',c('tematisk')],['Nasjonal variant','1.2.2','Norsk versjon av en global indikator. Har samme nummer som den globale',c('variant')],['Nasjonal','1.2.a','Egen norsk indikator for delmålet, fra målepunktene i Meld. St. 40',c('nasjonal')],['Forslag, ikke laget','–','Foreslått i Meld. St. 40, men ennå ikke laget. Vises bare som antall',fs]];
+ $('rev').addEventListener('click',e=>{const b=e.target.closest('button.chip');if(!b)return;const i=IND[+b.dataset.k];Object.assign(S,{q:'',type:'alle',status:'alle',fn:'alle',goal:i.mal-1,sel:i.k});['f-type','f-status','f-fn'].forEach(id=>$(id).value='alle');$('f-q').value='';render();$('oversikt').scrollIntoView({behavior:'smooth'})});
+ const c=t=>IND.filter(i=>i.kat===t).length, fs=Object.values(D.meta.forslag_per_mal).reduce((a,b)=>a+b,0);
+ const T=[['Ren global','1.1.1','Global indikator som SSB publiserer, uten nasjonal variant',c('ren_global')],['Kombinert','1.2.2','Global indikator med én eller flere nasjonale varianter. Telles én gang',c('kombinert')],['Ren nasjonal','1.2.a','Egen norsk indikator for delmålet, fra målepunktene i Meld. St. 40',c('ren_nasjonal')],['Forslag, ikke laget','–','Foreslått i Meld. St. 40, men ennå ikke laget. Vises bare som antall',fs]];
  $('typer-body').innerHTML=T.map(r=>`<tr><td><strong>${r[0]}</strong></td><td class="nr">${r[1]}</td><td>${r[2]}</td><td style="text-align:right">${r[3]}</td></tr>`).join('');
 })();
 }).catch(e=>{document.getElementById('shown').textContent='Klarte ikke å hente data/indikatorer.json ('+e.message+'). Siden må åpnes via GitHub Pages eller en lokal webserver.'});

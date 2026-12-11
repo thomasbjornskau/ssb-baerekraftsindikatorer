@@ -22,7 +22,10 @@ window.INNSPILL_SPORSMAL = {
   "tittel": "Kapittel 2 · Indikatortypene",
   "fil": "kapittel-2.md",
   "ks": [
-   "Er skillet mellom nasjonal variant og nasjonal indikator riktig beskrevet?",
+   "Er inndelingen i rene globale, kombinerte og rene nasjonale riktig, og stemmer 253 med fagets egen telling?",
+   "Skal 3.4.1 for kvinner og for menn regnes som nasjonale varianter, slik at 3.4.1 blir kombinert?",
+   "Skal 17.19.2.a og 17.19.2.b regnes som rene nasjonale indikatorer?",
+   "Hva skal skje med de seks nasjonale indikatorene uten nummer?",
    "Bør henvisningene vises i status, eller er det riktig å holde dem utenfor?"
   ]
  },

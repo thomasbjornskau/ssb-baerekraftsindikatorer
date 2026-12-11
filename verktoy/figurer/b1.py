@@ -25,10 +25,10 @@ r(440,735,960,240,D1,D2,1)
 t(1384,758,"NORGE",15,OS,"600",GR,"end")
 # left labels
 rows=[(1,215,"Mål","17","i Agenda 2030 (2015)"),(2,395,"Delmål","169","konkrete mål under målene"),
-      (3,575,"Globale indikatorer","234","unike, revidert i 2025"),(4,760,"Norges indikatorer","246","87 varianter · 159 nasjonale")]
+      (3,575,"Globale indikatorer","234","unike, revidert i 2025"),(4,760,"SSBs indikatorsett","253","26 rene globale · 77 kombinerte")]
 for n,y,name,num,sub in rows:
     mark(80,y+12,n); t(108,y+20,name,24,RB,"bold"); t(108,y+76,num,52,TC,"bold"); t(108,y+106,sub,17,OS,"normal",GR)
-t(108,760+140,"+ 236 forslag som",17,OS,"normal",GR); t(108,760+164,"ikke er laget",17,OS,"normal",GR)
+t(108,760+130,"150 rene nasjonale",17,OS,"normal",GR); t(108,760+164,"+ 236 forslag som ikke",17,OS,"normal",GR); t(108,760+188,"er laget",17,OS,"normal",GR)
 # connectors (structure)
 l(680,300,680,395); l(740,485,740,575); l(1160,485,1160,575); l(500,485,500,772)
 l(1160,665,1160,790)
@@ -50,7 +50,7 @@ r(1440,180,420,806,D1,"none",0,rx=2); r(1440,180,420,5,G4,"none",0,rx=0)
 pts=[("Mål",["Politiske løfter i Agenda 2030,","vedtatt av FN i 2015. Ikke","målinger i seg selv."]),
      ("Delmål",["169 konkrete mål. Nummereres","med målet foran: 1.2."]),
      ("Globale indikatorer",["234 unike indikatorer, vedtatt","i 2017 og revidert i 2025.","Felles for alle land."]),
-     ("Norges indikatorer",["Nasjonale varianter har samme","nummer som den globale.","Nasjonale indikatorer får","bokstav: 1.2.a. 236 forslag","fra Meld. St. 40 er ikke laget."])]
+     ("SSBs indikatorsett",["253 indikatorer, telt én gang.","En global indikator med norsk","variant er kombinert. Egne","norske indikatorer får bokstav:","1.2.a. 236 forslag er ikke laget."])]
 y=232
 for i,(h,lines) in enumerate(pts,1):
     mark(1475,y-7,i); t(1502,y,h,20,RB,"bold")
@@ -63,6 +63,6 @@ r(lx+200,ly-15,22,18,G1,G4); t(lx+232,ly,"Indikator",16)
 r(lx+360,ly-15,22,18,G1,D5,2); t(lx+392,ly,"Eksempelet som følges",16)
 r(lx+620,ly-15,22,18,UF,UB,1,"4 3"); t(lx+652,ly,"Forslag, ikke laget",16)
 r(lx+840,ly-15,22,18,D1,D2); t(lx+872,ly,"Norge",16)
-t(1860,ly,"Utkast 10.12.2026 · Kilder: FN, Meld. St. 40, SSB",15,OS,"normal",GR,"end")
+t(1860,ly,"Utkast 11.12.2026 · Kilder: FN, Meld. St. 40, SSB",15,OS,"normal",GR,"end")
 o.append('</svg>')
 open(__import__('pathlib').Path(__file__).resolve().parents[2]/'docs'/'figurer'/'B1.svg','w').write("\n".join(o))

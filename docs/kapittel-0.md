@@ -47,13 +47,13 @@ Ett tall, mange mottakere. Derfor må det være ett tall, med én definisjon, ua
 
 ### Listen endrer seg
 
-Listen står ikke stille. FN gjennomgår den grundig hvert femte år. Etter revisjonen i 2025 må 35 av de globale indikatorene i SSBs liste følges opp: noen har fått ny ordlyd, noen er revidert, tre er erstattet, og fire nye mangler.
+Listen står ikke stille. FN gjennomgår den grundig hvert femte år. Etter revisjonen i 2025 må 35 indikatorer i FN-listen følges opp: noen har fått ny ordlyd, noen er revidert, tre er erstattet, og fire nye mangler. Åtte av dem er i SSBs sett.
 
 På norsk side er 236 indikatorer som ble foreslått i Meld. St. 40, ennå ikke laget. For mange av dem finnes det ikke data, metode eller et målbart begrep.
 
 ### Én prikk
 
-Alt dette samles i [status](status/index.html). Hjulet har 17 felt, ett per mål. Hver prikk er én indikator: de globale i den indre ringen, de nasjonale i den ytre. Formen på prikken viser hvor langt indikatoren har kommet: publisert med metadata, publisert uten, eller ikke publisert. 1.2.2 er en av prikkene.
+Alt dette samles i [status](status/index.html). Hjulet har 17 felt, ett per mål. Hver prikk er én indikator, telt én gang. Rene globale indikatorer står i den indre ringen, kombinerte i den midtre og rene nasjonale i den ytre. En kombinert indikator er en global indikator som også har en norsk variant, slik 1.2.2 har. SSBs sett har 253 indikatorer. Formen på prikken viser hvor langt indikatoren har kommet: publisert med metadata, publisert uten, eller ikke publisert. 1.2.2 er en av prikkene.
 
 Statusen sier ikke om Norge ligger godt an. Den sier hvor godt vi måler.
 

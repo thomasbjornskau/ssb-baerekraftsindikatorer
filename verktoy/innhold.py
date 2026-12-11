@@ -56,13 +56,13 @@ Ett tall, mange mottakere. Derfor må det være ett tall, med én definisjon, ua
 
 ### Listen endrer seg
 
-Listen står ikke stille. FN gjennomgår den grundig hvert femte år. Etter revisjonen i 2025 må 35 av de globale indikatorene i SSBs liste følges opp: noen har fått ny ordlyd, noen er revidert, tre er erstattet, og fire nye mangler.
+Listen står ikke stille. FN gjennomgår den grundig hvert femte år. Etter revisjonen i 2025 må 35 indikatorer i FN-listen følges opp: noen har fått ny ordlyd, noen er revidert, tre er erstattet, og fire nye mangler. Åtte av dem er i SSBs sett.
 
 På norsk side er 236 indikatorer som ble foreslått i Meld. St. 40, ennå ikke laget. For mange av dem finnes det ikke data, metode eller et målbart begrep.
 
 ### Én prikk
 
-Alt dette samles i [status](status/index.html). Hjulet har 17 felt, ett per mål. Hver prikk er én indikator: de globale i den indre ringen, de nasjonale i den ytre. Formen på prikken viser hvor langt indikatoren har kommet: publisert med metadata, publisert uten, eller ikke publisert. 1.2.2 er en av prikkene.
+Alt dette samles i [status](status/index.html). Hjulet har 17 felt, ett per mål. Hver prikk er én indikator, telt én gang. Rene globale indikatorer står i den indre ringen, kombinerte i den midtre og rene nasjonale i den ytre. En kombinert indikator er en global indikator som også har en norsk variant, slik 1.2.2 har. SSBs sett har 253 indikatorer. Formen på prikken viser hvor langt indikatoren har kommet: publisert med metadata, publisert uten, eller ikke publisert. 1.2.2 er en av prikkene.
 
 Statusen sier ikke om Norge ligger godt an. Den sier hvor godt vi måler.
 
@@ -107,22 +107,37 @@ dict(nr="2", fil="kapittel-2.md", tittel="Indikatortypene", lag="Veileder",
      sporsmal="Hva slags indikatorer har vi?",
      figurer=[],
      tekst=UNDER_ARBEID + r"""
-Indikatorlisten har 748 rader, men bare 499 av dem er indikatorer som vises i status. Resten er forslag som ikke er laget, og henvisninger til andre rader.
+SSBs indikatorsett har 253 indikatorer. Hver indikator telles én gang, etter nummer:
 
-| Type | Eksempel | Betyr | Antall |
+| Kategori | Eksempel | Betyr | Antall |
 | --- | --- | --- | --- |
-| Global | 1.2.2 | Indikator fra FNs liste | 251 |
-| Global, tematisk | 4.3.2 | Tilleggsindikator fra UNESCO som Norge rapporterer | 2 |
-| Nasjonal variant | 1.2.2 | Norsk versjon av en global indikator, med samme nummer | 87 |
-| Nasjonal | 1.2.a | Egen norsk indikator for delmålet, fra målepunktene i Meld. St. 40 | 159 |
-| Forslag, ikke laget | – | Foreslått i Meld. St. 40, men ikke laget | 236 |
-| Henvisning | – | Peker til en indikator under et annet delmål | 13 |
+| Ren global | 1.1.1 | Global indikator som SSB publiserer, uten nasjonal variant | 26 |
+| Kombinert | 1.2.2 | Global indikator med én eller flere nasjonale varianter | 77 |
+| Ren nasjonal | 1.2.a | Egen norsk indikator for delmålet, fra målepunktene i Meld. St. 40 | 150 |
 
-Tallene er fra arbeidsboka per 10.12.2026. De globale radene er 251, mens FN teller 234 unike indikatorer, fordi noen indikatorer står under flere delmål.
+### Hvorfor arbeidsboka har flere rader
+
+Arbeidsboka har én rad per indikator og type. Samme indikator kan derfor stå flere ganger: som global indikator og som én eller flere nasjonale varianter. 1.2.2 står fire ganger, én gang som global og tre ganger som nasjonal variant. Å telle rader gir derfor for høye tall.
+
+| Radtype i arbeidsboka | Antall rader | Blir i settet |
+| --- | --- | --- |
+| Global | 251 | Ren global eller kombinert, hvis SSB publiserer den eller den har en variant. Ellers utenfor settet |
+| Global, tematisk (UNESCO) | 2 | Som global |
+| Nasjonal variant | 87 | Del av en kombinert indikator |
+| Nasjonal | 159 | Ren nasjonal |
+| Forslag, ikke laget | 236 | Utenfor settet, vises som antall |
+| Henvisning | 13 | Utenfor settet |
+
+150 FN-indikatorer publiseres ikke av SSB og er ikke med i settet.
+
+<span class="ks">KS: Ti rader passer ikke i reglene og er holdt utenfor til de er avklart: seks nasjonale indikatorer uten nummer, to nasjonale indikatorer med globalt nummer (3.4.1 for kvinner og for menn) og to nasjonale varianter uten tilsvarende global indikator (17.19.2.a og b).</span>
 
 **Dette kommer:** når hver type brukes, hvordan en nasjonal variant skiller seg fra en nasjonal indikator, og figuren «Seks typer rader».
 """,
-     ks=["Er skillet mellom nasjonal variant og nasjonal indikator riktig beskrevet?",
+     ks=["Er inndelingen i rene globale, kombinerte og rene nasjonale riktig, og stemmer 253 med fagets egen telling?",
+         "Skal 3.4.1 for kvinner og for menn regnes som nasjonale varianter, slik at 3.4.1 blir kombinert?",
+         "Skal 17.19.2.a og 17.19.2.b regnes som rene nasjonale indikatorer?",
+         "Hva skal skje med de seks nasjonale indikatorene uten nummer?",
          "Bør henvisningene vises i status, eller er det riktig å holde dem utenfor?"]),
 # ------------------------------------------------------------------ 3
 dict(nr="3", fil="kapittel-3.md", tittel="Nummerering og FN-revisjoner", lag="Veileder",
