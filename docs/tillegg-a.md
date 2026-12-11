@@ -2,7 +2,7 @@
 
 <p class="kapittel-meta">Vedlegg A · Vedlegg · <em>Hva inneholder arbeidsboka, og hvordan er den bygd opp?</em></p>
 
-Grunnlaget for status og veilederen er arbeidsboka «Bærekraftsindikatorer – all informasjon». Den har 14 faner. Vurdering er hovedarket. De andre fanene er grunnlag og oppsummeringer.
+Grunnlaget for status og veilederen er arbeidsboka «Bærekraftsindikatorer – all informasjon». Den har 15 faner. Vurdering er hovedarket. De andre fanene er grunnlag og oppsummeringer.
 
 Arbeidsboka ligger ikke i repoet, fordi den inneholder kontaktpersoner og interne lenker. Den rensede indikatorlisten ligger i [data](data/indikatorer.csv).
 
