@@ -7,7 +7,8 @@ window.INNSPILL_SPORSMAL = {
    "Er delmål 3.5 et egnet eksempel?",
    "Er det riktig at en arbeidsgruppe vedtar endringer i indikatorsettet?",
    "Er beskrivelsen av nasjonal spesifisering dekkende, og er «nasjonal spesifisering» det rette begrepet?",
-   "Er beskrivelsen av publisering og rapportering riktig og fullstendig?"
+   "Er beskrivelsen av publisering og rapportering riktig og fullstendig?",
+   "Ligger regjeringens vurdering av måloppnåelsen fortsatt i et eget vedlegg til statsbudsjettet, eller samles rapporteringen i Nasjonalbudsjettet, slik SSBs side fra 2021 sier?"
   ]
  },
  "k1": {
@@ -23,10 +24,14 @@ window.INNSPILL_SPORSMAL = {
   "fil": "kapittel-2.md",
   "ks": [
    "Er inndelingen i rene globale, kombinerte og rene nasjonale riktig, og stemmer 253 med fagets egen telling?",
-   "Skal 3.4.1 for kvinner og for menn regnes som nasjonale varianter, slik at 3.4.1 blir kombinert?",
+   "Er definisjonen av nasjonal spesifisering dekkende, og er grensen mot ren nasjonal indikator riktig trukket?",
+   "Er inndelingen av spesifiseringene (avgrensning, norsk statistikkbegrep, fra land til Norge, nærliggende mål) nyttig, eller bør den tas ut?",
+   "Skal FN-indikatorer som står under flere delmål (som 1.5.3, 11.b.1 og 13.1.2) telles én gang per nummer, slik regel 4 sier?",
+   "Hvorfor står enkelte spesifiseringer to ganger med samme navn (1.2.2, 3.a.1, 17.8.1), og 4.1.a to ganger som nasjonal indikator? Er det dubletter?",
+   "2.5.1 har en rad for nasjonal variant uten navn. Skal den være der?",
+   "Skal 3.4.1 for kvinner og for menn regnes som nasjonale spesifiseringer, slik at 3.4.1 blir kombinert?",
    "Skal 17.19.2.a og 17.19.2.b regnes som rene nasjonale indikatorer?",
-   "Hva skal skje med de seks nasjonale indikatorene uten nummer?",
-   "Bør henvisningene vises i status, eller er det riktig å holde dem utenfor?"
+   "Hva skal skje med de seks nasjonale indikatorene uten nummer?"
   ]
  },
  "k3": {

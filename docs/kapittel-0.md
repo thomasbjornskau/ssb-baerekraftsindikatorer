@@ -123,6 +123,15 @@ FN gjennomgår indikatorlisten hvert femte år og gjør mindre justeringer årli
 </div>
 <textarea data-k="k0.ks4.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
 </fieldset>
+<fieldset class="ks-punkt" data-sporsmal="Ligger regjeringens vurdering av måloppnåelsen fortsatt i et eget vedlegg til statsbudsjettet, eller samles rapporteringen i Nasjonalbudsjettet, slik SSBs side fra 2021 sier?">
+<legend>Ligger regjeringens vurdering av måloppnåelsen fortsatt i et eget vedlegg til statsbudsjettet, eller samles rapporteringen i Nasjonalbudsjettet, slik SSBs side fra 2021 sier?</legend>
+<div class="valg">
+<label><input type="radio" name="k0.ks5.vurdering" value="stemmer" data-k="k0.ks5.vurdering"> Teksten stemmer</label>
+<label><input type="radio" name="k0.ks5.vurdering" value="stemmer-ikke" data-k="k0.ks5.vurdering"> Må rettes</label>
+<label><input type="radio" name="k0.ks5.vurdering" value="vet-ikke" data-k="k0.ks5.vurdering"> Vet ikke</label>
+</div>
+<textarea data-k="k0.ks5.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
+</fieldset>
 <h3>Andre innspill</h3>
 <label class="felt">Hva gjelder det?<select data-k="k0.gjelder"><option value="">Velg</option><option value="tekst">Teksten</option><option value="B1">B1 Fra mål til indikator</option><option value="annet">Annet</option></select></label>
 <label class="felt">Hva er feil, uklart eller mangler?<textarea data-k="k0.feil" rows="4"></textarea></label>

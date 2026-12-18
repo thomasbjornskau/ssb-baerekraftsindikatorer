@@ -24,7 +24,7 @@
 | --- | --- | --- | --- |
 | [Inngang. Fra mål til indikator](kapittel-0.md) | Introduksjon | Hva er bærekraftsindikatorene, og hva er SSBs rolle? | [B1](figurer.md#b1) |
 | [1. Landskapet](kapittel-1.md) | Veileder | Hvem eier listen, tallet og vurderingen? |  |
-| [2. Indikatortypene](kapittel-2.md) | Veileder | Hva slags indikatorer har vi? |  |
+| [2. Indikatortypene](kapittel-2.md) | Veileder | Hva slags indikatorer har vi, og hvordan telles de? |  |
 | [3. Nummerering og FN-revisjoner](kapittel-3.md) | Veileder | Hvordan får en indikator nummeret sitt, og hva gjør vi når FN endrer listen? |  |
 | [4. Minstekrav til metadata](kapittel-4.md) | Veileder | Hva må være på plass før en indikator publiseres? |  |
 | [5. Vurdere en indikator](kapittel-5.md) | Veileder | Hvor brukbar er indikatoren? |  |

@@ -5,7 +5,7 @@
 !!! info "Under arbeid"
     Kapittelet er ikke skrevet ferdig. Punktene under viser hva det skal dekke. Innspill er velkomne allerede nå.
 
-Alle indikatorer har FNs nummer: mål, delmål og løpenummer, som 1.2.2. Nasjonale indikatorer får bokstav i stedet for løpenummer, som 1.2.a. Nasjonale varianter har samme nummer som den globale indikatoren de bygger på.
+Alle indikatorer har FNs nummer: mål, delmål og løpenummer, som 1.2.2. Nasjonale indikatorer får bokstav i stedet for løpenummer, som 1.2.a. Nasjonale spesifiseringer har samme nummer som den globale indikatoren de bygger på.
 
 ### Når FN endrer listen
 

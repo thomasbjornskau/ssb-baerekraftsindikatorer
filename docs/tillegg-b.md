@@ -11,7 +11,7 @@ Arbeidsboka ble bygd i ni steg i desember 2026. Hvert steg bygger på det forrig
 | 3 | Strategiske prioriteringer | Prioriteringer fra Meld. St. 40, Meld. St. 35 og VNR 2026, og lister over delmål Norge ikke når |
 | 4 | Strategiske mål | Nedtrekkslisten for strategisk prioritering bygger på Meld. St. 35 |
 | 5 | Status fra Meld. St. 35 | Måloppnåelse og utvikling for 169 delmål, lest av symbolene i PDF-en |
-| 6 | Indikatorrapporten for de nasjonale indikatorene | Nasjonale indikatorer, nasjonale varianter og 236 forslag som ikke er laget |
+| 6 | Indikatorrapporten for de nasjonale indikatorene | Nasjonale indikatorer, nasjonale spesifiseringer og 236 forslag som ikke er etablert |
 | 7 | Andre rammeverk | Én fane per rammeverk: GBF, Eurostat EU SDG, Beyond GDP og MONET 2030 |
 | 8 | Politiske initiativ | 23 initiativ koblet til delmål, nasjonalt og regionalt |
 | 9 | SSBs indikatorliste i SharePoint | Koblet på de globale radene og sammenlignet med gjeldende FN-liste: 216 uendret, 19 endret ordlyd, 9 revidert, 3 erstattet, 4 nye mangler |

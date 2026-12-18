@@ -114,7 +114,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <p class="ingress">Hvilke indikatorer SSB har for FNs bærekraftsmål, hvor de er publisert, og hvor godt de er dokumentert. Siden viser metainformasjon om indikatorene. Regjeringens vurdering av måloppnåelse står i en egen seksjon, tydelig merket.</p>
 <div class="kpis" id="kpis"></div>
 <p class="note" id="kpinote"></p>
-<p class="intro">Indikatorene følger FNs nummerering. Globale indikatorer kommer fra FNs rammeverk, nasjonale fra indikatorrapporten for målepunktene i Meld. St. 40 (2020–2021). Nasjonale indikatorer har bokstav i stedet for siste siffer. Nasjonale varianter er norske versjoner av en global indikator.</p>
+<p class="intro">Indikatorene følger FNs nummerering. Globale indikatorer kommer fra FNs rammeverk, nasjonale fra indikatorrapporten for målepunktene i Meld. St. 40 (2020–2021). Nasjonale indikatorer har bokstav i stedet for siste siffer. Noen globale indikatorer har en nasjonal spesifisering, tilpasset norske forhold. Den har samme nummer og regnes som samme indikator.</p>
 <nav aria-label="Seksjoner">
 <a href="#oversikt">Oversikt</a>
 <a href="#tabell">Tabell</a>
@@ -146,7 +146,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <div class="side">
 <div>
 <h3>Slik leser du hjulet</h3>
-<p style="margin:0 0 14px;font-size:15px;color:#333">Hvert felt er ett mål, og hver prikk er én indikator. Indre ring viser rene globale indikatorer, midtre ring kombinerte (global med nasjonal variant) og ytre ring rene nasjonale. Formen på prikken viser publiseringsstatus. Fargen viser bare hvilket mål det gjelder.</p>
+<p style="margin:0 0 14px;font-size:15px;color:#333">Hvert felt er ett mål, og hver prikk er én indikator. Indre ring viser rene globale indikatorer, midtre ring kombinerte (global med nasjonal spesifisering) og ytre ring rene nasjonale. Formen på prikken viser publiseringsstatus. Fargen viser bare hvilket mål det gjelder.</p>
 <ul class="legend" id="legend"></ul>
 </div>
 <div>
@@ -261,8 +261,8 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <h2 id="om" style="margin-top:56px">Om dataene</h2>
 <div style="max-width:760px;font-size:15px;color:#333">
 <p>Dataene er hentet fra arbeidsboka «Bærekraftsindikatorer – all informasjon» (<span class="dato"></span>). Den samler FNs globale liste, indikatorrapporten for de nasjonale indikatorene og SSBs indikatorliste for de globale indikatorene.</p>
-<p>Publiseringsstatus for globale indikatorer kommer fra SSBs indikatorliste. Den registrerer ikke metadata, publiseringsdato eller kvalitetsklasse. Derfor står publiserte globale indikatorer med «metadata ikke registrert». Nasjonale varianter regnes som publisert fordi alle har lenke til ssb.no.</p>
-<p><strong>Slik telles indikatorene.</strong> Arbeidsboka har én rad per indikator og type, så samme indikator kan stå flere ganger: som global indikator og som én eller flere nasjonale varianter. Her telles hver indikator én gang, etter nummer. En global indikator med nasjonal variant er <em>kombinert</em>. En global indikator SSB publiserer uten variant er <em>ren global</em>. En nasjonal indikator med bokstav er <em>ren nasjonal</em>. FN-indikatorer som SSB ikke publiserer, er ikke med i settet.</p>
+<p>Publiseringsstatus for globale indikatorer kommer fra SSBs indikatorliste. Den registrerer ikke metadata, publiseringsdato eller kvalitetsklasse. Derfor står publiserte globale indikatorer med «metadata ikke registrert». Nasjonale spesifiseringer regnes som publisert fordi alle har lenke til ssb.no.</p>
+<p><strong>Slik telles indikatorene.</strong> Arbeidsboka har én rad per indikator og type, så samme indikator kan stå flere ganger: som global indikator og som én eller flere nasjonale spesifiseringer. Her telles hver indikator én gang, etter nummer. En global indikator med nasjonal spesifisering er <em>kombinert</em>. En global indikator SSB publiserer uten nasjonal spesifisering er <em>ren global</em>. En nasjonal indikator med bokstav er <em>ren nasjonal</em>. FN-indikatorer som SSB ikke publiserer, er ikke med i settet.</p>
 <p>Disse radene passer ikke i reglene og er holdt utenfor til de er avklart:</p>
 <ul id="avklar"></ul>
 <p>Kontaktpersoner, saksnumre, interne lenker og arbeidsnotater er ikke med. Det er heller ikke regjeringens vurdering av måloppnåelse.</p>
@@ -278,14 +278,14 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <script>
 fetch('../data/indikatorer.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(D=>{
 document.querySelectorAll('.dato').forEach(e=>e.textContent=D.meta.dato||'');
-// Én enhet per indikator: rene globale, kombinerte (global med nasjonal variant) og rene nasjonale
+// Én enhet per indikator: rene globale, kombinerte (global med nasjonal spesifisering) og rene nasjonale
 const ROWS=D.indikatorer, isG=r=>r.type==='global'||r.type==='tematisk';
 const gIds=new Set(ROWS.filter(isG).map(r=>r.id)), vIds=new Set(ROWS.filter(r=>r.type==='variant').map(r=>r.id));
 const U=new Map(), AVKLAR=[];
 const add=(id,kat,r)=>{let u=U.get(id);if(!u){u={id,kat,mal:r.mal,delmal:r.delmal,rader:[]};U.set(id,u)}u.rader.push(r)};
 ROWS.forEach(r=>{
  if(isG(r)){if(vIds.has(r.id))add(r.id,'kombinert',r);else if(r.publisert==='ja'||r.publisert==='delvis')add(r.id,'ren_global',r)}
- else if(r.type==='variant'){if(gIds.has(r.id))add(r.id,'kombinert',r);else AVKLAR.push([r,'Nasjonal variant uten tilsvarende global indikator'])}
+ else if(r.type==='variant'){if(gIds.has(r.id))add(r.id,'kombinert',r);else AVKLAR.push([r,'Nasjonal spesifisering uten tilsvarende global indikator'])}
  else if(r.type==='nasjonal'){if(!r.id)AVKLAR.push([r,'Mangler indikatornummer']);else if(gIds.has(r.id))AVKLAR.push([r,'Nasjonal indikator med globalt nummer']);else add(r.id,'ren_nasjonal',r)}
 });
 const first=(l,f)=>(l.find(r=>r[f])||{})[f]||null;
@@ -355,10 +355,10 @@ function match(i){
  const split=f=>`${n(i=>f(i)&&i.kat==='ren_global')} rene globale · ${n(i=>f(i)&&i.kat==='kombinert')} kombinerte · ${n(i=>f(i)&&i.kat==='ren_nasjonal')} rene nasjonale`;
  const fnAll=ROWS.filter(r=>isG(r)&&r.fn_samsvar&&r.fn_samsvar!=='Uendret').length;
  const pub=i=>i.status.startsWith('pub_'),pm=i=>i.status==='pub_meta',fn=i=>i.fn_samsvar&&i.fn_samsvar!=='Uendret';
- const K=[[IND.length,'Indikatorer i SSBs sett',split(()=>true)],[n(pub),'Publisert på ssb.no',split(pub)],[n(pm),'Publisert med metadata','Metadata registreres bare for nasjonale indikatorer og varianter'],[n(fn),'Berørt av FNs revisjon i 2025',`I settet. ${fnAll} i hele FN-listen`]];
+ const K=[[IND.length,'Indikatorer i SSBs sett',split(()=>true)],[n(pub),'Publisert på ssb.no',split(pub)],[n(pm),'Publisert med metadata','Metadata registreres bare for nasjonale indikatorer og spesifiseringer'],[n(fn),'Berørt av FNs revisjon i 2025',`I settet. ${fnAll} i hele FN-listen`]];
  $('kpis').innerHTML=K.map(k=>`<div class="kpi"><p class="v">${k[0]}</p><p class="l">${k[1]}</p><p class="s">${k[2]}</p></div>`).join('');
  const fs=Object.values(D.meta.forslag_per_mal).reduce((a,b)=>a+b,0);
- $('kpinote').textContent=`Hver indikator telles én gang. En global indikator med nasjonal variant er én kombinert indikator. Utenfor settet: ${UTENFOR} FN-indikatorer som SSB ikke publiserer, ${fs} forslag fra Meld. St. 40 som ikke er laget, og ${AVKLAR.length} rader som må avklares (se Om dataene).`;
+ $('kpinote').textContent=`Hver indikator telles én gang. En global indikator med nasjonal spesifisering er én kombinert indikator. Utenfor settet: ${UTENFOR} FN-indikatorer som SSB ikke publiserer, ${fs} forslag fra Meld. St. 40 som ikke er laget, og ${AVKLAR.length} rader som må avklares (se Om dataene).`;
 })();
 $('legend').innerHTML=Object.keys(ST).map(k=>`<li>${mini(k)}<span>${ST[k]}</span></li>`).join('');
 // goals
@@ -379,7 +379,7 @@ $('wheel').addEventListener('click',e=>{const d=e.target.closest('.dot');if(d){c
 function sorted(list){return list.slice().sort((a,b)=>(RINGS.indexOf(ring(a))-RINGS.indexOf(ring(b)))||byId(a,b))}
 function renderList(){
  const el=$('list');
- if(S.goal==null){el.innerHTML=`<h3>Om indikatorsettet</h3><p>Settet er SSBs indikatorer på ssb.no/sdg og ssb.no/baerekraftsmaalene, telt én gang hver: rene globale, kombinerte (en global indikator med nasjonal variant) og rene nasjonale.</p><p>Velg et mål i hjulet eller med knappene for å se indikatorene i målet. Velg så en indikator for å se detaljene. Du kan også klikke direkte på en prikk.</p>`;return}
+ if(S.goal==null){el.innerHTML=`<h3>Om indikatorsettet</h3><p>Settet er SSBs indikatorer på ssb.no/sdg og ssb.no/baerekraftsmaalene, telt én gang hver: rene globale, kombinerte (en global indikator med nasjonal spesifisering) og rene nasjonale.</p><p>Velg et mål i hjulet eller med knappene for å se indikatorene i målet. Velg så en indikator for å se detaljene. Du kan også klikke direkte på en prikk.</p>`;return}
  const g=S.goal,rows=sorted(IND.filter(i=>i.mal===g+1&&match(i))),fs=D.meta.forslag_per_mal[String(g+1)]||0;
  const grp=(t,l)=>l.length?`<li><h4>${t} (${l.length})</h4></li>`+l.map(i=>`<li><button class="row" type="button" data-k="${i.k}" aria-pressed="${S.sel===i.k}">${mini(i.status)}<span class="id">${esc(i.id||'uten nr.')}</span><span class="nm">${esc(i.navn||i.navn_en||'')}</span></button></li>`).join(''):'';
  el.innerHTML=`<p class="sub">Mål ${g+1}</p><h3>${esc(G[g][0])}</h3><p>${rows.length} indikatorer passer med filtrene. ${fs} forslag fra Meld. St. 40 er ikke laget.</p><ul class="rows">${grp('Rene globale',rows.filter(i=>i.kat==='ren_global'))}${grp('Kombinerte',rows.filter(i=>i.kat==='kombinert'))}${grp('Rene nasjonale',rows.filter(i=>i.kat==='ren_nasjonal'))}</ul>`;
@@ -389,8 +389,8 @@ function renderDetail(){
  const el=$('detail');
  if(S.sel==null){el.innerHTML=`<h3>Detaljer</h3><p>Velg en indikator for å se publisering, metadata, FN-samsvar, kvalitetsklasse og hvem som produserer den.</p><p>Felt som ikke er registrert, står som det. Da er hullene synlige uten leting.</p>`;return}
  const i=IND[S.sel],ir=v=>v==null||v===''?'<dd class="miss">Ikke registrert</dd>':`<dd>${v}</dd>`;
- const f=[['Kategori',esc(TY[i.type])],['Delmål',esc(i.delmal)],['Publisering',esc(ST[i.status])],['Publisert dato',esc(i.publisert_dato)],['Metadata',i.metadata?(i.metadata==='ja'?'På plass':'Mangler'):null],['Nasjonal variant',i.varianter.length?i.varianter.map(esc).join('<br>'):null],['I Statistical Annex 2026',i.annex2026?(i.annex2026==='ja'?'Ja':'Nei'):null],['FN-revisjonen 2025',esc(FNS[i.fn_samsvar]||'')],['Kvalitetsklasse',i.kvalitetsklasse?'Klasse '+i.kvalitetsklasse:'Ikke vurdert'],['Produsent',esc(i.produsent)],['SSB-seksjon',esc(i.ssb_seksjon)],['Custodian agency',esc(i.custodian)],['Lenke',i.lenke?`<a href="${esc(i.lenke)}">${i.lenke.includes('statbank')?'Tabell i Statistikkbanken':'Side på ssb.no'}</a>`:null]];
- const hide=i.kat==='ren_global'?['Publisert dato','Metadata','Lenke','Nasjonal variant']:i.kat==='ren_nasjonal'?['I Statistical Annex 2026','FN-revisjonen 2025','Custodian agency','Nasjonal variant']:[];
+ const f=[['Kategori',esc(TY[i.type])],['Delmål',esc(i.delmal)],['Publisering',esc(ST[i.status])],['Publisert dato',esc(i.publisert_dato)],['Metadata',i.metadata?(i.metadata==='ja'?'På plass':'Mangler'):null],['Nasjonal spesifisering',i.varianter.length?i.varianter.map(esc).join('<br>'):null],['I Statistical Annex 2026',i.annex2026?(i.annex2026==='ja'?'Ja':'Nei'):null],['FN-revisjonen 2025',esc(FNS[i.fn_samsvar]||'')],['Kvalitetsklasse',i.kvalitetsklasse?'Klasse '+i.kvalitetsklasse:'Ikke vurdert'],['Produsent',esc(i.produsent)],['SSB-seksjon',esc(i.ssb_seksjon)],['Custodian agency',esc(i.custodian)],['Lenke',i.lenke?`<a href="${esc(i.lenke)}">${i.lenke.includes('statbank')?'Tabell i Statistikkbanken':'Side på ssb.no'}</a>`:null]];
+ const hide=i.kat==='ren_global'?['Publisert dato','Metadata','Lenke','Nasjonal spesifisering']:i.kat==='ren_nasjonal'?['I Statistical Annex 2026','FN-revisjonen 2025','Custodian agency','Nasjonal spesifisering']:[];
  if(!(i.produsent||'').includes('SSB'))hide.push('SSB-seksjon');
  const show=f.filter(x=>!hide.includes(x[0]));
  el.innerHTML=`<p class="sub">${esc(TY[i.type])} · mål ${i.mal}</p><h3>${esc(i.id||'Uten nummer')}</h3><p style="font-weight:600">${esc(i.navn||'')}</p>${i.navn_en&&i.navn_en!==i.navn?`<p style="color:#5c5c5c">${esc(i.navn_en)}</p>`:''}<dl>${show.map(x=>`<dt>${x[0]}</dt>${ir(x[1])}`).join('')}</dl>`;
@@ -424,7 +424,7 @@ render();
  $('rev-n').textContent=tot;
  $('rev').addEventListener('click',e=>{const b=e.target.closest('button.chip');if(!b)return;const i=IND[+b.dataset.k];Object.assign(S,{q:'',type:'alle',status:'alle',fn:'alle',goal:i.mal-1,sel:i.k});['f-type','f-status','f-fn'].forEach(id=>$(id).value='alle');$('f-q').value='';render();$('oversikt').scrollIntoView({behavior:'smooth'})});
  const c=t=>IND.filter(i=>i.kat===t).length, fs=Object.values(D.meta.forslag_per_mal).reduce((a,b)=>a+b,0);
- const T=[['Ren global','1.1.1','Global indikator som SSB publiserer, uten nasjonal variant',c('ren_global')],['Kombinert','1.2.2','Global indikator med én eller flere nasjonale varianter. Telles én gang',c('kombinert')],['Ren nasjonal','1.2.a','Egen norsk indikator for delmålet, fra målepunktene i Meld. St. 40',c('ren_nasjonal')],['Forslag, ikke laget','–','Foreslått i Meld. St. 40, men ennå ikke laget. Vises bare som antall',fs]];
+ const T=[['Ren global','3.5.2','Global indikator som SSB publiserer, uten nasjonal spesifisering',c('ren_global')],['Kombinert','3.7.2','Global indikator med nasjonal spesifisering. Telles én gang',c('kombinert')],['Ren nasjonal','3.5.a','Egen norsk indikator for delmålet, fra målepunktene i Meld. St. 40',c('ren_nasjonal')],['Forslag, ikke laget','–','Foreslått i Meld. St. 40, men ennå ikke laget. Vises bare som antall',fs]];
  $('typer-body').innerHTML=T.map(r=>`<tr><td><strong>${r[0]}</strong></td><td class="nr">${r[1]}</td><td>${r[2]}</td><td style="text-align:right">${r[3]}</td></tr>`).join('');
 })();
 

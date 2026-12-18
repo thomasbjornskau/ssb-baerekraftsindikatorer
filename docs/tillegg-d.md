@@ -8,9 +8,9 @@
 | Delmål | Ett av de 169 konkrete målene under de 17 bærekraftsmålene, nummerert som 1.2 |
 | Indikator | En måling som følger utviklingen for et delmål, nummerert som 1.2.2 |
 | Global indikator | Indikator fra FNs globale indikatorrammeverk |
-| Nasjonal variant | Norsk versjon av en global indikator, med samme nummer |
+| Nasjonal spesifisering | Tilpasning av en global indikator til norske forhold, med samme nummer. Kalles «nasjonal variant» i arbeidsboka |
 | Nasjonal indikator | Egen norsk indikator for et delmål, med bokstav som 1.2.a |
-| Forslag | Indikator foreslått i Meld. St. 40 som ikke er laget |
+| Forslag | Indikator foreslått i Meld. St. 40 som ikke er etablert |
 | Målepunkt | Det Meld. St. 40 foreslår å måle for et delmål. SSB lager indikatorene som svarer til målepunktene |
 | Statistical Annex | Statistikkvedlegget SSB lager til Norges frivillige rapport til FN (VNR) |
 | VNR | Voluntary National Review, Norges frivillige rapport til FN om oppfølgingen av målene |
