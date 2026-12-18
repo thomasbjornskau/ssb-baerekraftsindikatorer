@@ -195,27 +195,59 @@ Status viser kategoriene som tre ringer i hjulet: rene globale innerst, kombiner
 dict(nr="3", fil="kapittel-3.md", tittel="Nummerering og FN-revisjoner", lag="Veileder",
      sporsmal="Hvordan får en indikator nummeret sitt, og hva gjør vi når FN endrer listen?",
      figurer=[],
-     tekst=UNDER_ARBEID + r"""
-Alle indikatorer har FNs nummer: mål, delmål og løpenummer, som 1.2.2. Nasjonale indikatorer får bokstav i stedet for løpenummer, som 1.2.a. Nasjonale spesifiseringer har samme nummer som den globale indikatoren de bygger på.
+     tekst=r"""
+### Nummerering
+
+Indikatorene nummereres etter mål, delmål og løpenummer.
+
+| Type | Format | Eksempel |
+| --- | --- | --- |
+| Global indikator | mål.delmål.løpenummer | 3.5.2 |
+| Global indikator under delmål med bokstav | mål.bokstav.løpenummer | 3.a.1 |
+| Nasjonal indikator | mål.delmål.bokstav | 3.5.a |
+| Nasjonal spesifisering | Samme nummer som den globale indikatoren | 3.7.2 |
+
+Delmål med bokstav (som 3.a) er FNs delmål om virkemidler for gjennomføring. De må ikke forveksles med nasjonale indikatorer: 1.a.2 er en global indikator under delmål 1.a, mens 1.2.a er en nasjonal indikator under delmål 1.2.
+
+Noen FN-indikatorer står under flere delmål, med ulike nummer. Et eksempel er 1.5.3, 11.b.1 og 13.1.2. Se regel 4 i [kapittel 2](kapittel-2.md).
+
+<span class="ks">KS: Det finnes ikke en skrevet regel for hvilken bokstav en ny nasjonal indikator får, eller om en bokstav kan gjenbrukes når en indikator tas ut. Forslag: Nye indikatorer får neste ledige bokstav under delmålet, og bokstaver gjenbrukes ikke.</span>
 
 ### Når FN endrer listen
 
-FN gjennomgår listen grundig hvert femte år og justerer den årlig. Ved revisjonen i 2025 ble SSBs liste sammenlignet tekst for tekst med gjeldende FN-liste. Utfallene, og hva hvert av dem krever:
+FN gjennomgår indikatorlisten grundig hvert femte år og gjør mindre justeringer hvert år. Ved revisjonen i 2025 ble SSBs liste sammenlignet tekst for tekst med FN-listen. Resultatet:
 
-| Utfall | Antall i 2025 | Hva vi gjør |
+| Utfall | Antall | Hva gjøres |
 | --- | --- | --- |
 | Uendret | 216 | Ingenting |
-| Endret ordlyd | 19 | Oppdaterer navnet i listen og på ssb.no |
-| Revidert | 9 | Kontrollerer definisjon og beregning mot FNs metadata |
-| Erstattet med ny indikator med samme nummer | 3 | Behandler den som ny indikator. Opplysningene om den gamle gjelder ikke |
-| Ny, mangler i listen | 4 | Vurderer om den kan lages, og legger den inn i listen |
+| Endret ordlyd | 19 | Navnet oppdateres i arbeidsboka og på ssb.no |
+| Revidert | 9 | Definisjon og beregning kontrolleres mot FNs metadata |
+| Erstattet, samme nummer | 3 | Behandles som ny indikator. Opplysningene om den gamle gjelder ikke |
+| Ny, mangler i arbeidsboka | 4 | Det vurderes om den kan lages, og den legges inn i arbeidsboka |
 
-<span class="ks">KS: Handlingene i høyre kolonne er et forslag og må vedtas av arbeidsgruppen.</span>
+<span class="ks">FORSLAG: Handlingene i høyre kolonne er et forslag og er ikke vedtatt.</span>
 
-**Dette kommer:** regler for nummerering av nye nasjonale indikatorer, hva som skjer med et nummer når en indikator fjernes, og figuren «Når FN endrer listen».
+### Berørte indikatorer i SSBs sett
+
+Av de 35 endringene gjelder 8 indikatorer i SSBs indikatorsett:
+
+| Nummer | Kategori | Endring |
+| --- | --- | --- |
+| 2.5.1 | Kombinert | Endret ordlyd |
+| 2.5.2 | Kombinert | Endret ordlyd |
+| 4.b.1 | Ren global | Endret ordlyd |
+| 10.4.2 | Ren global | Endret ordlyd |
+| 10.b.1 | Ren global | Endret ordlyd |
+| 13.2.1 | Kombinert | Revidert |
+| 16.1.4 | Kombinert | Endret ordlyd |
+| 17.6.1 | Ren global | Endret ordlyd |
+
+For de kombinerte indikatorene må det også vurderes om den nasjonale spesifiseringen fortsatt passer. De øvrige 27 endringene gjelder FN-indikatorer som SSB ikke publiserer. [Status](status/index.html) viser utfallet for hver indikator i kolonnen «FN-revisjonen 2025».
 """,
      ks=["Er handlingene per utfall riktige, og hvem har ansvaret for hver av dem?",
-         "Finnes det en regel for hvilken bokstav en ny nasjonal indikator får, og om bokstaver gjenbrukes?"]),
+         "Bør nye nasjonale indikatorer få neste ledige bokstav, og skal bokstaver aldri gjenbrukes?",
+         "Er de åtte berørte indikatorene fulgt opp, særlig 13.2.1, som er revidert?",
+         "Skal nasjonale spesifiseringer under 2.5.1, 2.5.2, 13.2.1 og 16.1.4 vurderes på nytt etter revisjonen?"]),
 # ------------------------------------------------------------------ 4
 dict(nr="4", fil="kapittel-4.md", tittel="Minstekrav til metadata", lag="Veileder",
      sporsmal="Hva må være på plass før en indikator publiseres?",

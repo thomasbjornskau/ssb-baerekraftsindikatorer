@@ -39,7 +39,9 @@ window.INNSPILL_SPORSMAL = {
   "fil": "kapittel-3.md",
   "ks": [
    "Er handlingene per utfall riktige, og hvem har ansvaret for hver av dem?",
-   "Finnes det en regel for hvilken bokstav en ny nasjonal indikator får, og om bokstaver gjenbrukes?"
+   "Bør nye nasjonale indikatorer få neste ledige bokstav, og skal bokstaver aldri gjenbrukes?",
+   "Er de åtte berørte indikatorene fulgt opp, særlig 13.2.1, som er revidert?",
+   "Skal nasjonale spesifiseringer under 2.5.1, 2.5.2, 13.2.1 og 16.1.4 vurderes på nytt etter revisjonen?"
   ]
  },
  "k4": {
