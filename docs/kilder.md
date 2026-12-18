@@ -16,6 +16,8 @@
 - [SSB: Statistikkvedlegg til VNR 2026](https://www.ssb.no/natur-og-miljo/forurensning-og-klima/artikler/sustainable-development-goals.indicators-for-norway), Rapporter 2026/16.
 - [SSB: Taksonomi for klassifisering av indikatorer til bærekraftsmålene](https://www.ssb.no/natur-og-miljo/artikler-og-publikasjoner/taksonomi-for-klassifisering-av-indikatorer-til-baerekraftsmalene), Notater 2021/03.
 - [KS: Måling, kartlegging og analyse av bærekraft](https://www.ks.no/fagomrader/barekraftsmalene/maling-kartlegging-og-analyse-av-barekraft/).
+- SSB: Mal for indikatorbeskrivelse, oktober 2022. Intern.
+- [SSB: Bærekraftsmål 4 God utdanning, nasjonale indikatorer](https://www.ssb.no/baerekraftsmaalene/god-utdanning), brukt som eksempel på metadataboksen.
 - Arbeidsboka «Bærekraftsindikatorer – all informasjon» (10.12.2026) og dokumentasjonsrapporten for indikatorsettet (9.12.2026). Interne.
 
 ## Merking

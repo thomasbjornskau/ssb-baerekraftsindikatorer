@@ -46,8 +46,12 @@ window.INNSPILL_SPORSMAL = {
   "tittel": "Kapittel 4 · Minstekrav til metadata",
   "fil": "kapittel-4.md",
   "ks": [
-   "Hvem eier minstekravet til metadata, SSB eller arbeidsgruppen?",
-   "Er feltlisten riktig, eller mangler det felt som SSB allerede bruker?"
+   "Er beskrivelsen av malen og de 13 feltene riktig, og er malen fra oktober 2022 fortsatt den som gjelder?",
+   "Bør minstekravet vedtas slik det er foreslått, og hvem vedtar det: SSB eller arbeidsgruppen?",
+   "Skal minstekravet også gjelde rene globale indikatorer?",
+   "Bør arbeidsboka registrere om alle felt er fylt ut, og ikke bare om metadataboksen finnes?",
+   "Er koblingen til FNs metadatastruktur (SDG-MSD) riktig?",
+   "Hvor skal fag levere ferdig utfylte metadata, og hvem publiserer dem?"
   ]
  },
  "k5": {

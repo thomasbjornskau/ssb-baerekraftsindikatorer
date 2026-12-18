@@ -220,17 +220,135 @@ FN gjennomgår listen grundig hvert femte år og justerer den årlig. Ved revisj
 dict(nr="4", fil="kapittel-4.md", tittel="Minstekrav til metadata", lag="Veileder",
      sporsmal="Hva må være på plass før en indikator publiseres?",
      figurer=[],
-     tekst=UNDER_ARBEID + r"""
-Minstekravet skal bygge på FNs metadatastruktur for SDG-indikatorer (SDG-MSD) og feltene som allerede finnes i indikatorlisten og på ssb.no.
+     tekst=r"""
+Kapittelet beskriver hvilke metadata som skal følge en indikator på ssb.no. Det bygger på SSBs mal for indikatorbeskrivelse fra oktober 2022, som brukes på [ssb.no/baerekraftsmaalene](https://www.ssb.no/baerekraftsmaalene).
 
-**Dette kommer:**
+### Hva som publiseres per indikator
 
-- Feltene som kreves: definisjon, enhet, geografisk nivå, kilde og produsent, tabell i Statistikkbanken, tidsserie, kobling til delmål, faglig eier og sist oppdatert.
-- Hvordan feltene henger sammen med SDG-MSD.
-- Hvordan status viser at metadata mangler.
+Hver indikator vises med fire elementer:
+
+| Element | Innhold |
+| --- | --- |
+| Tittel | Tittelen fra feltet «Tilgjengelig indikator» |
+| Figur eller tabell | Forslag til oppsett tas imot, men publiseringsløsningen støtter ikke alle oppsett |
+| Kilde | Lenke til data eller statistikkilde |
+| Metadata | Egen boks med feltene under |
+
+### Metadatafeltene
+
+Metadataboksen har 13 felt. Kolonnen til høyre viser omtrent tilsvarende del av FNs metadatastruktur for SDG-indikatorene (SDG-MSD).
+
+| Felt | Innhold | SDG-MSD |
+| --- | --- | --- |
+| Indikator | Tittel som i FNs indikatorsett eller et definert nasjonalt målepunkt | 0.c |
+| Tilgjengelig indikator | Tittel på indikatoren SSB faktisk kan lage. Skal helst være lik «Indikator» | 0.d, 6 |
+| Delmål | Tittel på delmålet | 0.b |
+| Geografisk dekning | Grunnkrets, kommune, fylke, landet eller annet | 5 |
+| Måleenhet | For eksempel prosent, antall eller per 1 000 innbyggere | 2.b |
+| Definisjoner | Definisjoner som er nødvendige for å forstå indikatoren, og kort om beregning, eller lenke til dokumentasjon | 2.a, 4.c |
+| Forklaring | Hvorfor indikatoren er relevant for delmålet, og om økning eller nedgang er ønsket utvikling | 4.a |
+| Tilgjengelige inndelinger | For eksempel kjønn, alder, funksjonsevne, offentlig og privat | 5 |
+| Kilde | Data- eller statistikkilde, med lenke | 3.a |
+| Statistikkside | Lenke til statistikksiden på ssb.no, med informasjon om neste oppdatering | 3.d |
+| Data, tidsserie, siste oppdatering | Årstall eller periode | 5 |
+| Frekvens for oppdatering | Årlig, månedlig eller annet | 3.c |
+| Metadata er sist oppdatert | Dato | 0.e |
+
+<span class="ks">KS: Koblingen til SDG-MSD er laget for denne veilederen og er omtrentlig. Den bør kontrolleres mot FNs gjeldende metadatamal.</span>
+
+### Minstekrav
+
+<span class="ks">FORSLAG: Minstekravet under er et forslag og er ikke vedtatt.</span>
+
+1. Alle 13 felt skal være fylt ut før indikatoren publiseres.
+2. Et felt skal ikke stå tomt eller med «-». Hvis feltet ikke er relevant, skrives det, for eksempel «Ingen inndelinger».
+3. «Forklaring» skal si hvilken retning som er ønsket utvikling.
+4. Hvis «Tilgjengelig indikator» avviker fra «Indikator», skal «Definisjoner» si hva avviket består i.
+5. «Metadata er sist oppdatert» skal ha full dato og endres ved hver revisjon av teksten.
+6. Indikatoren skal ha en taksonomivurdering (se under).
+
+### Tilgjengelig indikator og nasjonal spesifisering
+
+Feltene «Indikator» og «Tilgjengelig indikator» er der en nasjonal spesifisering dokumenteres. «Indikator» viser den globale indikatoren eller målepunktet. «Tilgjengelig indikator» viser det SSB faktisk publiserer. Når de to titlene er ulike, er indikatoren en kombinert indikator, se [kapittel 2](kapittel-2.md).
+
+### Globale indikatorer
+
+På [ssb.no/sdg](https://www.ssb.no/sdg) har metadataboksen færre felt. Den viser til FNs metadata for de globale indikatorene, i feltet «Globale metadata». Boksen for 4.2.2 har for eksempel inndelinger, kilde, tidsserie og årstall for siste oppdatering av metadata, men ikke forklaring, statistikkside eller frekvens.
+
+Arbeidsboka registrerer ikke metadata for globale indikatorer. I status vises de som «metadata ikke registrert».
+
+<span class="ks">KS: Skal minstekravet gjelde for rene globale indikatorer, eller er det nok å vise til FNs metadata og oppgi kilde, tidsserie og oppdatering?</span>
+
+### Eksempel: 4.2.b
+
+Metadataboksen for 4.2.b *Andel barnehageansatte med pedagogisk utdannelse* på ssb.no, slik den sto i desember 2026:
+
+| Felt | Verdi | Vurdering mot forslaget |
+| --- | --- | --- |
+| Indikator | 4.2.b) Andel barnehageansatte med pedagogisk utdannelse | Oppfylt |
+| Tilgjengelig indikator | Samme som Indikator | Oppfylt |
+| Delmål | 4.2 | Oppfylt |
+| Geografisk dekning | Norge | Oppfylt |
+| Måleenhet | Prosent | Oppfylt |
+| Definisjoner | Skiller mellom lærerutdanning og annen pedagogisk utdanning, med lenke til «Om statistikken» | Oppfylt |
+| Forklaring | «-» | Mangler |
+| Tilgjengelige inndelinger | «-» | Mangler, eller skal være «Ingen inndelinger» |
+| Kilde | Statistikkbanken, tabell 12094 | Oppfylt |
+| Statistikkside | Ansatte i barnehage og skole | Oppfylt |
+| Data, tidsserie, siste oppdatering | «Se Kilde» | Bør oppgi periode |
+| Frekvens for oppdatering | Årlig | Oppfylt |
+| Metadata er sist oppdatert | 06.01.2025 | Oppfylt |
+
+Arbeidsboka registrerer at 4.2.b har metadata. Eksempelet viser at registreringen sier at boksen finnes, ikke at alle felt er fylt ut. For 4.2.a *Andel barn som går i barnehage* er det ingen metadataboks, og arbeidsboka registrerer at metadata mangler.
+
+### Taksonomivurdering
+
+Malen har et eget ark for vurdering etter SSBs taksonomi for indikatorer til bærekraftsmålene (Notater 2021/03). Vurderingen har tre deler:
+
+- **Mål:** hvilket delmål indikatoren er relevant for.
+- **Kvalitet:** kvalitetsklasse 1, 2 eller 3.
+- **Perspektiv:** strategisk prioritering, utviklingsområde, evaluering av tiltak og fordeling.
+
+Kvalitetsklassen registreres i arbeidsboka. Kapittel 5 beskriver vurderingen.
+
+### Slik vises metadata i status
+
+Status bruker registreringen i arbeidsboka:
+
+| I status | Betyr | Rader for nasjonale indikatorer og spesifiseringer |
+| --- | --- | --- |
+| Publisert med metadata | Publisert, og arbeidsboka sier at metadata er på plass | 181 |
+| Publisert, metadata mangler | Publisert, og arbeidsboka sier at metadata mangler | 46 |
+| Publisert, metadata ikke registrert | Publisert, men metadatafeltet er tomt. Gjelder også alle publiserte globale indikatorer | 2 |
+| Ikke publisert | Ikke publisert på ssb.no | 11 |
+| Publiseringsstatus ikke registrert | Feltet for publisering er tomt | 6 |
+
+Tallene er rader i arbeidsboka, ikke indikatorer. Status kontrollerer ikke innholdet i boksene.
+
+### Mal til utfylling
+
+```text
+Indikator:
+Tilgjengelig indikator:
+Delmål:
+Geografisk dekning:
+Måleenhet:
+Definisjoner:
+Forklaring:
+Tilgjengelige inndelinger:
+Kilde:
+Statistikkside:
+Data, tidsserie, siste oppdatering:
+Frekvens for oppdatering:
+Metadata er sist oppdatert:
+```
 """,
-     ks=["Hvem eier minstekravet til metadata, SSB eller arbeidsgruppen?",
-         "Er feltlisten riktig, eller mangler det felt som SSB allerede bruker?"]),
+     ks=["Er beskrivelsen av malen og de 13 feltene riktig, og er malen fra oktober 2022 fortsatt den som gjelder?",
+         "Bør minstekravet vedtas slik det er foreslått, og hvem vedtar det: SSB eller arbeidsgruppen?",
+         "Skal minstekravet også gjelde rene globale indikatorer?",
+         "Bør arbeidsboka registrere om alle felt er fylt ut, og ikke bare om metadataboksen finnes?",
+         "Er koblingen til FNs metadatastruktur (SDG-MSD) riktig?",
+         "Hvor skal fag levere ferdig utfylte metadata, og hvem publiserer dem?"]),
 # ------------------------------------------------------------------ 5
 dict(nr="5", fil="kapittel-5.md", tittel="Vurdere en indikator", lag="Veileder",
      sporsmal="Hvor brukbar er indikatoren?",
@@ -428,5 +546,7 @@ KILDER = r"""
 - [SSB: Statistikkvedlegg til VNR 2026](https://www.ssb.no/natur-og-miljo/forurensning-og-klima/artikler/sustainable-development-goals.indicators-for-norway), Rapporter 2026/16.
 - [SSB: Taksonomi for klassifisering av indikatorer til bærekraftsmålene](https://www.ssb.no/natur-og-miljo/artikler-og-publikasjoner/taksonomi-for-klassifisering-av-indikatorer-til-baerekraftsmalene), Notater 2021/03.
 - [KS: Måling, kartlegging og analyse av bærekraft](https://www.ks.no/fagomrader/barekraftsmalene/maling-kartlegging-og-analyse-av-barekraft/).
+- SSB: Mal for indikatorbeskrivelse, oktober 2022. Intern.
+- [SSB: Bærekraftsmål 4 God utdanning, nasjonale indikatorer](https://www.ssb.no/baerekraftsmaalene/god-utdanning), brukt som eksempel på metadataboksen.
 - Arbeidsboka «Bærekraftsindikatorer – all informasjon» (10.12.2026) og dokumentasjonsrapporten for indikatorsettet (9.12.2026). Interne.
 """
