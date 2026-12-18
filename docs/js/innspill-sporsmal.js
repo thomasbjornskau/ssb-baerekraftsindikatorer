@@ -1,13 +1,13 @@
 // Generert av verktoy/bygg.py. Ikke rediger for hånd.
 window.INNSPILL_SPORSMAL = {
  "k0": {
-  "tittel": "Inngang · Fra 17 mål til én prikk",
+  "tittel": "Inngang · Fra mål til indikator",
   "fil": "kapittel-0.md",
   "ks": [
-   "Er 1.2.2 et godt eksempel, og stemmer beskrivelsen av den globale indikatoren, den norske varianten og 1.2.a?",
-   "Er det riktig at en arbeidsgruppe avgjør hvilke indikatorer som legges til eller fjernes?",
-   "Stemmer beskrivelsen av hvor tallet går: Statistikkbanken, ssb.no, statistikkvedlegget til VNR og FNs globale database? Leverer SSB direkte til FNs database?",
-   "Er det dekkende å si at det for mange av de 236 forslagene mangler data, metode eller et målbart begrep?"
+   "Er delmål 3.5 et egnet eksempel?",
+   "Er det riktig at en arbeidsgruppe vedtar endringer i indikatorsettet?",
+   "Er beskrivelsen av nasjonal spesifisering dekkende, og er «nasjonal spesifisering» det rette begrepet?",
+   "Er beskrivelsen av publisering og rapportering riktig og fullstendig?"
   ]
  },
  "k1": {

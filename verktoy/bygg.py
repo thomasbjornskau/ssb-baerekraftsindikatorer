@@ -118,7 +118,7 @@ def forside():
 
 ## Begynn her
 
-**Er du ny, eller vil du forstå hva dette handler om?** Les [Fra 17 mål til én prikk](kapittel-0.md). Den følger én indikator fra FN til statussiden.
+**Er du ny, eller vil du forstå hva dette handler om?** Les [Fra mål til indikator](kapittel-0.md). Den gir en kort innføring i mål, delmål, indikatorer og SSBs rolle.
 
 **Vil du se hvor indikatorene står nå?** Gå til [status](status/index.html).
 

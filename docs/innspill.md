@@ -19,7 +19,7 @@ Materialet er et utkast, og vi trenger hjelp til å kvalitetssikre det. Nederst 
 <table class="innspill-oversikt" markdown="0">
 <thead><tr><th>Kapittel</th><th>Utfylte felt</th></tr></thead>
 <tbody>
-<tr><td><a href="kapittel-0.html#innspill">Inngang · Fra 17 mål til én prikk</a></td><td class="teller" data-kap="k0">–</td></tr>
+<tr><td><a href="kapittel-0.html#innspill">Inngang · Fra mål til indikator</a></td><td class="teller" data-kap="k0">–</td></tr>
 <tr><td><a href="kapittel-1.html#innspill">Kapittel 1 · Landskapet</a></td><td class="teller" data-kap="k1">–</td></tr>
 <tr><td><a href="kapittel-2.html#innspill">Kapittel 2 · Indikatortypene</a></td><td class="teller" data-kap="k2">–</td></tr>
 <tr><td><a href="kapittel-3.html#innspill">Kapittel 3 · Nummerering og FN-revisjoner</a></td><td class="teller" data-kap="k3">–</td></tr>

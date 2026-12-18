@@ -6,13 +6,13 @@
     Materialet er et utkast og er ikke kvalitetssikret av arbeidsgruppen for bærekraftsindikatorer. Det som er tolkning eller ikke bekreftet, er merket <span class="ks">KS</span> i teksten og i figurene. Nederst i hvert kapittel kan du gi innspill. Se [Gi innspill](innspill.md).
 
 <figure class="figur" id="figur-b1" markdown="span">
-  [![Fra mål til indikator. 17 mål, 169 delmål og 234 globale indikatorer – og Norge legger til egne](figurer/B1.svg){ loading=lazy }](figurer/B1.svg)
+  [![Fra mål til indikator. 17 mål, 169 delmål, 234 globale indikatorer og nasjonale indikatorer. Eksempel: delmål 3.5](figurer/B1.svg){ loading=lazy }](figurer/B1.svg)
   <figcaption>Figur B1. Fra mål til indikator · <a href="figurer/B1.svg" download>Last ned SVG</a></figcaption>
 </figure>
 
 ## Begynn her
 
-**Er du ny, eller vil du forstå hva dette handler om?** Les [Fra 17 mål til én prikk](kapittel-0.md). Den følger én indikator fra FN til statussiden.
+**Er du ny, eller vil du forstå hva dette handler om?** Les [Fra mål til indikator](kapittel-0.md). Den gir en kort innføring i mål, delmål, indikatorer og SSBs rolle.
 
 **Vil du se hvor indikatorene står nå?** Gå til [status](status/index.html).
 
@@ -22,7 +22,7 @@
 
 | Kapittel | Lag | Spørsmål | Figurer |
 | --- | --- | --- | --- |
-| [Inngang. Fra 17 mål til én prikk](kapittel-0.md) | Fortelling | Hva er bærekraftsindikatorene, og hvorfor er det SSB som lager dem? | [B1](figurer.md#b1) |
+| [Inngang. Fra mål til indikator](kapittel-0.md) | Introduksjon | Hva er bærekraftsindikatorene, og hva er SSBs rolle? | [B1](figurer.md#b1) |
 | [1. Landskapet](kapittel-1.md) | Veileder | Hvem eier listen, tallet og vurderingen? |  |
 | [2. Indikatortypene](kapittel-2.md) | Veileder | Hva slags indikatorer har vi? |  |
 | [3. Nummerering og FN-revisjoner](kapittel-3.md) | Veileder | Hvordan får en indikator nummeret sitt, og hva gjør vi når FN endrer listen? |  |
