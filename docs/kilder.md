@@ -10,6 +10,9 @@
 - [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/).
 - [Oppfølging av berekraftsmåla i Noreg](https://www.regjeringen.no/no/dokumenter/oppfolging-av-berekraftsmala-i-noreg/id3174026/), vedlegg til statsbudsjettet.
 - [SSB: Nasjonale indikatorer](https://www.ssb.no/baerekraftsmaalene) og [globale indikatorer](https://www.ssb.no/sdg).
+- [SSB: Nasjonale indikatorer til FNs bærekraftsmål](https://www.ssb.no/baerekraftsmaalene/artikler/nasjonale-indikatorer-til-fns-baerekraftsmal), 6.12.2023.
+- [SSB: Globale indikatorer for bærekraft](https://www.ssb.no/sdg/artikler-og-publikasjoner/globale-indikatorer-for-baerekraft), 13.7.2021. Tallene på siden (231 indikatorer, 99 hos SSB) er utdaterte.
+- [Regjeringen: Bærekraftsmålene og Agenda 2030](https://www.regjeringen.no/no/tema/utenrikssaker/utviklingssamarbeid/bkm_agenda2030/id2510974/), oppdatert 13.11.2025.
 - [SSB: Statistikkvedlegg til VNR 2026](https://www.ssb.no/natur-og-miljo/forurensning-og-klima/artikler/sustainable-development-goals.indicators-for-norway), Rapporter 2026/16.
 - [SSB: Taksonomi for klassifisering av indikatorer til bærekraftsmålene](https://www.ssb.no/natur-og-miljo/artikler-og-publikasjoner/taksonomi-for-klassifisering-av-indikatorer-til-baerekraftsmalene), Notater 2021/03.
 - [KS: Måling, kartlegging og analyse av bærekraft](https://www.ks.no/fagomrader/barekraftsmalene/maling-kartlegging-og-analyse-av-barekraft/).

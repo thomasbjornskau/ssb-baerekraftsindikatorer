@@ -37,7 +37,7 @@ Indikatorene nummereres etter mål og delmål. Eksempel:
 
 ### Nasjonale indikatorer
 
-I Meld. St. 40 (2020–2021) foreslo regjeringen nasjonale målepunkter for delmålene. SSB har på grunnlag av målepunktene etablert nasjonale indikatorer. De nummereres med delmålet og en bokstav. Under delmål 3.5 finnes for eksempel:
+I handlingsplanen *Mål med mening*, Meld. St. 40 (2020–2021), foreslo regjeringen nasjonale målepunkter for delmålene. SSB har på grunnlag av målepunktene etablert nasjonale indikatorer, i samarbeid med departementer og underliggende etater. Indikatorene bygger i hovedsak på offisiell statistikk fra SSB og andre nasjonale statistikkprodusenter. De nummereres med delmålet og en bokstav. Under delmål 3.5 finnes for eksempel:
 
 - 3.5.a Omsetning av alkoholholdige drikkevarer, alkoholliter per innbygger 15 år og eldre
 - 3.5.b Andel 16–24 år som rapporterer bruk av alkohol og cannabis
@@ -60,6 +60,7 @@ I tillegg er 236 indikatorer foreslått i Meld. St. 40 uten at de er etablert. F
 
 ### Ansvar
 
+- Digitaliserings- og forvaltningsdepartementet koordinerer arbeidet med bærekraftsmålene nasjonalt. Utenriksdepartementet koordinerer den internasjonale innsatsen.
 - SSB produserer og publiserer indikatorene.
 - Regjeringen vurderer måloppnåelsen, i Meld. St. 35 (2024–2025) og i den årlige rapporten om oppfølgingen av bærekraftsmålene, som er et vedlegg til statsbudsjettet.
 - Departementene rapporterer på sine områder i budsjettproposisjonene.
@@ -381,6 +382,9 @@ KILDER = r"""
 - [Meld. St. 35 (2024–2025)](https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/).
 - [Oppfølging av berekraftsmåla i Noreg](https://www.regjeringen.no/no/dokumenter/oppfolging-av-berekraftsmala-i-noreg/id3174026/), vedlegg til statsbudsjettet.
 - [SSB: Nasjonale indikatorer](https://www.ssb.no/baerekraftsmaalene) og [globale indikatorer](https://www.ssb.no/sdg).
+- [SSB: Nasjonale indikatorer til FNs bærekraftsmål](https://www.ssb.no/baerekraftsmaalene/artikler/nasjonale-indikatorer-til-fns-baerekraftsmal), 6.12.2023.
+- [SSB: Globale indikatorer for bærekraft](https://www.ssb.no/sdg/artikler-og-publikasjoner/globale-indikatorer-for-baerekraft), 13.7.2021. Tallene på siden (231 indikatorer, 99 hos SSB) er utdaterte.
+- [Regjeringen: Bærekraftsmålene og Agenda 2030](https://www.regjeringen.no/no/tema/utenrikssaker/utviklingssamarbeid/bkm_agenda2030/id2510974/), oppdatert 13.11.2025.
 - [SSB: Statistikkvedlegg til VNR 2026](https://www.ssb.no/natur-og-miljo/forurensning-og-klima/artikler/sustainable-development-goals.indicators-for-norway), Rapporter 2026/16.
 - [SSB: Taksonomi for klassifisering av indikatorer til bærekraftsmålene](https://www.ssb.no/natur-og-miljo/artikler-og-publikasjoner/taksonomi-for-klassifisering-av-indikatorer-til-baerekraftsmalene), Notater 2021/03.
 - [KS: Måling, kartlegging og analyse av bærekraft](https://www.ks.no/fagomrader/barekraftsmalene/maling-kartlegging-og-analyse-av-barekraft/).

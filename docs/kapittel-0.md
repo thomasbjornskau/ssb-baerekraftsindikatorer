@@ -28,7 +28,7 @@ Indikatorene nummereres etter mål og delmål. Eksempel:
 
 ### Nasjonale indikatorer
 
-I Meld. St. 40 (2020–2021) foreslo regjeringen nasjonale målepunkter for delmålene. SSB har på grunnlag av målepunktene etablert nasjonale indikatorer. De nummereres med delmålet og en bokstav. Under delmål 3.5 finnes for eksempel:
+I handlingsplanen *Mål med mening*, Meld. St. 40 (2020–2021), foreslo regjeringen nasjonale målepunkter for delmålene. SSB har på grunnlag av målepunktene etablert nasjonale indikatorer, i samarbeid med departementer og underliggende etater. Indikatorene bygger i hovedsak på offisiell statistikk fra SSB og andre nasjonale statistikkprodusenter. De nummereres med delmålet og en bokstav. Under delmål 3.5 finnes for eksempel:
 
 - 3.5.a Omsetning av alkoholholdige drikkevarer, alkoholliter per innbygger 15 år og eldre
 - 3.5.b Andel 16–24 år som rapporterer bruk av alkohol og cannabis
@@ -51,6 +51,7 @@ I tillegg er 236 indikatorer foreslått i Meld. St. 40 uten at de er etablert. F
 
 ### Ansvar
 
+- Digitaliserings- og forvaltningsdepartementet koordinerer arbeidet med bærekraftsmålene nasjonalt. Utenriksdepartementet koordinerer den internasjonale innsatsen.
 - SSB produserer og publiserer indikatorene.
 - Regjeringen vurderer måloppnåelsen, i Meld. St. 35 (2024–2025) og i den årlige rapporten om oppfølgingen av bærekraftsmålene, som er et vedlegg til statsbudsjettet.
 - Departementene rapporterer på sine områder i budsjettproposisjonene.
