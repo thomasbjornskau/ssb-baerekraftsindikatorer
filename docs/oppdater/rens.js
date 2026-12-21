@@ -6,7 +6,8 @@
     'Global, nasjonal variant (gjenbruk)': 'variant', 'Nasjonal indikator': 'nasjonal',
     'Nasjonalt forslag – ikke laget': 'forslag', 'Henvisning til annen indikator': 'henvisning'
   };
-  const FELT = ['id','mal','delmal','type','navn','navn_en','status','publisert','publisert_dato','metadata','annex2026','fn_samsvar','kvalitetsklasse','produsent','ssb_seksjon','custodian','unsd_kode','lenke','nokkel','unik','forhold','pub_ssb','pub_global','pub_nasjonal','meta_global','meta_nasjonal'];
+  const FELT = ['id','mal','delmal','type','navn','navn_en','status','publisert','publisert_dato','metadata','annex2026','fn_samsvar','kvalitetsklasse','produsent','ssb_seksjon','custodian','unsd_kode','lenke','nokkel','unik','forhold','pub_ssb','pub_global','pub_nasjonal','meta_global','meta_nasjonal','tbl','strategisk','utv_primar','utv_sekundar','evaluering','ford_tid','ford_geo','ford_gruppe','initiativ'];
+  const TBL = [['tbl_m', 'Menneske'], ['tbl_mi', 'Miljø'], ['tbl_o', 'Økonomi']];
   const s = v => (v === null || v === undefined || v === '') ? null : String(v).replace(/\r\n/g, '\n').trim();
   const norm = h => String(h == null ? '' : h).replace(/\r\n/g, '\n').replace(/\n\([\s\S]*\)$/, '').trim();
   function dato(v) { const m = /(\d{2})\.(\d{2})\.(\d{4})/.exec(String(v == null ? '' : v)); return m ? `${m[3]}-${m[2]}-${m[1]}` : null; }
@@ -32,7 +33,11 @@
     pub_global: 'Publisert som global', pub_nasjonal: 'Publisert som nasjonal',
     navn_sdg: 'Indikatornavn norsk (ssb.no/sdg)', meta_intern: 'Metadata (intern oversikt)',
     samsvar: 'Samsvar med gjeldende FN-liste', produsent: 'Nasjonal produsent', seksjon: 'SSB-seksjon',
-    custodian: 'Custodian agency', navn_sp: 'Indikatornavn norsk (SharePoint)', kvalitet: 'Kvalitetsklasse' };
+    custodian: 'Custodian agency', navn_sp: 'Indikatornavn norsk (SharePoint)', kvalitet: 'Kvalitetsklasse',
+    tbl_m: 'TBL: Menneske', tbl_mi: 'TBL: Miljø', tbl_o: 'TBL: Økonomi', strategisk: 'Strategisk prioritering',
+    utv_primar: 'Utviklingsområde (primær)', utv_sekundar: 'Utviklingsområde (sekundær)', evaluering: 'Evaluering',
+    ford_tid: 'Fordeling: tidsintervall', ford_geo: 'Fordeling: laveste geografiske nivå',
+    ford_gruppe: 'Fordeling: sosioøkonomisk gruppe', initiativ: 'Politiske initiativ (via delmål)' };
   // rader: array av arrays, som XLSX.utils.sheet_to_json(ws, {header:1, defval:null}).
   // Kolonnene finnes etter navn i overskriftsraden (kolonne A = «Løpenr.»), så de kan flyttes.
   function rens(rader, datoTekst, versjonTekst) {
@@ -73,7 +78,11 @@
         custodian: s(g(r, 'custodian')), unsd_kode: s(g(r, 'unsd')), lenke: t !== 'global' ? publink(g(r, 'lenker')) : null,
         nokkel: s(g(r, 'nokkel')), unik, forhold: s(g(r, 'forhold')), pub_ssb: pubSsb,
         pub_global: janei(g(r, 'pub_global')), pub_nasjonal: janei(g(r, 'pub_nasjonal')),
-        meta_global: metaG, meta_nasjonal: metaN
+        meta_global: metaG, meta_nasjonal: metaN,
+        tbl: TBL.filter(([k]) => s(g(r, k))).map(x => x[1]).join('; ') || null,
+        strategisk: s(g(r, 'strategisk')), utv_primar: s(g(r, 'utv_primar')), utv_sekundar: s(g(r, 'utv_sekundar')),
+        evaluering: s(g(r, 'evaluering')), ford_tid: s(g(r, 'ford_tid')), ford_geo: s(g(r, 'ford_geo')),
+        ford_gruppe: s(g(r, 'ford_gruppe')), initiativ: s(g(r, 'initiativ'))
       });
     });
     const metaObj = { kilde: versjonTekst ? `Bærekraftsindikatorer – all informasjon, versjon ${versjonTekst} (${datoTekst}), fanen Vurdering` : `Bærekraftsindikatorer – all informasjon (arbeidsbok, ${datoTekst}), fanen Vurdering`,

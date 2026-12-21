@@ -14,7 +14,9 @@ TYPEMAP = {'Global (FN)': 'global', 'Tematisk (UNESCO)': 'tematisk',
            'Nasjonalt forslag – ikke laget': 'forslag', 'Henvisning til annen indikator': 'henvisning'}
 FELT = ['id', 'mal', 'delmal', 'type', 'navn', 'navn_en', 'status', 'publisert', 'publisert_dato', 'metadata',
         'annex2026', 'fn_samsvar', 'kvalitetsklasse', 'produsent', 'ssb_seksjon', 'custodian', 'unsd_kode', 'lenke',
-        'nokkel', 'unik', 'forhold', 'pub_ssb', 'pub_global', 'pub_nasjonal', 'meta_global', 'meta_nasjonal']
+        'nokkel', 'unik', 'forhold', 'pub_ssb', 'pub_global', 'pub_nasjonal', 'meta_global', 'meta_nasjonal',
+        'tbl', 'strategisk', 'utv_primar', 'utv_sekundar', 'evaluering', 'ford_tid', 'ford_geo', 'ford_gruppe', 'initiativ']
+TBL = [('tbl_m', 'Menneske'), ('tbl_mi', 'Miljø'), ('tbl_o', 'Økonomi')]
 
 
 def s(v):
@@ -77,7 +79,11 @@ def rens(rader, dato_tekst=None, versjon_tekst=None):
         'navn_sdg': 'Indikatornavn norsk (ssb.no/sdg)', 'meta_intern': 'Metadata (intern oversikt)',
         'samsvar': 'Samsvar med gjeldende FN-liste', 'produsent': 'Nasjonal produsent', 'seksjon': 'SSB-seksjon',
         'custodian': 'Custodian agency', 'navn_sp': 'Indikatornavn norsk (SharePoint)',
-        'kvalitet': 'Kvalitetsklasse'}.items()}
+        'kvalitet': 'Kvalitetsklasse', 'tbl_m': 'TBL: Menneske', 'tbl_mi': 'TBL: Miljø', 'tbl_o': 'TBL: Økonomi',
+        'strategisk': 'Strategisk prioritering', 'utv_primar': 'Utviklingsområde (primær)',
+        'utv_sekundar': 'Utviklingsområde (sekundær)', 'evaluering': 'Evaluering', 'ford_tid': 'Fordeling: tidsintervall',
+        'ford_geo': 'Fordeling: laveste geografiske nivå', 'ford_gruppe': 'Fordeling: sosioøkonomisk gruppe',
+        'initiativ': 'Politiske initiativ (via delmål)'}.items()}
     # «Indikatornavn» og «Publisert» må treffe eksakt, ikke «Indikatornavn norsk …» eller «Publisert som …»
     C['navn'] = H.index('Indikatornavn'); C['publisert'] = H.index('Publisert'); C['metadata'] = H.index('Metadata')
     g = lambda r, k: r[C[k]] if C.get(k) is not None and C[k] < len(r) else None
@@ -130,6 +136,10 @@ def rens(rader, dato_tekst=None, versjon_tekst=None):
             'nokkel': s(g(r, 'nokkel')), 'unik': unik, 'forhold': s(g(r, 'forhold')), 'pub_ssb': pub_ssb,
             'pub_global': janei(g(r, 'pub_global')), 'pub_nasjonal': janei(g(r, 'pub_nasjonal')),
             'meta_global': meta_g, 'meta_nasjonal': meta_n,
+            'tbl': '; '.join(n for k, n in TBL if s(g(r, k))) or None,
+            'strategisk': s(g(r, 'strategisk')), 'utv_primar': s(g(r, 'utv_primar')), 'utv_sekundar': s(g(r, 'utv_sekundar')),
+            'evaluering': s(g(r, 'evaluering')), 'ford_tid': s(g(r, 'ford_tid')), 'ford_geo': s(g(r, 'ford_geo')),
+            'ford_gruppe': s(g(r, 'ford_gruppe')), 'initiativ': s(g(r, 'initiativ')),
         })
     meta = {'kilde': f'Bærekraftsindikatorer – all informasjon, versjon {versjon_tekst} ({dato_tekst}), fanen Vurdering'
             if versjon_tekst else f'Bærekraftsindikatorer – all informasjon (arbeidsbok, {dato_tekst}), fanen Vurdering',

@@ -100,6 +100,26 @@ td.nr{font-weight:700;white-space:nowrap}
 .bar[aria-pressed=true]{border:2px solid var(--ink)}
 .bar .t{display:block;height:6px;background:#2c5e7a;border-radius:1px;margin-top:4px}
 @media(max-width:640px){.vrow{grid-template-columns:minmax(0,1fr)}.vrow .vm{padding-top:0}}
+
+.tdek{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.tdim{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#fff}
+.tdim h4{margin:0 0 2px;font-size:16px}.tdim .q{margin:0 0 12px;font-size:14px;color:var(--ink3)}
+.tfld{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font-size:14px;margin:0 0 10px}
+.tfld .n{font-variant-numeric:tabular-nums;color:var(--ink2)}
+.tfld .trk{grid-column:1/-1;height:8px;background:#ececea;border-radius:1px;overflow:hidden}
+.tfld .trk span{display:block;height:100%;background:#2c5e7a}
+.tfacets{display:flex;flex-direction:column;gap:14px}
+.tfac{display:grid;grid-template-columns:minmax(150px,200px) minmax(0,1fr);gap:10px;align-items:start}
+.tfac .fl{font-size:14px;font-weight:700;padding-top:8px;line-height:1.3}.tfac .fl small{display:block;font-weight:400;color:var(--ink3)}
+.tchip{min-height:36px;padding:4px 10px;border:1px solid #9a9a9a;border-radius:6px;background:#fff;font-size:14px;font-weight:600;cursor:pointer;color:var(--ink);display:inline-flex;align-items:center;gap:6px}
+.tchip .c{font-weight:400;color:var(--ink3);font-variant-numeric:tabular-nums}
+.tchip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}.tchip[aria-pressed=true] .c{color:#ddd}
+.tchip.zero{color:#8a8a8a;border-style:dashed}
+.tchip.nv{font-style:italic}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:4px}.chain .arr{color:var(--ink3);font-size:14px;padding:0 2px}
+#ttbody tr{cursor:pointer}#ttbody tr:hover{background:#f7f7f5}
+td.nv{color:#8a8a8a;font-style:italic}
+@media(max-width:640px){.tfac{grid-template-columns:minmax(0,1fr)}.tfac .fl{padding-top:0}}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 32px;font-size:14px;color:var(--ink2)}
 @media (max-width:640px){h1{font-size:30px}.goals{grid-template-columns:repeat(6,minmax(0,1fr))}}
 </style>
@@ -118,6 +138,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <nav aria-label="Seksjoner">
 <a href="#oversikt">Oversikt</a>
 <a href="#tabell">Tabell</a>
+<a href="#taksonomi">Taksonomien</a>
 <a href="#vurdering">Regjeringens vurdering</a>
 <a href="#nivaer">Tre nivåer</a>
 <a href="#roller">Hvem gjør hva</a>
@@ -167,6 +188,27 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <div class="tablebox tablewin" tabindex="0" role="region" aria-labelledby="tabell"><table><thead><tr><th scope="col">Nr.</th><th scope="col">Indikator</th><th scope="col">Type</th><th scope="col">Publisering</th><th scope="col">FN-revisjonen 2025</th><th scope="col">Produsent</th></tr></thead><tbody id="tbody"></tbody></table></div>
 
 
+
+<section class="sec" id="taksonomi" aria-labelledby="h-taksonomi" style="max-width:none">
+<h2 id="h-taksonomi">Indikatorene i taksonomien</h2>
+<p>SSBs taksonomi for indikatorer til bærekraftsmålene (<a href="https://www.ssb.no/natur-og-miljo/artikler-og-publikasjoner/taksonomi-for-klassifisering-av-indikatorer-til-baerekraftsmalene">Notater 2021/03</a>) klassifiserer en indikator etter tre dimensjoner: <strong>mål</strong> (hva den handler om), <strong>perspektiv</strong> (hva den brukes til) og <strong>kvalitet</strong> (hvor brukbar den er). Her kan du filtrere indikatorsettet etter klassifiseringen i arbeidsboka.</p>
+<div class="callout" style="margin-bottom:24px">Klassifiseringen er i gang. Det som ikke er vurdert, står som «ikke vurdert», slik at hullene er synlige. Seksjonen oppdateres når arbeidsboka fylles ut.</div>
+<h3 style="font-size:20px">Hvor mye er vurdert</h3>
+<div class="tdek" id="tdek"></div>
+<h3 style="font-size:20px;margin-top:32px">Filtrer etter taksonomien</h3>
+<p style="font-size:15px;color:#333;max-width:760px;margin:0 0 12px">Velg én eller flere verdier. Innenfor en gruppe viser listen indikatorer med minst én av verdiene. Mellom gruppene må alle valg passe. Tallet viser hvor mange indikatorer som passer med de andre valgene.</p>
+<div class="controls" style="margin-bottom:12px">
+<div class="field"><label for="t-q">Søk</label><input type="search" id="t-q" placeholder="Nummer eller navn"></div>
+<div class="field"><label for="t-type">Indikatortype</label><select id="t-type"><option value="alle">Alle</option><option value="ren_global">Rene globale</option><option value="kombinert">Kombinerte</option><option value="ren_nasjonal">Rene nasjonale</option></select></div>
+<div class="field"><label for="t-mal">Mål</label><select id="t-mal"><option value="alle">Alle</option></select></div>
+<div class="field"><label for="t-init">Politisk initiativ (via delmål)</label><select id="t-init"><option value="alle">Alle</option></select></div>
+<button class="btn" id="t-reset" type="button">Nullstill</button>
+</div>
+<div class="tfacets" id="tfacets"></div>
+<p class="shown" id="tshown" aria-live="polite" style="margin-top:16px"></p>
+<div class="tablebox tablewin" tabindex="0" role="region" aria-label="Indikatorer etter taksonomien"><table><thead><tr><th scope="col">Nr.</th><th scope="col">Indikator</th><th scope="col">Type</th><th scope="col">Kvalitet</th><th scope="col">Evaluering</th><th scope="col">Utviklingsområde</th><th scope="col">Fordeling</th><th scope="col">Trippel bunnlinje</th><th scope="col" style="text-align:right">Initiativ</th></tr></thead><tbody id="ttbody"></tbody></table></div>
+<p style="font-size:14px;color:var(--ink3);max-width:760px">Utviklingsområde og evaluering er fritekst i arbeidsboka. Her er teksten tolket til taksonomiens 14 utviklingsområder og fem ledd i resultatkjeden. Tekst som ikke passer, står som «annen verdi». Den opprinnelige teksten står i detaljene. Politiske initiativ er koblet via delmålet, ikke via indikatoren, så koblingen sier ikke at initiativet bruker indikatoren.</p>
+</section>
 
 <section class="sec" id="vurdering" aria-labelledby="h-vurdering" style="max-width:none">
 <h2 id="h-vurdering">Regjeringens vurdering og prioriteringer</h2>
@@ -284,7 +326,7 @@ document.querySelectorAll('.dato').forEach(e=>e.textContent=D.meta.dato||'');
 const ROWS=D.indikatorer, isG=r=>r.type==='global'||r.type==='tematisk';
 const BY=new Map();ROWS.forEach(r=>{const k=r.nokkel||('rad-'+r.id+'-'+r.navn);if(!BY.has(k))BY.set(k,[]);BY.get(k).push(r)});
 const agg=v=>{v=v.filter(Boolean);return v.length&&v.every(x=>x==='ja')?'ja':v.includes('nei')?'nei':null};
-const first=(l,f)=>(l.find(r=>r[f])||{})[f]||null;
+const first=(l,f)=>(l.find(r=>r[f])||{})[f]||null, un=(l,f)=>[...new Set(l.map(r=>r[f]).filter(Boolean))];
 const U=[],UTE=[],ID2U=new Map(),AVKLAR=[];
 for(const [key,rs] of BY){
  const g=rs.filter(isG),nat=rs.filter(r=>!isG(r)),ps=new Set(rs.map(r=>r.pub_ssb));
@@ -307,7 +349,10 @@ for(const [key,rs] of BY){
   publisert_dato:nat.map(r=>r.publisert_dato).filter(Boolean).sort().pop()||null,
   annex2026:g.length?p.annex2026:null,fn_samsvar:g.length?p.fn_samsvar:null,kvalitetsklasse:first(nat,'kvalitetsklasse'),
   produsent:(g.length&&p.produsent)||first(nat,'produsent'),ssb_seksjon:(g.length&&p.ssb_seksjon)||first(nat,'ssb_seksjon'),
-  custodian:g.length?p.custodian:null,lenke:first(nat,'lenke')};
+  custodian:g.length?p.custodian:null,lenke:first(nat,'lenke'),
+  tax:{tbl:[...new Set(rs.flatMap(r=>(r.tbl||'').split(';').map(x=>x.trim()).filter(Boolean)))],strategisk:un(rs,'strategisk'),
+   utv:un(rs,'utv_primar').concat(un(rs,'utv_sekundar')),evaluering:un(rs,'evaluering'),tid:un(rs,'ford_tid'),geo:un(rs,'ford_geo'),gruppe:un(rs,'ford_gruppe'),
+   initiativ:[...new Set(rs.flatMap(r=>(r.initiativ||'').split(';').map(x=>x.trim()).filter(Boolean)))]}};
  U.push(u);ids.forEach(x=>ID2U.set(x,u));if(!g.length&&p.id)ID2U.set(p.id,u);
  if(!u.id)AVKLAR.push([u,'Mangler indikatornummer. Publiseringsstatus er ikke registrert']);
  if(new Set(g.map(r=>r.pub_ssb)).size>1)AVKLAR.push([u,`Samme FN-indikator har ulik publisering under ${ids.join(' og ')}`]);
@@ -398,7 +443,7 @@ function renderDetail(){
  const el=$('detail');
  if(S.sel==null){el.innerHTML=`<h3>Detaljer</h3><p>Velg en indikator for å se publisering, metadata, FN-samsvar, kvalitetsklasse og hvem som produserer den.</p><p>Felt som ikke er registrert, står som det. Da er hullene synlige uten leting.</p>`;return}
  const i=IND[S.sel],ir=v=>v==null||v===''?'<dd class="miss">Ikke registrert</dd>':`<dd>${v}</dd>`;
- const f=[['Kategori',esc(TY[i.type])],['Delmål',esc(i.delmal)],['Publisering',esc(ST[i.status])],['Publisert dato',esc(i.publisert_dato)],['Metadata, global',i.meta_global?(i.meta_global==='ja'?'På plass':'Mangler'):null],['Metadata, nasjonal',i.meta_nasjonal?(i.meta_nasjonal==='ja'?'På plass':'Mangler'):null],['Også nummer',i.alias.length?esc(i.alias.join(', ')):null],['I det nasjonale settet',i.nasjonalt.length?i.nasjonalt.map(x=>esc(x[0])+(x[1]?` <span style="color:#5c5c5c">(${esc(x[1].toLowerCase())})</span>`:'')).join('<br>'):null],['I Statistical Annex 2026',i.annex2026?(i.annex2026==='ja'?'Ja':'Nei'):null],['FN-revisjonen 2025',esc(FNS[i.fn_samsvar]||'')],['Kvalitetsklasse',i.kvalitetsklasse?'Klasse '+i.kvalitetsklasse:'Ikke vurdert'],['Produsent',esc(i.produsent)],['SSB-seksjon',esc(i.ssb_seksjon)],['Custodian agency',esc(i.custodian)],['Lenke',i.lenke?`<a href="${esc(i.lenke)}">${i.lenke.includes('statbank')?'Tabell i Statistikkbanken':'Side på ssb.no'}</a>`:null]];
+ const f=[['Kategori',esc(TY[i.type])],['Delmål',esc(i.delmal)],['Publisering',esc(ST[i.status])],['Publisert dato',esc(i.publisert_dato)],['Metadata, global',i.meta_global?(i.meta_global==='ja'?'På plass':'Mangler'):null],['Metadata, nasjonal',i.meta_nasjonal?(i.meta_nasjonal==='ja'?'På plass':'Mangler'):null],['Også nummer',i.alias.length?esc(i.alias.join(', ')):null],['I det nasjonale settet',i.nasjonalt.length?i.nasjonalt.map(x=>esc(x[0])+(x[1]?` <span style="color:#5c5c5c">(${esc(x[1].toLowerCase())})</span>`:'')).join('<br>'):null],['I Statistical Annex 2026',i.annex2026?(i.annex2026==='ja'?'Ja':'Nei'):null],['FN-revisjonen 2025',esc(FNS[i.fn_samsvar]||'')],['Kvalitetsklasse',i.kvalitetsklasse?'Klasse '+i.kvalitetsklasse:'Ikke vurdert'],['Evaluering',i.tax.evaluering.length?esc(i.tax.evaluering.join(', ')):'Ikke vurdert'],['Utviklingsområde',i.tax.utv.length?esc(i.tax.utv.join('; ')):'Ikke vurdert'],['Strategisk prioritering',i.tax.strategisk.length?esc(i.tax.strategisk.join('; ')):'Ikke vurdert'],['Fordeling',[['Tid',i.tax.tid],['Geografi',i.tax.geo],['Gruppe',i.tax.gruppe]].filter(x=>x[1].length).map(x=>x[0]+': '+esc(x[1].join(', '))).join('<br>')||'Ikke vurdert'],['Trippel bunnlinje',i.tax.tbl.length?esc(i.tax.tbl.join(', ')):'Ikke vurdert'],['Politiske initiativ (via delmål)',i.tax.initiativ.length?i.tax.initiativ.map(esc).join('<br>'):null],['Produsent',esc(i.produsent)],['SSB-seksjon',esc(i.ssb_seksjon)],['Custodian agency',esc(i.custodian)],['Lenke',i.lenke?`<a href="${esc(i.lenke)}">${i.lenke.includes('statbank')?'Tabell i Statistikkbanken':'Side på ssb.no'}</a>`:null]];
  const hide=i.kat==='ren_global'?['Publisert dato','Metadata, nasjonal','Lenke','I det nasjonale settet']:i.kat==='ren_nasjonal'?['I Statistical Annex 2026','FN-revisjonen 2025','Custodian agency','Metadata, global','Også nummer','I det nasjonale settet']:[];
  if(!i.alias.length)hide.push('Også nummer');
  if(!(i.produsent||'').includes('SSB'))hide.push('SSB-seksjon');
@@ -440,6 +485,58 @@ render();
  const c=t=>IND.filter(i=>i.kat===t).length, fs=Object.values(D.meta.forslag_per_mal).reduce((a,b)=>a+b,0);
  const T=[['Ren global','3.5.2','Global indikator som SSB publiserer bare på ssb.no/sdg',c('ren_global')],['Kombinert','3.7.2','Global indikator som også er publisert i det nasjonale settet, uendret, som utsnitt eller tilpasset. Telles én gang',c('kombinert')],['Ren nasjonal','3.5.a','Egen nasjonal indikator for delmålet, fra målepunktene i Meld. St. 40',c('ren_nasjonal')],['Forslag, ikke laget','–','Foreslått i Meld. St. 40, men ennå ikke laget. Vises bare som antall',fs]];
  $('typer-body').innerHTML=T.map(r=>`<tr><td><strong>${r[0]}</strong></td><td class="nr">${r[1]}</td><td>${r[2]}</td><td style="text-align:right">${r[3]}</td></tr>`).join('');
+})();
+
+// Taksonomien: mål, perspektiv og kvalitet (Notater 2021/03)
+(function(){
+ const NV='Ikke vurdert';
+ const EVAL=[['Innsatsfaktorer',/^innsats/],['Aktiviteter',/^aktivitet/],['Resultater',/^resultat/],['Brukereffekter',/^brukereffekt/],['Samfunnseffekter',/^samfunnseffekt/]];
+ const UTV=[['Natur og miljø',/natur|miljø/],['Bebyggelse',/bebyggelse|bolig/],['Vann og søppel',/vann|søppel|avfall/],['Transport',/transport/],['Energi',/energi/],['Økonomi',/økonomi/],['Næring',/næring/],['Arbeid/sysselsetting',/arbeid|sysselsetting/],['Oppvekst og utdanning',/oppvekst|utdanning/],['Kultur',/kultur/],['Helse, sosial og velferd',/helse|sosial|velferd/],['Trygghet og beredskap',/trygghet|beredskap/],['Styring og demokrati',/styring|demokrati/],['Digitalisering',/digital/]];
+ const TBL=['Menneske','Miljø','Økonomi'], FORD=[['Tid','tid'],['Geografi','geo'],['Gruppe','gruppe']];
+ IND.forEach(i=>{const t=i.tax;
+  t.evalK=[...new Set(t.evaluering.flatMap(v=>EVAL.filter(e=>e[1].test(v.toLowerCase().trim())).map(e=>e[0])))];
+  t.utvK=UTV.filter(u=>t.utv.some(v=>u[1].test(v.toLowerCase()))).map(u=>u[0]);
+  if(t.utv.some(v=>!UTV.some(u=>u[1].test(v.toLowerCase()))))t.utvK.push('Annen verdi');
+  t.fordK=FORD.filter(f=>t[f[1]].length).map(f=>f[0]);
+  t.kval=i.kvalitetsklasse?'Klasse '+i.kvalitetsklasse:null;
+  t.strK=t.strategisk;
+ });
+ const N=IND.length,has=f=>IND.filter(f).length;
+ const DIM=[['Mål','Hva indikatoren handler om',[['Trippel bunnlinje (menneske, miljø, økonomi)',i=>i.tax.tbl.length]]],
+  ['Perspektiv','Hva indikatoren brukes til',[['Strategisk prioritering',i=>i.tax.strategisk.length],['Utviklingsområde',i=>i.tax.utv.length],['Evaluering (resultatkjeden)',i=>i.tax.evaluering.length],['Fordeling (tid, geografi eller gruppe)',i=>i.tax.fordK.length],['Politiske initiativ, via delmål',i=>i.tax.initiativ.length]]],
+  ['Kvalitet','Hvor brukbar indikatoren er',[['Kvalitetsklasse',i=>i.kvalitetsklasse]]]];
+ $('tdek').innerHTML=DIM.map(d=>`<div class="tdim"><h4>${d[0]}</h4><p class="q">${d[1]}</p>${d[2].map(f=>{const n=has(f[1]);return `<div class="tfld"><span>${f[0]}</span><span class="n">${n} av ${N}</span><span class="trk" role="img" aria-label="${n} av ${N} vurdert"><span style="width:${(100*n/N).toFixed(1)}%"></span></span></div>`}).join('')}</div>`).join('');
+ // fasetter
+ const F=[
+  {k:'kval',l:'Kvalitetsklasse',s:'Kvalitet',v:['Klasse 1','Klasse 2','Klasse 3'],get:i=>i.tax.kval?[i.tax.kval]:[]},
+  {k:'eval',l:'Evaluering',s:'Perspektiv: hva indikatoren måler i resultatkjeden',v:EVAL.map(e=>e[0]),chain:true,get:i=>i.tax.evalK},
+  {k:'utv',l:'Utviklingsområde',s:'Perspektiv',v:UTV.map(u=>u[0]).concat(IND.some(i=>i.tax.utvK.includes('Annen verdi'))?['Annen verdi']:[]),get:i=>i.tax.utvK},
+  {k:'str',l:'Strategisk prioritering',s:'Perspektiv, slik det står i arbeidsboka',v:[...new Set(IND.flatMap(i=>i.tax.strK))].sort((a,b)=>a.localeCompare(b,'nb')),get:i=>i.tax.strK},
+  {k:'ford',l:'Fordeling',s:'Perspektiv',v:FORD.map(f=>f[0]),get:i=>i.tax.fordK},
+  {k:'tbl',l:'Trippel bunnlinje',s:'Mål',v:TBL,get:i=>i.tax.tbl}];
+ const T={q:'',type:'alle',mal:'alle',init:'alle',sel:{}};F.forEach(f=>T.sel[f.k]=new Set());
+ const inits=[...new Set(IND.flatMap(i=>i.tax.initiativ))].sort((a,b)=>a.localeCompare(b,'nb',{numeric:true}));
+ inits.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=`${x} (${IND.filter(i=>i.tax.initiativ.includes(x)).length})`;$('t-init').appendChild(o)});
+ G.forEach((x,g)=>{const o=document.createElement('option');o.value=g+1;o.textContent=`${g+1} ${x[0]}`;$('t-mal').appendChild(o)});
+ const okF=(i,f)=>{const s=T.sel[f.k];if(!s.size)return true;const v=f.get(i);return v.length?v.some(x=>s.has(x)):s.has(NV)};
+ const base=i=>(T.type==='alle'||i.kat===T.type)&&(T.mal==='alle'||i.mal===+T.mal)&&(T.init==='alle'||i.tax.initiativ.includes(T.init))&&(!T.q||(i.id||'').toLowerCase().startsWith(T.q)||i.alias.some(a=>a.startsWith(T.q))||(i.navn||'').toLowerCase().includes(T.q));
+ const pass=(i,skip)=>base(i)&&F.every(f=>f===skip||okF(i,f));
+ function draw(){
+  $('tfacets').innerHTML=F.map(f=>{const pool=IND.filter(i=>pass(i,f));const cnt=v=>v===NV?pool.filter(i=>!f.get(i).length).length:pool.filter(i=>f.get(i).includes(v)).length;
+   const chip=v=>{const c=cnt(v),on=T.sel[f.k].has(v);return `<button type="button" class="tchip${c||on?'':' zero'}${v===NV?' nv':''}" data-f="${f.k}" data-v="${esc(v)}" aria-pressed="${on}">${esc(v)} <span class="c">${c}</span></button>`};
+   const body=f.chain?`<div class="chain">${f.v.map(chip).join('<span class="arr" aria-hidden="true">→</span>')}<span class="arr"></span>${chip(NV)}</div>`:`<div class="chips">${f.v.map(chip).join('')}${chip(NV)}</div>`;
+   return `<div class="tfac" role="group" aria-label="${f.l}"><div class="fl">${f.l}<small>${f.s}</small></div>${body}</div>`}).join('');
+  const rows=IND.filter(i=>pass(i,null)).sort((a,b)=>a.mal-b.mal||(a.delmal||'').localeCompare(b.delmal||'',undefined,{numeric:true})||(a.id||'').localeCompare(b.id||'',undefined,{numeric:true}));
+  const nv=`<td class="nv">${NV}</td>`,cell=l=>l.length?`<td>${esc(l.join(', '))}</td>`:nv;
+  $('tshown').textContent=`Viser ${rows.length} av ${N} indikatorer`;
+  $('ttbody').innerHTML=rows.map(i=>`<tr data-k="${i.k}"><td class="nr">${esc(i.id||'–')}</td><td>${esc(i.navn||i.navn_en||'')}</td><td>${esc(TY[i.kat])}</td>${i.tax.kval?`<td>${i.tax.kval}</td>`:nv}${cell(i.tax.evalK)}${cell(i.tax.utvK)}${cell(i.tax.fordK)}${cell(i.tax.tbl)}<td style="text-align:right" title="${esc(i.tax.initiativ.join('; '))}">${i.tax.initiativ.length||'–'}</td></tr>`).join('');
+ }
+ $('tfacets').addEventListener('click',e=>{const b=e.target.closest('button.tchip');if(!b)return;const s=T.sel[b.dataset.f],v=b.dataset.v;s.has(v)?s.delete(v):s.add(v);draw()});
+ $('t-q').addEventListener('input',e=>{T.q=e.target.value.trim().toLowerCase();draw()});
+ [['t-type','type'],['t-mal','mal'],['t-init','init']].forEach(([id,k])=>$(id).addEventListener('change',e=>{T[k]=e.target.value;draw()}));
+ $('t-reset').addEventListener('click',()=>{Object.assign(T,{q:'',type:'alle',mal:'alle',init:'alle'});F.forEach(f=>T.sel[f.k].clear());['t-type','t-mal','t-init'].forEach(id=>$(id).value='alle');$('t-q').value='';draw()});
+ $('ttbody').addEventListener('click',e=>{const r=e.target.closest('tr');if(!r)return;const i=IND[+r.dataset.k];Object.assign(S,{q:'',type:'alle',status:'alle',fn:'alle',goal:i.mal-1,sel:i.k});['f-type','f-status','f-fn'].forEach(id=>$(id).value='alle');$('f-q').value='';render();$('oversikt').scrollIntoView({behavior:'smooth'})});
+ draw();
 })();
 
 // Regjeringens vurdering, prioriteringer og KS

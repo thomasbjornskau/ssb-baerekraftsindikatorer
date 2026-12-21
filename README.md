@@ -42,6 +42,8 @@ Felt:
 | `forhold` | Forhold til global indikator for rader i det nasjonale settet |
 | `pub_ssb`, `pub_global`, `pub_nasjonal` | Publiseringsstatus på ssb.no: kun global, kun nasjonal, både eller ikke publisert |
 | `meta_global`, `meta_nasjonal` | Metadata etter SSBs interne oversikt |
+| `tbl`, `strategisk`, `utv_primar`, `utv_sekundar`, `evaluering`, `ford_tid`, `ford_geo`, `ford_gruppe` | Taksonomien: trippel bunnlinje og perspektiv, som i arbeidsboka |
+| `initiativ` | Politiske initiativ koblet via delmålet |
 | `annex2026` | Med i statistikkvedlegget til VNR 2026 |
 | `fn_samsvar` | Samsvar med FNs liste etter revisjonen i 2025 |
 | `kvalitetsklasse` | 1, 2 eller 3 etter SSBs taksonomi (Notater 2021/03) |
