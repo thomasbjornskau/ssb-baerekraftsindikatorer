@@ -28,10 +28,10 @@
 <circle cx="80" cy="772" r="15" fill="#274247" stroke="none" stroke-width="1"/>
 <text x="80" y="778" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
 <text x="108" y="780" font-family="Roboto, Arial, sans-serif" font-size="24" font-weight="bold" fill="#274247" text-anchor="start">SSBs indikatorsett</text>
-<text x="108" y="836" font-family="Roboto Condensed, Arial Narrow, Arial, sans-serif" font-size="52" font-weight="bold" fill="#274247" text-anchor="start">253</text>
-<text x="108" y="866" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">26 rene globale · 77 kombinerte</text>
-<text x="108" y="890" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">150 rene nasjonale</text>
-<text x="108" y="924" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">+ 236 forslag som ikke</text>
+<text x="108" y="836" font-family="Roboto Condensed, Arial Narrow, Arial, sans-serif" font-size="52" font-weight="bold" fill="#274247" text-anchor="start">265</text>
+<text x="108" y="866" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">34 rene globale · 75 kombinerte</text>
+<text x="108" y="890" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">156 rene nasjonale</text>
+<text x="108" y="924" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">+ 230 forslag som ikke</text>
 <text x="108" y="948" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">er etablert</text>
 <line x1="680" y1="300" x2="680" y2="395" stroke="#274247" stroke-width="2"/>
 <line x1="740" y1="485" x2="740" y2="575" stroke="#274247" stroke-width="2"/>
@@ -63,7 +63,7 @@
 <text x="980" y="868" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">bruk av alkohol og cannabis</text>
 <rect x="470" y="885" width="400" height="70" rx="2" ry="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 4"/>
 <text x="490" y="914" font-family="Roboto, Arial, sans-serif" font-size="19" font-weight="bold" fill="#5e787a" text-anchor="start">Forslag, ikke etablert</text>
-<text x="490" y="940" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">236 i alt, fordelt på delmålene</text>
+<text x="490" y="940" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">230 i alt, fordelt på delmålene</text>
 <rect x="1440" y="180" width="420" height="806" rx="2" ry="2" fill="#f0f8f9" stroke="none" stroke-width="0"/>
 <rect x="1440" y="180" width="420" height="5" rx="0" ry="0" fill="#00824d" stroke="none" stroke-width="0"/>
 <circle cx="1475" cy="225" r="15" fill="#274247" stroke="none" stroke-width="1"/>
@@ -85,11 +85,11 @@
 <circle cx="1475" cy="628" r="15" fill="#274247" stroke="none" stroke-width="1"/>
 <text x="1475" y="634" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
 <text x="1502" y="635" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="bold" fill="#274247" text-anchor="start">SSBs indikatorsett</text>
-<text x="1502" y="667" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">253 indikatorer, telt én gang:</text>
-<text x="1502" y="692" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">rene globale, kombinerte (global</text>
-<text x="1502" y="717" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">med nasjonal spesifisering) og</text>
+<text x="1502" y="667" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">265 indikatorer, telt én gang:</text>
+<text x="1502" y="692" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">rene globale, kombinerte (publisert</text>
+<text x="1502" y="717" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">både som global og nasjonal) og</text>
 <text x="1502" y="742" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">rene nasjonale med bokstav.</text>
-<text x="1502" y="767" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">236 forslag er ikke etablert.</text>
+<text x="1502" y="767" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">230 forslag er ikke etablert.</text>
 <rect x="60" y="1031" width="22" height="18" rx="2" ry="2" fill="#ffffff" stroke="#274247" stroke-width="1"/>
 <text x="92" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="normal" fill="#274247" text-anchor="start">Mål og delmål</text>
 <rect x="260" y="1031" width="22" height="18" rx="2" ry="2" fill="#ecfeed" stroke="#00824d" stroke-width="1"/>
@@ -100,5 +100,5 @@
 <text x="862" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="normal" fill="#274247" text-anchor="start">Forslag, ikke etablert</text>
 <rect x="1070" y="1031" width="22" height="18" rx="2" ry="2" fill="#f0f8f9" stroke="#c3dcdc" stroke-width="1"/>
 <text x="1102" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="normal" fill="#274247" text-anchor="start">Norge</text>
-<text x="1860" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="normal" fill="#5e787a" text-anchor="end">Utkast 18.12.2026 · Kilder: FN, Meld. St. 40, SSB</text>
+<text x="1860" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="normal" fill="#5e787a" text-anchor="end">Utkast 21.12.2026 · Kilder: FN, Meld. St. 40, SSB</text>
 </svg>

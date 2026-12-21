@@ -25,10 +25,10 @@ r(440,735,960,240,D1,D2,1)
 t(1368,758,"NORGE",15,OS,"600",GR,"end")
 # left labels
 rows=[(1,215,"Mål","17","i Agenda 2030 (2015)"),(2,395,"Delmål","169","under de 17 målene"),
-      (3,575,"Globale indikatorer","234","unike, revidert i 2025"),(4,760,"SSBs indikatorsett","253","26 rene globale · 77 kombinerte")]
+      (3,575,"Globale indikatorer","234","unike, revidert i 2025"),(4,760,"SSBs indikatorsett","265","34 rene globale · 75 kombinerte")]
 for n,y,name,num,sub in rows:
     mark(80,y+12,n); t(108,y+20,name,24,RB,"bold"); t(108,y+76,num,52,TC,"bold"); t(108,y+106,sub,17,OS,"normal",GR)
-t(108,760+130,"150 rene nasjonale",17,OS,"normal",GR); t(108,760+164,"+ 236 forslag som ikke",17,OS,"normal",GR); t(108,760+188,"er etablert",17,OS,"normal",GR)
+t(108,760+130,"156 rene nasjonale",17,OS,"normal",GR); t(108,760+164,"+ 230 forslag som ikke",17,OS,"normal",GR); t(108,760+188,"er etablert",17,OS,"normal",GR)
 # connectors (structure)
 l(680,300,680,395); l(740,485,740,575); l(1160,485,1160,575); l(500,485,500,772)
 o.append(f'<polyline points="1370,440 1385,440 1385,836 1360,836" fill="none" stroke="{D5}" stroke-width="2"/>')
@@ -41,13 +41,13 @@ r(560,575,360,90,UF,UB); t(580,606,"3.5.1",19,RB,"bold",GR); t(580,632,"Dekning 
 r(960,575,400,90,G1,G4); t(980,606,"3.5.2",19,RB,"bold"); t(980,632,"Alkoholforbruk per innbygger",17); t(980,654,"Publiseres av SSB",17)
 r(470,772,400,92,G1,G4); t(490,802,"3.5.a  Nasjonal indikator",19,RB,"bold"); t(490,828,"Omsetning av alkoholholdige",17); t(490,850,"drikkevarer per innbygger",17)
 r(960,790,400,92,G1,G4); t(980,820,"3.5.b  Nasjonal indikator",19,RB,"bold"); t(980,846,"Andel 16–24 år som rapporterer",17); t(980,868,"bruk av alkohol og cannabis",17)
-r(470,885,400,70,UF,UB,1,"6 4"); t(490,914,"Forslag, ikke etablert",19,RB,"bold",GR); t(490,940,"236 i alt, fordelt på delmålene",17,OS,"normal",GR)
+r(470,885,400,70,UF,UB,1,"6 4"); t(490,914,"Forslag, ikke etablert",19,RB,"bold",GR); t(490,940,"230 i alt, fordelt på delmålene",17,OS,"normal",GR)
 # panel
 r(1440,180,420,806,D1,"none",0,rx=2); r(1440,180,420,5,G4,"none",0,rx=0)
 pts=[("Mål",["17 bærekraftsmål i Agenda 2030,","vedtatt av FN i 2015."]),
      ("Delmål",["169 delmål. Nummereres med","målet foran: 3.5."]),
      ("Globale indikatorer",["234 unike indikatorer, vedtatt","i 2017 og revidert i 2025.","Felles for alle land."]),
-     ("SSBs indikatorsett",["253 indikatorer, telt én gang:","rene globale, kombinerte (global","med nasjonal spesifisering) og","rene nasjonale med bokstav.","236 forslag er ikke etablert."])]
+     ("SSBs indikatorsett",["265 indikatorer, telt én gang:","rene globale, kombinerte (publisert","både som global og nasjonal) og","rene nasjonale med bokstav.","230 forslag er ikke etablert."])]
 y=232
 for i,(h,lines) in enumerate(pts,1):
     mark(1475,y-7,i); t(1502,y,h,20,RB,"bold")
@@ -60,6 +60,6 @@ r(lx+200,ly-15,22,18,G1,G4); t(lx+232,ly,"Indikator i SSBs sett",16)
 r(lx+450,ly-15,22,18,UF,UB); t(lx+482,ly,"FN-indikator utenfor SSBs sett",16)
 r(lx+770,ly-15,22,18,UF,UB,1,"4 3"); t(lx+802,ly,"Forslag, ikke etablert",16)
 r(lx+1010,ly-15,22,18,D1,D2); t(lx+1042,ly,"Norge",16)
-t(1860,ly,"Utkast 18.12.2026 · Kilder: FN, Meld. St. 40, SSB",15,OS,"normal",GR,"end")
+t(1860,ly,"Utkast 21.12.2026 · Kilder: FN, Meld. St. 40, SSB",15,OS,"normal",GR,"end")
 o.append('</svg>')
 open(__import__('pathlib').Path(__file__).resolve().parents[2]/'docs'/'figurer'/'B1.svg','w').write("\n".join(o))

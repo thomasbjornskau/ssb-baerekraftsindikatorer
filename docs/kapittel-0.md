@@ -33,21 +33,21 @@ I handlingsplanen *Mål med mening*, Meld. St. 40 (2020–2021), foreslo regjeri
 - 3.5.a Omsetning av alkoholholdige drikkevarer, alkoholliter per innbygger 15 år og eldre
 - 3.5.b Andel 16–24 år som rapporterer bruk av alkohol og cannabis
 
-For noen globale indikatorer er det også laget en nasjonal spesifisering, for eksempel en avgrensning som passer bedre for norske forhold. Spesifiseringen har samme nummer som den globale indikatoren og regnes som samme indikator.
+Mange globale indikatorer brukes også i det nasjonale settet. De fleste er uendret, men noen er et utsnitt av den globale indikatoren eller tilpasset norske forhold. De har samme nummer som den globale indikatoren og regnes som samme indikator.
 
 ### SSBs indikatorsett
 
-SSBs indikatorsett består av 253 indikatorer. Hver indikator telles én gang:
+SSBs indikatorsett består av 265 indikatorer, og 247 av dem er publisert på ssb.no. Hver indikator telles én gang:
 
 | Kategori | Antall | Forklaring |
 | --- | --- | --- |
-| Ren global | 26 | Global indikator som SSB publiserer, uten nasjonal spesifisering |
-| Kombinert | 77 | Global indikator med nasjonal spesifisering |
-| Ren nasjonal | 150 | Nasjonal indikator med bokstav |
+| Ren global | 34 | Global indikator som er publisert bare på ssb.no/sdg |
+| Kombinert | 75 | Global indikator som også er publisert i det nasjonale settet |
+| Ren nasjonal | 156 | Nasjonal indikator med bokstav. 138 er publisert |
 
 I eksempelet over er 3.5.2 en ren global indikator, og 3.5.a og 3.5.b er rene nasjonale. 3.5.1 publiseres ikke av SSB og er ikke med i settet.
 
-I tillegg er 236 indikatorer foreslått i Meld. St. 40 uten at de er etablert. For mange av dem mangler det data, metode eller et målbart begrep.
+I tillegg er 230 indikatorer foreslått i Meld. St. 40 uten at de er etablert. For mange av dem mangler det data, metode eller et målbart begrep.
 
 ### Ansvar
 
@@ -65,7 +65,7 @@ SSB publiserer indikatorene på [ssb.no/baerekraftsmaalene](https://www.ssb.no/b
 
 ### Endringer i FNs indikatorliste
 
-FN gjennomgår indikatorlisten hvert femte år og gjør mindre justeringer årlig. Etter revisjonen i 2025 må 35 indikatorer i FN-listen følges opp. 8 av dem er i SSBs indikatorsett. Kapittel 3 beskriver hvordan endringene håndteres.
+FN gjennomgår indikatorlisten hvert femte år og gjør mindre justeringer årlig. Etter revisjonen i 2025 må 35 indikatorer i FN-listen følges opp. 9 av dem er i SSBs indikatorsett. Kapittel 3 beskriver hvordan endringene håndteres.
 
 ### Status
 
@@ -105,8 +105,8 @@ FN gjennomgår indikatorlisten hvert femte år og gjør mindre justeringer årli
 </div>
 <textarea data-k="k0.ks2.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
 </fieldset>
-<fieldset class="ks-punkt" data-sporsmal="Er beskrivelsen av nasjonal spesifisering dekkende, og er «nasjonal spesifisering» det rette begrepet?">
-<legend>Er beskrivelsen av nasjonal spesifisering dekkende, og er «nasjonal spesifisering» det rette begrepet?</legend>
+<fieldset class="ks-punkt" data-sporsmal="Er beskrivelsen av hvordan globale indikatorer brukes i det nasjonale settet dekkende?">
+<legend>Er beskrivelsen av hvordan globale indikatorer brukes i det nasjonale settet dekkende?</legend>
 <div class="valg">
 <label><input type="radio" name="k0.ks3.vurdering" value="stemmer" data-k="k0.ks3.vurdering"> Teksten stemmer</label>
 <label><input type="radio" name="k0.ks3.vurdering" value="stemmer-ikke" data-k="k0.ks3.vurdering"> Må rettes</label>

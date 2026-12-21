@@ -6,7 +6,7 @@ window.INNSPILL_SPORSMAL = {
   "ks": [
    "Er delmål 3.5 et egnet eksempel?",
    "Er det riktig at en arbeidsgruppe vedtar endringer i indikatorsettet?",
-   "Er beskrivelsen av nasjonal spesifisering dekkende, og er «nasjonal spesifisering» det rette begrepet?",
+   "Er beskrivelsen av hvordan globale indikatorer brukes i det nasjonale settet dekkende?",
    "Er beskrivelsen av publisering og rapportering riktig og fullstendig?",
    "Ligger regjeringens vurdering av måloppnåelsen fortsatt i et eget vedlegg til statsbudsjettet, eller samles rapporteringen i Nasjonalbudsjettet, slik SSBs side fra 2021 sier?"
   ]
@@ -23,15 +23,11 @@ window.INNSPILL_SPORSMAL = {
   "tittel": "Kapittel 2 · Indikatortypene",
   "fil": "kapittel-2.md",
   "ks": [
-   "Er inndelingen i rene globale, kombinerte og rene nasjonale riktig, og stemmer 253 med fagets egen telling?",
-   "Er definisjonen av nasjonal spesifisering dekkende, og er grensen mot ren nasjonal indikator riktig trukket?",
-   "Er inndelingen av spesifiseringene (avgrensning, norsk statistikkbegrep, fra land til Norge, nærliggende mål) nyttig, eller bør den tas ut?",
-   "Skal FN-indikatorer som står under flere delmål (som 1.5.3, 11.b.1 og 13.1.2) telles én gang per nummer, slik regel 4 sier?",
-   "Hvorfor står enkelte spesifiseringer to ganger med samme navn (1.2.2, 3.a.1, 17.8.1), og 4.1.a to ganger som nasjonal indikator? Er det dubletter?",
-   "2.5.1 har en rad for nasjonal variant uten navn. Skal den være der?",
-   "Skal 3.4.1 for kvinner og for menn regnes som nasjonale spesifiseringer, slik at 3.4.1 blir kombinert?",
-   "Skal 17.19.2.a og 17.19.2.b regnes som rene nasjonale indikatorer?",
-   "Hva skal skje med de seks nasjonale indikatorene uten nummer?"
+   "Er inndelingen i rene globale, kombinerte og rene nasjonale riktig, og er det riktig at kategorien følger publiseringen på ssb.no?",
+   "Er «nasjonal spesifisering» et nyttig samlebegrep for utsnitt og nasjonale tilpasninger, eller bør veilederen bare bruke arbeidsbokas begreper?",
+   "Skal indikatorsettet regnes som 265 (med upubliserte nasjonale indikatorer) eller 247 (bare publiserte)?",
+   "Hva skal skje med de seks nasjonale indikatorene uten nummer?",
+   "Hva er riktig forhold for raden under 13.1.2 som er merket uavklart?"
   ]
  },
  "k3": {
@@ -40,8 +36,8 @@ window.INNSPILL_SPORSMAL = {
   "ks": [
    "Er handlingene per utfall riktige, og hvem har ansvaret for hver av dem?",
    "Bør nye nasjonale indikatorer få neste ledige bokstav, og skal bokstaver aldri gjenbrukes?",
-   "Er de åtte berørte indikatorene fulgt opp, særlig 13.2.1, som er revidert?",
-   "Skal nasjonale spesifiseringer under 2.5.1, 2.5.2, 13.2.1 og 16.1.4 vurderes på nytt etter revisjonen?"
+   "Er de ni berørte indikatorene fulgt opp, særlig 13.2.1 og 15.9.1, som er revidert?",
+   "Skal bruken i det nasjonale settet av 2.5.1, 2.5.2, 13.2.1 og 16.1.4 vurderes på nytt etter revisjonen?"
   ]
  },
  "k4": {

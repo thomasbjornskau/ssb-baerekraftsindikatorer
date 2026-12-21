@@ -50,13 +50,13 @@ Metadataboksen har 13 felt. Kolonnen til høyre viser omtrent tilsvarende del av
 
 ### Tilgjengelig indikator og nasjonal spesifisering
 
-Feltene «Indikator» og «Tilgjengelig indikator» er der en nasjonal spesifisering dokumenteres. «Indikator» viser den globale indikatoren eller målepunktet. «Tilgjengelig indikator» viser det SSB faktisk publiserer. Når de to titlene er ulike, er indikatoren en kombinert indikator, se [kapittel 2](kapittel-2.md).
+Feltene «Indikator» og «Tilgjengelig indikator» er der en nasjonal spesifisering dokumenteres. «Indikator» viser den globale indikatoren eller målepunktet. «Tilgjengelig indikator» viser det SSB faktisk publiserer. Når de to titlene er ulike, er indikatoren et utsnitt av den globale eller tilpasset norske forhold, se [kapittel 2](kapittel-2.md).
 
 ### Globale indikatorer
 
 På [ssb.no/sdg](https://www.ssb.no/sdg) har metadataboksen færre felt. Den viser til FNs metadata for de globale indikatorene, i feltet «Globale metadata». Boksen for 4.2.2 har for eksempel inndelinger, kilde, tidsserie og årstall for siste oppdatering av metadata, men ikke forklaring, statistikkside eller frekvens.
 
-Arbeidsboka registrerer ikke metadata for globale indikatorer. I status vises de som «metadata ikke registrert».
+Fra versjon 3.4 registrerer arbeidsboka metadata for både globale og nasjonale indikatorer, etter SSBs interne oversikt.
 
 <span class="ks">KS: Skal minstekravet gjelde for rene globale indikatorer, eller er det nok å vise til FNs metadata og oppgi kilde, tidsserie og oppdatering?</span>
 
@@ -94,17 +94,17 @@ Kvalitetsklassen registreres i arbeidsboka. Kapittel 5 beskriver vurderingen.
 
 ### Slik vises metadata i status
 
-Status bruker registreringen i arbeidsboka:
+Status bruker registreringen i arbeidsboka, etter SSBs interne oversikt. En kombinert indikator regnes som publisert med metadata bare hvis metadata er på plass både som global og som nasjonal indikator.
 
-| I status | Betyr | Rader for nasjonale indikatorer og spesifiseringer |
+| I status | Betyr | Indikatorer |
 | --- | --- | --- |
-| Publisert med metadata | Publisert, og arbeidsboka sier at metadata er på plass | 181 |
-| Publisert, metadata mangler | Publisert, og arbeidsboka sier at metadata mangler | 46 |
-| Publisert, metadata ikke registrert | Publisert, men metadatafeltet er tomt. Gjelder også alle publiserte globale indikatorer | 2 |
-| Ikke publisert | Ikke publisert på ssb.no | 11 |
-| Publiseringsstatus ikke registrert | Feltet for publisering er tomt | 6 |
+| Publisert med metadata | Publisert, og metadata er på plass | 173 |
+| Publisert, metadata mangler | Publisert, men metadata mangler, helt eller delvis | 73 |
+| Publisert, metadata ikke registrert | Publisert, men metadata er ikke registrert | 1 |
+| Ikke publisert | Nasjonal indikator som ikke er publisert på ssb.no | 12 |
+| Publiseringsstatus ikke registrert | Nasjonal indikator uten nummer og publiseringsstatus | 6 |
 
-Tallene er rader i arbeidsboka, ikke indikatorer. Status kontrollerer ikke innholdet i boksene.
+Status kontrollerer ikke innholdet i boksene.
 
 ### Mal til utfylling
 

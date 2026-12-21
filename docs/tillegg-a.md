@@ -2,15 +2,17 @@
 
 <p class="kapittel-meta">Vedlegg A · Vedlegg · <em>Hva inneholder arbeidsboka, og hvordan er den bygd opp?</em></p>
 
-Grunnlaget for status og veilederen er arbeidsboka «Bærekraftsindikatorer – all informasjon». Den har 15 faner. Vurdering er hovedarket. De andre fanene er grunnlag og oppsummeringer.
+Grunnlaget for status og veilederen er arbeidsboka «Bærekraftsindikatorer – all informasjon», versjon 3.4 (18.12.2026). Den har 18 faner. Vurdering er hovedarket. De andre fanene er grunnlag og oppsummeringer.
 
 Arbeidsboka ligger ikke i repoet, fordi den inneholder kontaktpersoner og interne lenker. Den rensede indikatorlisten ligger i [data](data/indikatorer.csv).
 
 | Fane | Innhold | Omfang |
 | --- | --- | --- |
-| Veiledning | Bruk av malen, fargekoder og forklaring av fanene | – |
-| Vurdering | Én rad per indikator, i kolonnegruppene ID, Rapport, Rammeverk, Mål, Perspektiv, Kvalitet, Samlet og Kontroll | 748 rader, plass til 860 |
-| Oversikt | Tellinger per bærekraftsmål, som formler mot Vurdering | 17 mål, 23 nøkkeltall |
+| Veiledning | Bruk av malen, fargekoder, telling og forklaring av fanene | – |
+| Versjonslogg | Endringer per versjon, nyeste øverst | Fra versjon 3.0 |
+| Vurdering | Én rad per indikator og delmål, i kolonnegruppene Identifikasjon, Kontroll, Indikatorrapport, Publisering SSB, Indikatorliste SSB (SharePoint), Andre rammeverk, Mål, Perspektiv, Kvalitet og Samlet vurdering. Data starter i rad 4 | 748 rader, 623 unike indikatorer |
+| Oversikt | Tellinger per bærekraftsmål, som formler mot Vurdering, inkludert unike indikatorer | 17 mål |
+| Publisering ssb.no | Publiseringsstatus per indikatornummer og avstemming av tellingene mot ssb.no og intern oversikt | 255 numre |
 | Strategiske prioriteringer | Prioriteringer og tiltak fra Meld. St. 40, Meld. St. 35 og VNR 2026 | 383 rader |
 | Status Meld. St. 35 | Måloppnåelse og utvikling som tekst | 169 delmål |
 | Ikke nådd – delmål | Delmål der Norge ikke når målet, er nær eller har negativ utvikling | 75 delmål |

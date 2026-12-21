@@ -11,11 +11,11 @@ Indikatorene nummereres etter mål, delmål og løpenummer.
 | Global indikator | mål.delmål.løpenummer | 3.5.2 |
 | Global indikator under delmål med bokstav | mål.bokstav.løpenummer | 3.a.1 |
 | Nasjonal indikator | mål.delmål.bokstav | 3.5.a |
-| Nasjonal spesifisering | Samme nummer som den globale indikatoren | 3.7.2 |
+| Global indikator i det nasjonale settet | Samme nummer som den globale indikatoren | 3.2.1 |
 
 Delmål med bokstav (som 3.a) er FNs delmål om virkemidler for gjennomføring. De må ikke forveksles med nasjonale indikatorer: 1.a.2 er en global indikator under delmål 1.a, mens 1.2.a er en nasjonal indikator under delmål 1.2.
 
-Noen FN-indikatorer står under flere delmål, med ulike nummer. Et eksempel er 1.5.3, 11.b.1 og 13.1.2. Se regel 4 i [kapittel 2](kapittel-2.md).
+Noen FN-indikatorer står under flere delmål, med ulike nummer. Et eksempel er 1.5.3, 11.b.1 og 13.1.2. De telles som én indikator, se [kapittel 2](kapittel-2.md).
 
 <span class="ks">KS: Det finnes ikke en skrevet regel for hvilken bokstav en ny nasjonal indikator får, eller om en bokstav kan gjenbrukes når en indikator tas ut. Forslag: Nye indikatorer får neste ledige bokstav under delmålet, og bokstaver gjenbrukes ikke.</span>
 
@@ -35,7 +35,7 @@ FN gjennomgår indikatorlisten grundig hvert femte år og gjør mindre justering
 
 ### Berørte indikatorer i SSBs sett
 
-Av de 35 endringene gjelder 8 indikatorer i SSBs indikatorsett:
+Av de 35 endringene gjelder 9 indikatorer i SSBs indikatorsett:
 
 | Nummer | Kategori | Endring |
 | --- | --- | --- |
@@ -45,10 +45,11 @@ Av de 35 endringene gjelder 8 indikatorer i SSBs indikatorsett:
 | 10.4.2 | Ren global | Endret ordlyd |
 | 10.b.1 | Ren global | Endret ordlyd |
 | 13.2.1 | Kombinert | Revidert |
+| 15.9.1 | Ren global | Revidert |
 | 16.1.4 | Kombinert | Endret ordlyd |
 | 17.6.1 | Ren global | Endret ordlyd |
 
-For de kombinerte indikatorene må det også vurderes om den nasjonale spesifiseringen fortsatt passer. De øvrige 27 endringene gjelder FN-indikatorer som SSB ikke publiserer. [Status](status/index.html) viser utfallet for hver indikator i kolonnen «FN-revisjonen 2025».
+For de kombinerte indikatorene må det også vurderes om bruken i det nasjonale settet fortsatt passer. 13.2.1 er en nasjonal tilpasning, så den er særlig viktig å kontrollere. De øvrige 26 endringene gjelder FN-indikatorer som SSB ikke publiserer. [Status](status/index.html) viser utfallet for hver indikator i kolonnen «FN-revisjonen 2025».
 
 ## Gi innspill {#innspill}
 
@@ -73,8 +74,8 @@ For de kombinerte indikatorene må det også vurderes om den nasjonale spesifise
 </div>
 <textarea data-k="k3.ks2.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
 </fieldset>
-<fieldset class="ks-punkt" data-sporsmal="Er de åtte berørte indikatorene fulgt opp, særlig 13.2.1, som er revidert?">
-<legend>Er de åtte berørte indikatorene fulgt opp, særlig 13.2.1, som er revidert?</legend>
+<fieldset class="ks-punkt" data-sporsmal="Er de ni berørte indikatorene fulgt opp, særlig 13.2.1 og 15.9.1, som er revidert?">
+<legend>Er de ni berørte indikatorene fulgt opp, særlig 13.2.1 og 15.9.1, som er revidert?</legend>
 <div class="valg">
 <label><input type="radio" name="k3.ks3.vurdering" value="stemmer" data-k="k3.ks3.vurdering"> Teksten stemmer</label>
 <label><input type="radio" name="k3.ks3.vurdering" value="stemmer-ikke" data-k="k3.ks3.vurdering"> Må rettes</label>
@@ -82,8 +83,8 @@ For de kombinerte indikatorene må det også vurderes om den nasjonale spesifise
 </div>
 <textarea data-k="k3.ks3.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
 </fieldset>
-<fieldset class="ks-punkt" data-sporsmal="Skal nasjonale spesifiseringer under 2.5.1, 2.5.2, 13.2.1 og 16.1.4 vurderes på nytt etter revisjonen?">
-<legend>Skal nasjonale spesifiseringer under 2.5.1, 2.5.2, 13.2.1 og 16.1.4 vurderes på nytt etter revisjonen?</legend>
+<fieldset class="ks-punkt" data-sporsmal="Skal bruken i det nasjonale settet av 2.5.1, 2.5.2, 13.2.1 og 16.1.4 vurderes på nytt etter revisjonen?">
+<legend>Skal bruken i det nasjonale settet av 2.5.1, 2.5.2, 13.2.1 og 16.1.4 vurderes på nytt etter revisjonen?</legend>
 <div class="valg">
 <label><input type="radio" name="k3.ks4.vurdering" value="stemmer" data-k="k3.ks4.vurdering"> Teksten stemmer</label>
 <label><input type="radio" name="k3.ks4.vurdering" value="stemmer-ikke" data-k="k3.ks4.vurdering"> Må rettes</label>

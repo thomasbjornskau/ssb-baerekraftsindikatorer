@@ -24,7 +24,9 @@ Statussiden viser metainformasjon om indikatorene. Regjeringens vurdering av må
 
 ## Data
 
-`docs/data/indikatorer.csv` og `docs/data/indikatorer.json` har 499 indikatorer: 251 globale, 2 tematiske (UNESCO), 87 nasjonale varianter og 159 nasjonale indikatorer. De 236 forslagene fra Meld. St. 40 som ikke er laget, er bare med som antall per mål (`meta.forslag_per_mal` i JSON-filen). JSON-filen har også `delmal` (regjeringens vurdering av 169 delmål), `prioriteringer` (383 strategiske prioriteringer) og `ks` (32 indikatorer KS anbefaler).
+`docs/data/indikatorer.csv` og `docs/data/indikatorer.json` har 499 rader: 251 globale, 2 tematiske (UNESCO), 87 nasjonale varianter og 159 nasjonale indikatorer. Forslagene fra Meld. St. 40 som ikke er laget, er bare med som antall unike forslag per mål (`meta.forslag_per_mal`, 230 i alt). Statussiden teller unike indikatorer etter feltet `nokkel`.
+
+Skriptene finner kolonnene i fanen Vurdering etter navn, ikke bokstav. Overskriftsraden er raden der kolonne A er «Løpenr.». Versjon og dato leses fra fanen Veiledning. JSON-filen har også `delmal` (regjeringens vurdering av 169 delmål), `prioriteringer` (383 strategiske prioriteringer) og `ks` (32 indikatorer KS anbefaler).
 
 Felt:
 
@@ -35,7 +37,11 @@ Felt:
 | `type` | `global`, `tematisk`, `variant` eller `nasjonal` |
 | `navn`, `navn_en` | Norsk navn, og engelsk FN-navn for globale indikatorer |
 | `status` | `pub_meta`, `pub_nometa`, `pub_ukjent`, `ikke_pub` eller `ukjent` |
-| `publisert`, `publisert_dato`, `metadata` | Publisering på ssb.no og om metadata er på plass |
+| `publisert`, `publisert_dato`, `metadata` | Publisering på ssb.no og om metadata er på plass for raden |
+| `nokkel`, `unik` | Arbeidsbokas tellenøkkel og om raden telles som unik (1/0) |
+| `forhold` | Forhold til global indikator for rader i det nasjonale settet |
+| `pub_ssb`, `pub_global`, `pub_nasjonal` | Publiseringsstatus på ssb.no: kun global, kun nasjonal, både eller ikke publisert |
+| `meta_global`, `meta_nasjonal` | Metadata etter SSBs interne oversikt |
 | `annex2026` | Med i statistikkvedlegget til VNR 2026 |
 | `fn_samsvar` | Samsvar med FNs liste etter revisjonen i 2025 |
 | `kvalitetsklasse` | 1, 2 eller 3 etter SSBs taksonomi (Notater 2021/03) |

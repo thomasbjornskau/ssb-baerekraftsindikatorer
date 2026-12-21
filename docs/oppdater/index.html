@@ -92,6 +92,7 @@ function velg(f){
   fil=f;$('drop-t').textContent=f.name;$('kjor').setAttribute('aria-disabled','false');
   const m=/(\d{2})[-.](\d{2})[-.](\d{4})/.exec(f.name);if(m)$('dato').value=`${m[1]}.${m[2]}.${m[3]}`;
   msg('Klar. Kontroller datoen og velg Rens data.');
+  if(typeof XLSX!=='undefined')f.arrayBuffer().then(b=>{const w=XLSX.read(b,{type:'array',sheets:'Veiledning'});const v=w.Sheets['Veiledning']?Rens.versjon(XLSX.utils.sheet_to_json(w.Sheets['Veiledning'],{header:1,defval:null})):[null,null];if(v[1]){$('dato').value=v[1];msg(`Klar. Arbeidsboka er versjon ${v[0]} (${v[1]}). Velg Rens data.`)}}).catch(()=>{});
 }
 $('fil').addEventListener('change',e=>velg(e.target.files[0]));
 const drop=$('drop');
@@ -109,11 +110,12 @@ $('kjor').addEventListener('click',async()=>{
     const ws=wb.Sheets['Vurdering'];
     if(!ws){msg('Fant ikke fanen Vurdering i arbeidsboka.','err');return}
     const rader=XLSX.utils.sheet_to_json(ws,{header:1,defval:null,raw:true,blankrows:true});
-    const {data,feil}=Rens.rens(rader,dato);
+    const vs=wb.Sheets['Veiledning']?Rens.versjon(XLSX.utils.sheet_to_json(wb.Sheets['Veiledning'],{header:1,defval:null})):[null,null];
+    const {data,feil}=Rens.rens(rader,dato,vs[0]);
     const ark=n=>wb.Sheets[n]?XLSX.utils.sheet_to_json(wb.Sheets[n],{header:1,defval:null,raw:true,blankrows:true}):null;
     Object.assign(data,Rens.tillegg({status:ark('Status Meld. St. 35'),prio:ark('Strategiske prioriteringer'),ks:ark('KS anbefalte indikatorer')}));
     if(feil.length){msg(`Fant ${feil.length} rader med ukjent indikatortype. Første: ${feil[0]}. Kolonnene kan være flyttet.`,'err');return}
-    if(data.indikatorer.length<100){msg(`Fant bare ${data.indikatorer.length} indikatorer. Sjekk at fanen Vurdering har samme oppsett som før.`,'err');return}
+    if(data.indikatorer.length<100){msg(`Fant bare ${data.indikatorer.length} indikatorer. Sjekk at fanen Vurdering har overskriftsraden med «Løpenr.» i kolonne A.`,'err');return}
     const json=JSON.stringify(data,null,1), csv=Rens.tilCsv(data.indikatorer);
     if(/sharepoint\.com|hovedkontakt|websak/i.test(json)){msg('Stopp: datafilene inneholder interne lenker eller kontaktfelt. Ikke last dem opp.','err');return}
     url.forEach(u=>URL.revokeObjectURL(u));

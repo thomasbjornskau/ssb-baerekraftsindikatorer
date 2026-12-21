@@ -2,75 +2,73 @@
 
 <p class="kapittel-meta">Kapittel 2 · Veileder · <em>Hva slags indikatorer har vi, og hvordan telles de?</em></p>
 
-Kapittelet beskriver kategoriene i SSBs indikatorsett og reglene for hvordan indikatorene telles. Det samme regelsettet brukes i [status](status/index.html).
+Kapittelet beskriver kategoriene i SSBs indikatorsett og reglene for hvordan indikatorene telles. Reglene er de samme som i arbeidsboka (versjon 3.4) og i [status](status/index.html).
 
 ### Tre kategorier
 
-SSBs indikatorsett har 253 indikatorer, fordelt på tre kategorier:
+SSBs indikatorsett har 265 indikatorer, fordelt på tre kategorier. Kategorien følger hvor indikatoren er publisert:
 
-| Kategori | Antall | Eksempel |
-| --- | --- | --- |
-| Ren global | 26 | 3.5.2 Alkoholforbruk per innbygger (15 år og eldre) |
-| Kombinert | 77 | 3.7.2 Fødselstall blant unge jenter. Nasjonal spesifisering: 15–19 år |
-| Ren nasjonal | 150 | 3.5.a Omsetning av alkoholholdige drikkevarer per innbygger |
-
-**Ren global indikator.** En indikator fra FNs globale rammeverk som SSB publiserer, uten nasjonal spesifisering. Den har FNs nummer og følger FNs definisjon så langt dataene tillater.
-
-**Kombinert indikator.** En global indikator der SSB publiserer en nasjonal spesifisering. Den globale indikatoren og spesifiseringen har samme nummer og telles som én indikator. 71 av de 77 kombinerte indikatorene har én spesifisering. Fire har to, og to har tre (1.2.2 og 1.3.1).
-
-**Ren nasjonal indikator.** En indikator som SSB har etablert på grunnlag av målepunktene i Meld. St. 40 (2020–2021). Den finnes ikke i FNs liste. Nummeret består av delmålet og en bokstav, for eksempel 3.5.a.
-
-### Nasjonal spesifisering
-
-En nasjonal spesifisering er en tilpasning av en global indikator til norske forhold eller til tilgjengelig statistikk. På ssb.no beskrives dette som indikatorer som ligger tett opp mot de offisielle, men er tilpasset norske forhold og tilgjengelig grunnlagsstatistikk.
-
-Spesifiseringene i settet er av ulike slag. Inndelingen under er laget for denne veilederen og er ikke en offisiell klassifisering:
-
-| Slag | Eksempel | Global indikator | Nasjonal spesifisering |
+| Kategori | Antall | Publisert | Eksempel |
 | --- | --- | --- | --- |
-| Avgrensning | 3.7.2 | Fødselstall blant jenter 10–14 år og 15–19 år | Bare 15–19 år |
-| Norsk statistikkbegrep | 1.2.2 | Fattigdom etter nasjonale definisjoner | Vedvarende lavinntekt |
-| Fra land til Norge | 1.5.3 | Antall land som vedtar nasjonale strategier for katastroferisiko | Om Norge har gjennomført en slik strategi |
-| Nærliggende mål | 3.6.1 | Dødelighet i trafikkulykker | Drepte og hardt skadde i trafikkulykker |
+| Ren global | 34 | 34 | 3.5.2 Skadelig bruk av alkohol |
+| Kombinert | 75 | 75 | 3.2.1 Dødelighet blant barn under fem år |
+| Ren nasjonal | 156 | 138 | 3.5.a Omsetning av alkoholholdige drikkevarer per innbygger |
 
-Skillet mot en ren nasjonal indikator er at spesifiseringen måler det samme som den globale indikatoren, bare tilpasset. En ren nasjonal indikator måler noe FNs liste ikke har for delmålet.
+**Ren global indikator.** En indikator fra FNs globale rammeverk som SSB publiserer bare på [ssb.no/sdg](https://www.ssb.no/sdg).
 
-<span class="ks">KS: Grensen mellom spesifisering og egen nasjonal indikator er ikke alltid tydelig. Eksempler å vurdere er 3.6.1 (dødelighet mot drepte og hardt skadde) og 1.3.1 (sosiale velferdsordninger mot alderspensjon og sosialhjelp).</span>
+**Kombinert indikator.** En global indikator som er publisert både på ssb.no/sdg og i det nasjonale settet på [ssb.no/baerekraftsmaalene](https://www.ssb.no/baerekraftsmaalene). Den telles som én indikator.
+
+**Ren nasjonal indikator.** En indikator som SSB har etablert på grunnlag av målepunktene i Meld. St. 40 (2020–2021). Den finnes ikke i FNs liste. Nummeret består av delmålet og en bokstav, for eksempel 3.5.a. 18 av de rene nasjonale er ikke publisert, eller mangler publiseringsstatus.
+
+### Globale indikatorer i det nasjonale settet
+
+Arbeidsboka beskriver hvordan en global indikator brukes i det nasjonale settet, i kolonnen «Forhold til global indikator»:
+
+| Forhold | Rader | Eksempel |
+| --- | --- | --- |
+| Samme som global | 76 | 3.7.2 Fødselstall blant unge jenter, 15–19 år |
+| Del av global (utsnitt eller disaggregering) | 9 | 3.2.1 vises for jenter og gutter hver for seg |
+| Nasjonal tilpasning | 3 | 1.3.1 Antall som mottar sosialhjelp |
+| Uavklart | 1 | Én rad under 13.1.2 |
+
+De fleste kombinerte indikatorene er altså de samme som de globale. Bare noen få er et utsnitt eller en tilpasning. I veilederen brukes *nasjonal spesifisering* om utsnitt og tilpasninger. På ssb.no beskrives de som indikatorer som ligger tett opp mot de offisielle, men er tilpasset norske forhold og tilgjengelig grunnlagsstatistikk.
 
 ### Regler for telling
 
-1. Hver indikator telles én gang, etter nummer.
-2. En global indikator med nasjonal spesifisering telles som én kombinert indikator.
-3. Flere rader med samme nummer telles én gang. 1.2.2 står for eksempel fire ganger i arbeidsboka, og 4.1.a to ganger.
-4. Noen FN-indikatorer står under flere delmål med ulike nummer, for eksempel 1.5.3, 11.b.1 og 13.1.2. FN teller dem én gang hver i listen over 251 indikatornummer, og én gang samlet blant de 234 unike. I SSBs indikatorsett telles hvert nummer.
-5. En global indikator er med i settet bare hvis SSB publiserer den, helt eller delvis, eller hvis den har en nasjonal spesifisering.
-6. Rader som ikke passer i reglene, holdes utenfor til de er avklart.
+Arbeidsboka har én rad per indikator og delmål. Kolonnene «Tellenøkkel (unik indikator)» og «Telles som unik (1/0)» viser hvilke rader som er samme indikator. Reglene er:
+
+1. Hver indikator telles én gang, etter tellenøkkelen.
+2. En global indikator som brukes i det nasjonale settet, telles under den globale indikatoren. Det gjelder også utsnitt og nasjonale tilpasninger.
+3. En FN-indikator som står under flere delmål, telles én gang. 1.5.3, 11.b.1 og 13.1.2 er for eksempel én indikator.
+4. Like forslag under flere delmål telles én gang.
+5. Henvisninger til andre indikatorer telles ikke.
+6. En global indikator er med i settet bare hvis SSB publiserer den.
+
+Noen globale indikatorer brukes i indikatorrapporten under et annet delmål enn FNs: 1.2.2 under 10.2, 3.a.1 under 3.4 og 17.8.1 under 1.4. De telles under den globale indikatoren. I status vises de også under delmålet der de er brukt.
 
 ### Fra arbeidsbok til indikatorsett
 
-Arbeidsboka har én rad per indikator og type. Tabellen viser hvordan radene blir til indikatorer i settet. Arbeidsboka kaller spesifiseringene «nasjonal variant».
+| Radtype i arbeidsboka | Rader | Unike | I indikatorsettet |
+| --- | --- | --- | --- |
+| Global, inkludert 2 tematiske (UNESCO) | 253 | 237 | 34 rene globale og 75 kombinerte. 128 publiseres ikke av SSB og er utenfor settet |
+| Nasjonal variant (gjenbruk av global) | 87 | 0 | Telles under den globale indikatoren |
+| Nasjonal | 159 | 156 | 156 rene nasjonale. To rader (3.4.1 for kvinner og for menn) telles under 3.4.1, og 4.1.a står to ganger |
+| Forslag, ikke etablert | 236 | 230 | Utenfor settet. Vises som antall |
+| Henvisning | 13 | 0 | Telles ikke |
 
-| Radtype i arbeidsboka | Rader | I indikatorsettet |
-| --- | --- | --- |
-| Global, inkludert 2 tematiske (UNESCO) | 253 | 26 rene globale og 77 kombinerte. 150 publiseres ikke av SSB og er utenfor settet |
-| Nasjonal variant | 87 | 85 rader gir spesifiseringene til de 77 kombinerte. 2 rader må avklares |
-| Nasjonal | 159 | 150 rene nasjonale. 8 rader må avklares, og 4.1.a står to ganger |
-| Forslag, ikke etablert | 236 | Utenfor settet. Vises som antall |
-| Henvisning | 13 | Utenfor settet |
+### Avstemming mot ssb.no
 
-<span class="ks">KS: Ti rader passer ikke i reglene og er holdt utenfor til de er avklart: seks nasjonale indikatorer uten nummer, to nasjonale indikatorer med globalt nummer (3.4.1 for kvinner og for menn) og to nasjonale spesifiseringer uten tilsvarende global indikator (17.19.2.a og b). Status viser dem under «Om dataene».</span>
+ssb.no teller indikatornumre, ikke unike indikatorer. Der er 35 numre publisert bare som globale, 79 både som globale og nasjonale (inkludert UNESCO-indikatorene 4.3.2 og 4.3.3) og 138 bare som nasjonale, til sammen 252. Etter tellenøkkelen blir det 247, fordi 11.b.1, 13.1.2, 11.b.2, 13.1.3 og 10.3.1 er samme FN-indikator som et annet nummer.
 
-### Kategoriene i status
-
-Status viser kategoriene som tre ringer i hjulet: rene globale innerst, kombinerte i midten og rene nasjonale ytterst. Tabellen og filteret bruker de samme kategoriene. Tellingen følger reglene over, slik at tallene i status og i denne veilederen er de samme.
+<span class="ks">KS: Disse er ikke avklart: seks nasjonale indikatorer uten nummer og uten publiseringsstatus (fem under delmål 2.1 og 2.5, én under 5.5), én rad under 13.1.2 med uavklart forhold til den globale indikatoren, og to FN-indikatorer som er publisert ulikt under hvert sitt nummer (10.3.1 og 16.b.1, 15.a.1 og 15.b.1). Status viser dem under «Om dataene».</span>
 
 ## Gi innspill {#innspill}
 
 <section class="innspill" data-kap="k2" data-tittel="Kapittel 2 · Indikatortypene" markdown="0">
 <p class="innspill-ingress">Materialet er et utkast. Hjelp oss å kvalitetssikre det: vurder punktene under, og skriv det du mener er feil, uklart eller mangler. Svarene lagres bare i denne nettleseren til du sender dem.</p>
 <h3>Stemmer det teksten sier?</h3>
-<fieldset class="ks-punkt" data-sporsmal="Er inndelingen i rene globale, kombinerte og rene nasjonale riktig, og stemmer 253 med fagets egen telling?">
-<legend>Er inndelingen i rene globale, kombinerte og rene nasjonale riktig, og stemmer 253 med fagets egen telling?</legend>
+<fieldset class="ks-punkt" data-sporsmal="Er inndelingen i rene globale, kombinerte og rene nasjonale riktig, og er det riktig at kategorien følger publiseringen på ssb.no?">
+<legend>Er inndelingen i rene globale, kombinerte og rene nasjonale riktig, og er det riktig at kategorien følger publiseringen på ssb.no?</legend>
 <div class="valg">
 <label><input type="radio" name="k2.ks1.vurdering" value="stemmer" data-k="k2.ks1.vurdering"> Teksten stemmer</label>
 <label><input type="radio" name="k2.ks1.vurdering" value="stemmer-ikke" data-k="k2.ks1.vurdering"> Må rettes</label>
@@ -78,8 +76,8 @@ Status viser kategoriene som tre ringer i hjulet: rene globale innerst, kombiner
 </div>
 <textarea data-k="k2.ks1.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
 </fieldset>
-<fieldset class="ks-punkt" data-sporsmal="Er definisjonen av nasjonal spesifisering dekkende, og er grensen mot ren nasjonal indikator riktig trukket?">
-<legend>Er definisjonen av nasjonal spesifisering dekkende, og er grensen mot ren nasjonal indikator riktig trukket?</legend>
+<fieldset class="ks-punkt" data-sporsmal="Er «nasjonal spesifisering» et nyttig samlebegrep for utsnitt og nasjonale tilpasninger, eller bør veilederen bare bruke arbeidsbokas begreper?">
+<legend>Er «nasjonal spesifisering» et nyttig samlebegrep for utsnitt og nasjonale tilpasninger, eller bør veilederen bare bruke arbeidsbokas begreper?</legend>
 <div class="valg">
 <label><input type="radio" name="k2.ks2.vurdering" value="stemmer" data-k="k2.ks2.vurdering"> Teksten stemmer</label>
 <label><input type="radio" name="k2.ks2.vurdering" value="stemmer-ikke" data-k="k2.ks2.vurdering"> Må rettes</label>
@@ -87,8 +85,8 @@ Status viser kategoriene som tre ringer i hjulet: rene globale innerst, kombiner
 </div>
 <textarea data-k="k2.ks2.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
 </fieldset>
-<fieldset class="ks-punkt" data-sporsmal="Er inndelingen av spesifiseringene (avgrensning, norsk statistikkbegrep, fra land til Norge, nærliggende mål) nyttig, eller bør den tas ut?">
-<legend>Er inndelingen av spesifiseringene (avgrensning, norsk statistikkbegrep, fra land til Norge, nærliggende mål) nyttig, eller bør den tas ut?</legend>
+<fieldset class="ks-punkt" data-sporsmal="Skal indikatorsettet regnes som 265 (med upubliserte nasjonale indikatorer) eller 247 (bare publiserte)?">
+<legend>Skal indikatorsettet regnes som 265 (med upubliserte nasjonale indikatorer) eller 247 (bare publiserte)?</legend>
 <div class="valg">
 <label><input type="radio" name="k2.ks3.vurdering" value="stemmer" data-k="k2.ks3.vurdering"> Teksten stemmer</label>
 <label><input type="radio" name="k2.ks3.vurdering" value="stemmer-ikke" data-k="k2.ks3.vurdering"> Må rettes</label>
@@ -96,8 +94,8 @@ Status viser kategoriene som tre ringer i hjulet: rene globale innerst, kombiner
 </div>
 <textarea data-k="k2.ks3.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
 </fieldset>
-<fieldset class="ks-punkt" data-sporsmal="Skal FN-indikatorer som står under flere delmål (som 1.5.3, 11.b.1 og 13.1.2) telles én gang per nummer, slik regel 4 sier?">
-<legend>Skal FN-indikatorer som står under flere delmål (som 1.5.3, 11.b.1 og 13.1.2) telles én gang per nummer, slik regel 4 sier?</legend>
+<fieldset class="ks-punkt" data-sporsmal="Hva skal skje med de seks nasjonale indikatorene uten nummer?">
+<legend>Hva skal skje med de seks nasjonale indikatorene uten nummer?</legend>
 <div class="valg">
 <label><input type="radio" name="k2.ks4.vurdering" value="stemmer" data-k="k2.ks4.vurdering"> Teksten stemmer</label>
 <label><input type="radio" name="k2.ks4.vurdering" value="stemmer-ikke" data-k="k2.ks4.vurdering"> Må rettes</label>
@@ -105,50 +103,14 @@ Status viser kategoriene som tre ringer i hjulet: rene globale innerst, kombiner
 </div>
 <textarea data-k="k2.ks4.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
 </fieldset>
-<fieldset class="ks-punkt" data-sporsmal="Hvorfor står enkelte spesifiseringer to ganger med samme navn (1.2.2, 3.a.1, 17.8.1), og 4.1.a to ganger som nasjonal indikator? Er det dubletter?">
-<legend>Hvorfor står enkelte spesifiseringer to ganger med samme navn (1.2.2, 3.a.1, 17.8.1), og 4.1.a to ganger som nasjonal indikator? Er det dubletter?</legend>
+<fieldset class="ks-punkt" data-sporsmal="Hva er riktig forhold for raden under 13.1.2 som er merket uavklart?">
+<legend>Hva er riktig forhold for raden under 13.1.2 som er merket uavklart?</legend>
 <div class="valg">
 <label><input type="radio" name="k2.ks5.vurdering" value="stemmer" data-k="k2.ks5.vurdering"> Teksten stemmer</label>
 <label><input type="radio" name="k2.ks5.vurdering" value="stemmer-ikke" data-k="k2.ks5.vurdering"> Må rettes</label>
 <label><input type="radio" name="k2.ks5.vurdering" value="vet-ikke" data-k="k2.ks5.vurdering"> Vet ikke</label>
 </div>
 <textarea data-k="k2.ks5.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
-</fieldset>
-<fieldset class="ks-punkt" data-sporsmal="2.5.1 har en rad for nasjonal variant uten navn. Skal den være der?">
-<legend>2.5.1 har en rad for nasjonal variant uten navn. Skal den være der?</legend>
-<div class="valg">
-<label><input type="radio" name="k2.ks6.vurdering" value="stemmer" data-k="k2.ks6.vurdering"> Teksten stemmer</label>
-<label><input type="radio" name="k2.ks6.vurdering" value="stemmer-ikke" data-k="k2.ks6.vurdering"> Må rettes</label>
-<label><input type="radio" name="k2.ks6.vurdering" value="vet-ikke" data-k="k2.ks6.vurdering"> Vet ikke</label>
-</div>
-<textarea data-k="k2.ks6.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
-</fieldset>
-<fieldset class="ks-punkt" data-sporsmal="Skal 3.4.1 for kvinner og for menn regnes som nasjonale spesifiseringer, slik at 3.4.1 blir kombinert?">
-<legend>Skal 3.4.1 for kvinner og for menn regnes som nasjonale spesifiseringer, slik at 3.4.1 blir kombinert?</legend>
-<div class="valg">
-<label><input type="radio" name="k2.ks7.vurdering" value="stemmer" data-k="k2.ks7.vurdering"> Teksten stemmer</label>
-<label><input type="radio" name="k2.ks7.vurdering" value="stemmer-ikke" data-k="k2.ks7.vurdering"> Må rettes</label>
-<label><input type="radio" name="k2.ks7.vurdering" value="vet-ikke" data-k="k2.ks7.vurdering"> Vet ikke</label>
-</div>
-<textarea data-k="k2.ks7.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
-</fieldset>
-<fieldset class="ks-punkt" data-sporsmal="Skal 17.19.2.a og 17.19.2.b regnes som rene nasjonale indikatorer?">
-<legend>Skal 17.19.2.a og 17.19.2.b regnes som rene nasjonale indikatorer?</legend>
-<div class="valg">
-<label><input type="radio" name="k2.ks8.vurdering" value="stemmer" data-k="k2.ks8.vurdering"> Teksten stemmer</label>
-<label><input type="radio" name="k2.ks8.vurdering" value="stemmer-ikke" data-k="k2.ks8.vurdering"> Må rettes</label>
-<label><input type="radio" name="k2.ks8.vurdering" value="vet-ikke" data-k="k2.ks8.vurdering"> Vet ikke</label>
-</div>
-<textarea data-k="k2.ks8.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
-</fieldset>
-<fieldset class="ks-punkt" data-sporsmal="Hva skal skje med de seks nasjonale indikatorene uten nummer?">
-<legend>Hva skal skje med de seks nasjonale indikatorene uten nummer?</legend>
-<div class="valg">
-<label><input type="radio" name="k2.ks9.vurdering" value="stemmer" data-k="k2.ks9.vurdering"> Teksten stemmer</label>
-<label><input type="radio" name="k2.ks9.vurdering" value="stemmer-ikke" data-k="k2.ks9.vurdering"> Må rettes</label>
-<label><input type="radio" name="k2.ks9.vurdering" value="vet-ikke" data-k="k2.ks9.vurdering"> Vet ikke</label>
-</div>
-<textarea data-k="k2.ks9.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
 </fieldset>
 <h3>Andre innspill</h3>
 <label class="felt">Hva gjelder det?<select data-k="k2.gjelder"><option value="">Velg</option><option value="tekst">Teksten</option><option value="annet">Annet</option></select></label>

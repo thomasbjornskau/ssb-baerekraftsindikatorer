@@ -42,21 +42,21 @@ I handlingsplanen *Mål med mening*, Meld. St. 40 (2020–2021), foreslo regjeri
 - 3.5.a Omsetning av alkoholholdige drikkevarer, alkoholliter per innbygger 15 år og eldre
 - 3.5.b Andel 16–24 år som rapporterer bruk av alkohol og cannabis
 
-For noen globale indikatorer er det også laget en nasjonal spesifisering, for eksempel en avgrensning som passer bedre for norske forhold. Spesifiseringen har samme nummer som den globale indikatoren og regnes som samme indikator.
+Mange globale indikatorer brukes også i det nasjonale settet. De fleste er uendret, men noen er et utsnitt av den globale indikatoren eller tilpasset norske forhold. De har samme nummer som den globale indikatoren og regnes som samme indikator.
 
 ### SSBs indikatorsett
 
-SSBs indikatorsett består av 253 indikatorer. Hver indikator telles én gang:
+SSBs indikatorsett består av 265 indikatorer, og 247 av dem er publisert på ssb.no. Hver indikator telles én gang:
 
 | Kategori | Antall | Forklaring |
 | --- | --- | --- |
-| Ren global | 26 | Global indikator som SSB publiserer, uten nasjonal spesifisering |
-| Kombinert | 77 | Global indikator med nasjonal spesifisering |
-| Ren nasjonal | 150 | Nasjonal indikator med bokstav |
+| Ren global | 34 | Global indikator som er publisert bare på ssb.no/sdg |
+| Kombinert | 75 | Global indikator som også er publisert i det nasjonale settet |
+| Ren nasjonal | 156 | Nasjonal indikator med bokstav. 138 er publisert |
 
 I eksempelet over er 3.5.2 en ren global indikator, og 3.5.a og 3.5.b er rene nasjonale. 3.5.1 publiseres ikke av SSB og er ikke med i settet.
 
-I tillegg er 236 indikatorer foreslått i Meld. St. 40 uten at de er etablert. For mange av dem mangler det data, metode eller et målbart begrep.
+I tillegg er 230 indikatorer foreslått i Meld. St. 40 uten at de er etablert. For mange av dem mangler det data, metode eller et målbart begrep.
 
 ### Ansvar
 
@@ -74,7 +74,7 @@ SSB publiserer indikatorene på [ssb.no/baerekraftsmaalene](https://www.ssb.no/b
 
 ### Endringer i FNs indikatorliste
 
-FN gjennomgår indikatorlisten hvert femte år og gjør mindre justeringer årlig. Etter revisjonen i 2025 må 35 indikatorer i FN-listen følges opp. 8 av dem er i SSBs indikatorsett. Kapittel 3 beskriver hvordan endringene håndteres.
+FN gjennomgår indikatorlisten hvert femte år og gjør mindre justeringer årlig. Etter revisjonen i 2025 må 35 indikatorer i FN-listen følges opp. 9 av dem er i SSBs indikatorsett. Kapittel 3 beskriver hvordan endringene håndteres.
 
 ### Status
 
@@ -93,7 +93,7 @@ FN gjennomgår indikatorlisten hvert femte år og gjør mindre justeringer årli
 """,
      ks=["Er delmål 3.5 et egnet eksempel?",
          "Er det riktig at en arbeidsgruppe vedtar endringer i indikatorsettet?",
-         "Er beskrivelsen av nasjonal spesifisering dekkende, og er «nasjonal spesifisering» det rette begrepet?",
+         "Er beskrivelsen av hvordan globale indikatorer brukes i det nasjonale settet dekkende?",
          "Er beskrivelsen av publisering og rapportering riktig og fullstendig?",
          "Ligger regjeringens vurdering av måloppnåelsen fortsatt i et eget vedlegg til statsbudsjettet, eller samles rapporteringen i Nasjonalbudsjettet, slik SSBs side fra 2021 sier?"]),
 # ------------------------------------------------------------------ 1
@@ -120,77 +120,71 @@ dict(nr="2", fil="kapittel-2.md", tittel="Indikatortypene", lag="Veileder",
      sporsmal="Hva slags indikatorer har vi, og hvordan telles de?",
      figurer=[],
      tekst=r"""
-Kapittelet beskriver kategoriene i SSBs indikatorsett og reglene for hvordan indikatorene telles. Det samme regelsettet brukes i [status](status/index.html).
+Kapittelet beskriver kategoriene i SSBs indikatorsett og reglene for hvordan indikatorene telles. Reglene er de samme som i arbeidsboka (versjon 3.4) og i [status](status/index.html).
 
 ### Tre kategorier
 
-SSBs indikatorsett har 253 indikatorer, fordelt på tre kategorier:
+SSBs indikatorsett har 265 indikatorer, fordelt på tre kategorier. Kategorien følger hvor indikatoren er publisert:
 
-| Kategori | Antall | Eksempel |
-| --- | --- | --- |
-| Ren global | 26 | 3.5.2 Alkoholforbruk per innbygger (15 år og eldre) |
-| Kombinert | 77 | 3.7.2 Fødselstall blant unge jenter. Nasjonal spesifisering: 15–19 år |
-| Ren nasjonal | 150 | 3.5.a Omsetning av alkoholholdige drikkevarer per innbygger |
-
-**Ren global indikator.** En indikator fra FNs globale rammeverk som SSB publiserer, uten nasjonal spesifisering. Den har FNs nummer og følger FNs definisjon så langt dataene tillater.
-
-**Kombinert indikator.** En global indikator der SSB publiserer en nasjonal spesifisering. Den globale indikatoren og spesifiseringen har samme nummer og telles som én indikator. 71 av de 77 kombinerte indikatorene har én spesifisering. Fire har to, og to har tre (1.2.2 og 1.3.1).
-
-**Ren nasjonal indikator.** En indikator som SSB har etablert på grunnlag av målepunktene i Meld. St. 40 (2020–2021). Den finnes ikke i FNs liste. Nummeret består av delmålet og en bokstav, for eksempel 3.5.a.
-
-### Nasjonal spesifisering
-
-En nasjonal spesifisering er en tilpasning av en global indikator til norske forhold eller til tilgjengelig statistikk. På ssb.no beskrives dette som indikatorer som ligger tett opp mot de offisielle, men er tilpasset norske forhold og tilgjengelig grunnlagsstatistikk.
-
-Spesifiseringene i settet er av ulike slag. Inndelingen under er laget for denne veilederen og er ikke en offisiell klassifisering:
-
-| Slag | Eksempel | Global indikator | Nasjonal spesifisering |
+| Kategori | Antall | Publisert | Eksempel |
 | --- | --- | --- | --- |
-| Avgrensning | 3.7.2 | Fødselstall blant jenter 10–14 år og 15–19 år | Bare 15–19 år |
-| Norsk statistikkbegrep | 1.2.2 | Fattigdom etter nasjonale definisjoner | Vedvarende lavinntekt |
-| Fra land til Norge | 1.5.3 | Antall land som vedtar nasjonale strategier for katastroferisiko | Om Norge har gjennomført en slik strategi |
-| Nærliggende mål | 3.6.1 | Dødelighet i trafikkulykker | Drepte og hardt skadde i trafikkulykker |
+| Ren global | 34 | 34 | 3.5.2 Skadelig bruk av alkohol |
+| Kombinert | 75 | 75 | 3.2.1 Dødelighet blant barn under fem år |
+| Ren nasjonal | 156 | 138 | 3.5.a Omsetning av alkoholholdige drikkevarer per innbygger |
 
-Skillet mot en ren nasjonal indikator er at spesifiseringen måler det samme som den globale indikatoren, bare tilpasset. En ren nasjonal indikator måler noe FNs liste ikke har for delmålet.
+**Ren global indikator.** En indikator fra FNs globale rammeverk som SSB publiserer bare på [ssb.no/sdg](https://www.ssb.no/sdg).
 
-<span class="ks">KS: Grensen mellom spesifisering og egen nasjonal indikator er ikke alltid tydelig. Eksempler å vurdere er 3.6.1 (dødelighet mot drepte og hardt skadde) og 1.3.1 (sosiale velferdsordninger mot alderspensjon og sosialhjelp).</span>
+**Kombinert indikator.** En global indikator som er publisert både på ssb.no/sdg og i det nasjonale settet på [ssb.no/baerekraftsmaalene](https://www.ssb.no/baerekraftsmaalene). Den telles som én indikator.
+
+**Ren nasjonal indikator.** En indikator som SSB har etablert på grunnlag av målepunktene i Meld. St. 40 (2020–2021). Den finnes ikke i FNs liste. Nummeret består av delmålet og en bokstav, for eksempel 3.5.a. 18 av de rene nasjonale er ikke publisert, eller mangler publiseringsstatus.
+
+### Globale indikatorer i det nasjonale settet
+
+Arbeidsboka beskriver hvordan en global indikator brukes i det nasjonale settet, i kolonnen «Forhold til global indikator»:
+
+| Forhold | Rader | Eksempel |
+| --- | --- | --- |
+| Samme som global | 76 | 3.7.2 Fødselstall blant unge jenter, 15–19 år |
+| Del av global (utsnitt eller disaggregering) | 9 | 3.2.1 vises for jenter og gutter hver for seg |
+| Nasjonal tilpasning | 3 | 1.3.1 Antall som mottar sosialhjelp |
+| Uavklart | 1 | Én rad under 13.1.2 |
+
+De fleste kombinerte indikatorene er altså de samme som de globale. Bare noen få er et utsnitt eller en tilpasning. I veilederen brukes *nasjonal spesifisering* om utsnitt og tilpasninger. På ssb.no beskrives de som indikatorer som ligger tett opp mot de offisielle, men er tilpasset norske forhold og tilgjengelig grunnlagsstatistikk.
 
 ### Regler for telling
 
-1. Hver indikator telles én gang, etter nummer.
-2. En global indikator med nasjonal spesifisering telles som én kombinert indikator.
-3. Flere rader med samme nummer telles én gang. 1.2.2 står for eksempel fire ganger i arbeidsboka, og 4.1.a to ganger.
-4. Noen FN-indikatorer står under flere delmål med ulike nummer, for eksempel 1.5.3, 11.b.1 og 13.1.2. FN teller dem én gang hver i listen over 251 indikatornummer, og én gang samlet blant de 234 unike. I SSBs indikatorsett telles hvert nummer.
-5. En global indikator er med i settet bare hvis SSB publiserer den, helt eller delvis, eller hvis den har en nasjonal spesifisering.
-6. Rader som ikke passer i reglene, holdes utenfor til de er avklart.
+Arbeidsboka har én rad per indikator og delmål. Kolonnene «Tellenøkkel (unik indikator)» og «Telles som unik (1/0)» viser hvilke rader som er samme indikator. Reglene er:
+
+1. Hver indikator telles én gang, etter tellenøkkelen.
+2. En global indikator som brukes i det nasjonale settet, telles under den globale indikatoren. Det gjelder også utsnitt og nasjonale tilpasninger.
+3. En FN-indikator som står under flere delmål, telles én gang. 1.5.3, 11.b.1 og 13.1.2 er for eksempel én indikator.
+4. Like forslag under flere delmål telles én gang.
+5. Henvisninger til andre indikatorer telles ikke.
+6. En global indikator er med i settet bare hvis SSB publiserer den.
+
+Noen globale indikatorer brukes i indikatorrapporten under et annet delmål enn FNs: 1.2.2 under 10.2, 3.a.1 under 3.4 og 17.8.1 under 1.4. De telles under den globale indikatoren. I status vises de også under delmålet der de er brukt.
 
 ### Fra arbeidsbok til indikatorsett
 
-Arbeidsboka har én rad per indikator og type. Tabellen viser hvordan radene blir til indikatorer i settet. Arbeidsboka kaller spesifiseringene «nasjonal variant».
+| Radtype i arbeidsboka | Rader | Unike | I indikatorsettet |
+| --- | --- | --- | --- |
+| Global, inkludert 2 tematiske (UNESCO) | 253 | 237 | 34 rene globale og 75 kombinerte. 128 publiseres ikke av SSB og er utenfor settet |
+| Nasjonal variant (gjenbruk av global) | 87 | 0 | Telles under den globale indikatoren |
+| Nasjonal | 159 | 156 | 156 rene nasjonale. To rader (3.4.1 for kvinner og for menn) telles under 3.4.1, og 4.1.a står to ganger |
+| Forslag, ikke etablert | 236 | 230 | Utenfor settet. Vises som antall |
+| Henvisning | 13 | 0 | Telles ikke |
 
-| Radtype i arbeidsboka | Rader | I indikatorsettet |
-| --- | --- | --- |
-| Global, inkludert 2 tematiske (UNESCO) | 253 | 26 rene globale og 77 kombinerte. 150 publiseres ikke av SSB og er utenfor settet |
-| Nasjonal variant | 87 | 85 rader gir spesifiseringene til de 77 kombinerte. 2 rader må avklares |
-| Nasjonal | 159 | 150 rene nasjonale. 8 rader må avklares, og 4.1.a står to ganger |
-| Forslag, ikke etablert | 236 | Utenfor settet. Vises som antall |
-| Henvisning | 13 | Utenfor settet |
+### Avstemming mot ssb.no
 
-<span class="ks">KS: Ti rader passer ikke i reglene og er holdt utenfor til de er avklart: seks nasjonale indikatorer uten nummer, to nasjonale indikatorer med globalt nummer (3.4.1 for kvinner og for menn) og to nasjonale spesifiseringer uten tilsvarende global indikator (17.19.2.a og b). Status viser dem under «Om dataene».</span>
+ssb.no teller indikatornumre, ikke unike indikatorer. Der er 35 numre publisert bare som globale, 79 både som globale og nasjonale (inkludert UNESCO-indikatorene 4.3.2 og 4.3.3) og 138 bare som nasjonale, til sammen 252. Etter tellenøkkelen blir det 247, fordi 11.b.1, 13.1.2, 11.b.2, 13.1.3 og 10.3.1 er samme FN-indikator som et annet nummer.
 
-### Kategoriene i status
-
-Status viser kategoriene som tre ringer i hjulet: rene globale innerst, kombinerte i midten og rene nasjonale ytterst. Tabellen og filteret bruker de samme kategoriene. Tellingen følger reglene over, slik at tallene i status og i denne veilederen er de samme.
+<span class="ks">KS: Disse er ikke avklart: seks nasjonale indikatorer uten nummer og uten publiseringsstatus (fem under delmål 2.1 og 2.5, én under 5.5), én rad under 13.1.2 med uavklart forhold til den globale indikatoren, og to FN-indikatorer som er publisert ulikt under hvert sitt nummer (10.3.1 og 16.b.1, 15.a.1 og 15.b.1). Status viser dem under «Om dataene».</span>
 """,
-     ks=["Er inndelingen i rene globale, kombinerte og rene nasjonale riktig, og stemmer 253 med fagets egen telling?",
-         "Er definisjonen av nasjonal spesifisering dekkende, og er grensen mot ren nasjonal indikator riktig trukket?",
-         "Er inndelingen av spesifiseringene (avgrensning, norsk statistikkbegrep, fra land til Norge, nærliggende mål) nyttig, eller bør den tas ut?",
-         "Skal FN-indikatorer som står under flere delmål (som 1.5.3, 11.b.1 og 13.1.2) telles én gang per nummer, slik regel 4 sier?",
-         "Hvorfor står enkelte spesifiseringer to ganger med samme navn (1.2.2, 3.a.1, 17.8.1), og 4.1.a to ganger som nasjonal indikator? Er det dubletter?",
-         "2.5.1 har en rad for nasjonal variant uten navn. Skal den være der?",
-         "Skal 3.4.1 for kvinner og for menn regnes som nasjonale spesifiseringer, slik at 3.4.1 blir kombinert?",
-         "Skal 17.19.2.a og 17.19.2.b regnes som rene nasjonale indikatorer?",
-         "Hva skal skje med de seks nasjonale indikatorene uten nummer?"]),
+     ks=["Er inndelingen i rene globale, kombinerte og rene nasjonale riktig, og er det riktig at kategorien følger publiseringen på ssb.no?",
+         "Er «nasjonal spesifisering» et nyttig samlebegrep for utsnitt og nasjonale tilpasninger, eller bør veilederen bare bruke arbeidsbokas begreper?",
+         "Skal indikatorsettet regnes som 265 (med upubliserte nasjonale indikatorer) eller 247 (bare publiserte)?",
+         "Hva skal skje med de seks nasjonale indikatorene uten nummer?",
+         "Hva er riktig forhold for raden under 13.1.2 som er merket uavklart?"]),
 # ------------------------------------------------------------------ 3
 dict(nr="3", fil="kapittel-3.md", tittel="Nummerering og FN-revisjoner", lag="Veileder",
      sporsmal="Hvordan får en indikator nummeret sitt, og hva gjør vi når FN endrer listen?",
@@ -205,11 +199,11 @@ Indikatorene nummereres etter mål, delmål og løpenummer.
 | Global indikator | mål.delmål.løpenummer | 3.5.2 |
 | Global indikator under delmål med bokstav | mål.bokstav.løpenummer | 3.a.1 |
 | Nasjonal indikator | mål.delmål.bokstav | 3.5.a |
-| Nasjonal spesifisering | Samme nummer som den globale indikatoren | 3.7.2 |
+| Global indikator i det nasjonale settet | Samme nummer som den globale indikatoren | 3.2.1 |
 
 Delmål med bokstav (som 3.a) er FNs delmål om virkemidler for gjennomføring. De må ikke forveksles med nasjonale indikatorer: 1.a.2 er en global indikator under delmål 1.a, mens 1.2.a er en nasjonal indikator under delmål 1.2.
 
-Noen FN-indikatorer står under flere delmål, med ulike nummer. Et eksempel er 1.5.3, 11.b.1 og 13.1.2. Se regel 4 i [kapittel 2](kapittel-2.md).
+Noen FN-indikatorer står under flere delmål, med ulike nummer. Et eksempel er 1.5.3, 11.b.1 og 13.1.2. De telles som én indikator, se [kapittel 2](kapittel-2.md).
 
 <span class="ks">KS: Det finnes ikke en skrevet regel for hvilken bokstav en ny nasjonal indikator får, eller om en bokstav kan gjenbrukes når en indikator tas ut. Forslag: Nye indikatorer får neste ledige bokstav under delmålet, og bokstaver gjenbrukes ikke.</span>
 
@@ -229,7 +223,7 @@ FN gjennomgår indikatorlisten grundig hvert femte år og gjør mindre justering
 
 ### Berørte indikatorer i SSBs sett
 
-Av de 35 endringene gjelder 8 indikatorer i SSBs indikatorsett:
+Av de 35 endringene gjelder 9 indikatorer i SSBs indikatorsett:
 
 | Nummer | Kategori | Endring |
 | --- | --- | --- |
@@ -239,15 +233,16 @@ Av de 35 endringene gjelder 8 indikatorer i SSBs indikatorsett:
 | 10.4.2 | Ren global | Endret ordlyd |
 | 10.b.1 | Ren global | Endret ordlyd |
 | 13.2.1 | Kombinert | Revidert |
+| 15.9.1 | Ren global | Revidert |
 | 16.1.4 | Kombinert | Endret ordlyd |
 | 17.6.1 | Ren global | Endret ordlyd |
 
-For de kombinerte indikatorene må det også vurderes om den nasjonale spesifiseringen fortsatt passer. De øvrige 27 endringene gjelder FN-indikatorer som SSB ikke publiserer. [Status](status/index.html) viser utfallet for hver indikator i kolonnen «FN-revisjonen 2025».
+For de kombinerte indikatorene må det også vurderes om bruken i det nasjonale settet fortsatt passer. 13.2.1 er en nasjonal tilpasning, så den er særlig viktig å kontrollere. De øvrige 26 endringene gjelder FN-indikatorer som SSB ikke publiserer. [Status](status/index.html) viser utfallet for hver indikator i kolonnen «FN-revisjonen 2025».
 """,
      ks=["Er handlingene per utfall riktige, og hvem har ansvaret for hver av dem?",
          "Bør nye nasjonale indikatorer få neste ledige bokstav, og skal bokstaver aldri gjenbrukes?",
-         "Er de åtte berørte indikatorene fulgt opp, særlig 13.2.1, som er revidert?",
-         "Skal nasjonale spesifiseringer under 2.5.1, 2.5.2, 13.2.1 og 16.1.4 vurderes på nytt etter revisjonen?"]),
+         "Er de ni berørte indikatorene fulgt opp, særlig 13.2.1 og 15.9.1, som er revidert?",
+         "Skal bruken i det nasjonale settet av 2.5.1, 2.5.2, 13.2.1 og 16.1.4 vurderes på nytt etter revisjonen?"]),
 # ------------------------------------------------------------------ 4
 dict(nr="4", fil="kapittel-4.md", tittel="Minstekrav til metadata", lag="Veileder",
      sporsmal="Hva må være på plass før en indikator publiseres?",
@@ -301,13 +296,13 @@ Metadataboksen har 13 felt. Kolonnen til høyre viser omtrent tilsvarende del av
 
 ### Tilgjengelig indikator og nasjonal spesifisering
 
-Feltene «Indikator» og «Tilgjengelig indikator» er der en nasjonal spesifisering dokumenteres. «Indikator» viser den globale indikatoren eller målepunktet. «Tilgjengelig indikator» viser det SSB faktisk publiserer. Når de to titlene er ulike, er indikatoren en kombinert indikator, se [kapittel 2](kapittel-2.md).
+Feltene «Indikator» og «Tilgjengelig indikator» er der en nasjonal spesifisering dokumenteres. «Indikator» viser den globale indikatoren eller målepunktet. «Tilgjengelig indikator» viser det SSB faktisk publiserer. Når de to titlene er ulike, er indikatoren et utsnitt av den globale eller tilpasset norske forhold, se [kapittel 2](kapittel-2.md).
 
 ### Globale indikatorer
 
 På [ssb.no/sdg](https://www.ssb.no/sdg) har metadataboksen færre felt. Den viser til FNs metadata for de globale indikatorene, i feltet «Globale metadata». Boksen for 4.2.2 har for eksempel inndelinger, kilde, tidsserie og årstall for siste oppdatering av metadata, men ikke forklaring, statistikkside eller frekvens.
 
-Arbeidsboka registrerer ikke metadata for globale indikatorer. I status vises de som «metadata ikke registrert».
+Fra versjon 3.4 registrerer arbeidsboka metadata for både globale og nasjonale indikatorer, etter SSBs interne oversikt.
 
 <span class="ks">KS: Skal minstekravet gjelde for rene globale indikatorer, eller er det nok å vise til FNs metadata og oppgi kilde, tidsserie og oppdatering?</span>
 
@@ -345,17 +340,17 @@ Kvalitetsklassen registreres i arbeidsboka. Kapittel 5 beskriver vurderingen.
 
 ### Slik vises metadata i status
 
-Status bruker registreringen i arbeidsboka:
+Status bruker registreringen i arbeidsboka, etter SSBs interne oversikt. En kombinert indikator regnes som publisert med metadata bare hvis metadata er på plass både som global og som nasjonal indikator.
 
-| I status | Betyr | Rader for nasjonale indikatorer og spesifiseringer |
+| I status | Betyr | Indikatorer |
 | --- | --- | --- |
-| Publisert med metadata | Publisert, og arbeidsboka sier at metadata er på plass | 181 |
-| Publisert, metadata mangler | Publisert, og arbeidsboka sier at metadata mangler | 46 |
-| Publisert, metadata ikke registrert | Publisert, men metadatafeltet er tomt. Gjelder også alle publiserte globale indikatorer | 2 |
-| Ikke publisert | Ikke publisert på ssb.no | 11 |
-| Publiseringsstatus ikke registrert | Feltet for publisering er tomt | 6 |
+| Publisert med metadata | Publisert, og metadata er på plass | 173 |
+| Publisert, metadata mangler | Publisert, men metadata mangler, helt eller delvis | 73 |
+| Publisert, metadata ikke registrert | Publisert, men metadata er ikke registrert | 1 |
+| Ikke publisert | Nasjonal indikator som ikke er publisert på ssb.no | 12 |
+| Publiseringsstatus ikke registrert | Nasjonal indikator uten nummer og publiseringsstatus | 6 |
 
-Tallene er rader i arbeidsboka, ikke indikatorer. Status kontrollerer ikke innholdet i boksene.
+Status kontrollerer ikke innholdet i boksene.
 
 ### Mal til utfylling
 
@@ -455,15 +450,17 @@ dict(nr="A", fil="tillegg-a.md", tittel="Arbeidsboka", lag="Vedlegg",
      sporsmal="Hva inneholder arbeidsboka, og hvordan er den bygd opp?",
      figurer=[],
      tekst=r"""
-Grunnlaget for status og veilederen er arbeidsboka «Bærekraftsindikatorer – all informasjon». Den har 15 faner. Vurdering er hovedarket. De andre fanene er grunnlag og oppsummeringer.
+Grunnlaget for status og veilederen er arbeidsboka «Bærekraftsindikatorer – all informasjon», versjon 3.4 (18.12.2026). Den har 18 faner. Vurdering er hovedarket. De andre fanene er grunnlag og oppsummeringer.
 
 Arbeidsboka ligger ikke i repoet, fordi den inneholder kontaktpersoner og interne lenker. Den rensede indikatorlisten ligger i [data](data/indikatorer.csv).
 
 | Fane | Innhold | Omfang |
 | --- | --- | --- |
-| Veiledning | Bruk av malen, fargekoder og forklaring av fanene | – |
-| Vurdering | Én rad per indikator, i kolonnegruppene ID, Rapport, Rammeverk, Mål, Perspektiv, Kvalitet, Samlet og Kontroll | 748 rader, plass til 860 |
-| Oversikt | Tellinger per bærekraftsmål, som formler mot Vurdering | 17 mål, 23 nøkkeltall |
+| Veiledning | Bruk av malen, fargekoder, telling og forklaring av fanene | – |
+| Versjonslogg | Endringer per versjon, nyeste øverst | Fra versjon 3.0 |
+| Vurdering | Én rad per indikator og delmål, i kolonnegruppene Identifikasjon, Kontroll, Indikatorrapport, Publisering SSB, Indikatorliste SSB (SharePoint), Andre rammeverk, Mål, Perspektiv, Kvalitet og Samlet vurdering. Data starter i rad 4 | 748 rader, 623 unike indikatorer |
+| Oversikt | Tellinger per bærekraftsmål, som formler mot Vurdering, inkludert unike indikatorer | 17 mål |
+| Publisering ssb.no | Publiseringsstatus per indikatornummer og avstemming av tellingene mot ssb.no og intern oversikt | 255 numre |
 | Strategiske prioriteringer | Prioriteringer og tiltak fra Meld. St. 40, Meld. St. 35 og VNR 2026 | 383 rader |
 | Status Meld. St. 35 | Måloppnåelse og utvikling som tekst | 169 delmål |
 | Ikke nådd – delmål | Delmål der Norge ikke når målet, er nær eller har negativ utvikling | 75 delmål |
@@ -547,7 +544,8 @@ dict(nr="D", fil="tillegg-d.md", tittel="Begreper", lag="Vedlegg",
 | Delmål | Ett av de 169 konkrete målene under de 17 bærekraftsmålene, nummerert som 1.2 |
 | Indikator | En måling som følger utviklingen for et delmål, nummerert som 1.2.2 |
 | Global indikator | Indikator fra FNs globale indikatorrammeverk |
-| Nasjonal spesifisering | Tilpasning av en global indikator til norske forhold, med samme nummer. Kalles «nasjonal variant» i arbeidsboka |
+| Nasjonal spesifisering | Utsnitt eller nasjonal tilpasning av en global indikator, med samme nummer. Arbeidsboka kaller radene «nasjonal variant (gjenbruk)» og beskriver forholdet i kolonnen «Forhold til global indikator» |
+| Tellenøkkel | Arbeidsbokas nøkkel for unik indikator. Rader med samme nøkkel er samme indikator |
 | Nasjonal indikator | Egen norsk indikator for et delmål, med bokstav som 1.2.a |
 | Forslag | Indikator foreslått i Meld. St. 40 som ikke er etablert |
 | Målepunkt | Det Meld. St. 40 foreslår å måle for et delmål. SSB lager indikatorene som svarer til målepunktene |
