@@ -27,7 +27,7 @@
 | [2. Indikatortypene](kapittel-2.md) | Veileder | Hva slags indikatorer har vi, og hvordan telles de? |  |
 | [3. Nummerering og FN-revisjoner](kapittel-3.md) | Veileder | Hvordan får en indikator nummeret sitt, og hva gjør vi når FN endrer listen? |  |
 | [4. Minstekrav til metadata](kapittel-4.md) | Veileder | Hva må være på plass før en indikator publiseres? |  |
-| [5. Vurdere en indikator](kapittel-5.md) | Veileder | Hvor brukbar er indikatoren? |  |
+| [5. Vurdere en indikator](kapittel-5.md) | Veileder | Hvordan klassifiseres og vurderes en indikator? |  |
 | [6. Prosess for endringer](kapittel-6.md) | Veileder | Hvordan kommer en endring inn i listen? |  |
 | [7. Presentasjon på ssb.no](kapittel-7.md) | Veileder | Hvordan vises en indikator for publikum? |  |
 | [8. Koblinger til andre rammeverk og politikk](kapittel-8.md) | Veileder | Hvor møter indikatorene andre indikatorsett og norsk politikk? |  |

@@ -57,8 +57,12 @@ window.INNSPILL_SPORSMAL = {
   "tittel": "Kapittel 5 · Vurdere en indikator",
   "fil": "kapittel-5.md",
   "ks": [
-   "Skal de globale indikatorene også få kvalitetsklasse?",
-   "Hvem fyller ut perspektiv, samlet relevans og anbefaling, og når?"
+   "Hvem skal klassifisere indikatorene: departementene, fagseksjonene i SSB eller arbeidsgruppen?",
+   "Hvilket perspektiv skal legges til grunn når kvaliteten vurderes nasjonalt?",
+   "Skal de globale indikatorene få kvalitetsklasse?",
+   "Skal evaluering brukes med fem ledd, eller slås sammen til fire eller to?",
+   "Er skalaen for ESS-kriteriene (god, tilfredsstillende, svak, ikke vurdert) og listen over anbefalinger riktig?",
+   "Skal samlet relevans og anbefaling være med, når de ikke er en del av taksonomien?"
   ]
  },
  "k6": {
