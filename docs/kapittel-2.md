@@ -2,23 +2,23 @@
 
 <p class="kapittel-meta">Kapittel 2 · Veileder · <em>Hva slags indikatorer har vi, og hvordan telles de?</em></p>
 
-Kapittelet beskriver kategoriene i SSBs indikatorsett og reglene for hvordan indikatorene telles. Reglene er de samme som i arbeidsboka (versjon 3.4) og i [status](status/index.html).
+Kapittelet beskriver kategoriene i SSBs indikatorsett og reglene for hvordan indikatorene telles. Reglene er de samme som i arbeidsboka (versjon 3.6) og i [status](status/index.html).
 
 ### Tre kategorier
 
-SSBs indikatorsett har 265 indikatorer, fordelt på tre kategorier. Kategorien følger hvor indikatoren er publisert:
+SSBs indikatorsett er indikatorene som er publisert på ssb.no: 252 indikatornumre, fordelt på tre kategorier. Kategorien følger hvor indikatoren er publisert:
 
-| Kategori | Antall | Publisert | Eksempel |
-| --- | --- | --- | --- |
-| Ren global | 34 | 34 | 3.5.2 Skadelig bruk av alkohol |
-| Kombinert | 75 | 75 | 3.2.1 Dødelighet blant barn under fem år |
-| Ren nasjonal | 156 | 138 | 3.5.a Omsetning av alkoholholdige drikkevarer per innbygger |
+| Kategori | Antall | Eksempel |
+| --- | --- | --- |
+| Ren global | 35 | 3.5.2 Skadelig bruk av alkohol |
+| Kombinert | 79 | 3.2.1 Dødelighet blant barn under fem år |
+| Ren nasjonal | 138 | 3.5.a Omsetning av alkoholholdige drikkevarer per innbygger |
 
 **Ren global indikator.** En indikator fra FNs globale rammeverk som SSB publiserer bare på [ssb.no/sdg](https://www.ssb.no/sdg).
 
 **Kombinert indikator.** En global indikator som er publisert både på ssb.no/sdg og i det nasjonale settet på [ssb.no/baerekraftsmaalene](https://www.ssb.no/baerekraftsmaalene). Den telles som én indikator.
 
-**Ren nasjonal indikator.** En indikator som SSB har etablert på grunnlag av målepunktene i Meld. St. 40 (2020–2021). Den finnes ikke i FNs liste. Nummeret består av delmålet og en bokstav, for eksempel 3.5.a. 18 av de rene nasjonale er ikke publisert, eller mangler publiseringsstatus.
+**Ren nasjonal indikator.** En indikator som SSB har etablert på grunnlag av målepunktene i Meld. St. 40 (2020–2021). Den finnes ikke i FNs liste. Nummeret består av delmålet og en bokstav, for eksempel 3.5.a. Arbeidsboka har i tillegg 18 nasjonale indikatorer som ikke er publisert, eller som mangler nummer og publiseringsstatus. De er ikke med i settet.
 
 ### Globale indikatorer i det nasjonale settet
 
@@ -35,32 +35,34 @@ De fleste kombinerte indikatorene er altså de samme som de globale. Bare noen f
 
 ### Regler for telling
 
-Arbeidsboka har én rad per indikator og delmål. Kolonnene «Tellenøkkel (unik indikator)» og «Telles som unik (1/0)» viser hvilke rader som er samme indikator. Reglene er:
+Telleenheten er indikatornummeret, slik ssb.no teller. Arbeidsboka har én rad per indikator og delmål, så samme nummer kan stå flere ganger. Reglene er:
 
-1. Hver indikator telles én gang, etter tellenøkkelen.
-2. En global indikator som brukes i det nasjonale settet, telles under den globale indikatoren. Det gjelder også utsnitt og nasjonale tilpasninger.
-3. En FN-indikator som står under flere delmål, telles én gang. 1.5.3, 11.b.1 og 13.1.2 er for eksempel én indikator.
-4. Like forslag under flere delmål telles én gang.
-5. Henvisninger til andre indikatorer telles ikke.
-6. En global indikator er med i settet bare hvis SSB publiserer den.
+1. Hvert indikatornummer telles én gang.
+2. En global indikator som brukes i det nasjonale settet, telles under det globale nummeret. Det gjelder også utsnitt og nasjonale tilpasninger.
+3. En FN-indikator som står under flere delmål, har ett nummer per delmål. Hvert nummer telles for seg. 1.5.3, 11.b.1 og 13.1.2 er for eksempel tre indikatornumre, selv om FN regner dem som én indikator.
+4. Bokstavdelinger (a/b) og flere figurer for samme indikator er disaggregeringer og telles ikke for seg.
+5. Like forslag under flere delmål telles én gang. Henvisninger til andre indikatorer telles ikke.
+6. Bare indikatorer som er publisert på ssb.no, er med i settet.
 
-Noen globale indikatorer brukes i indikatorrapporten under et annet delmål enn FNs: 1.2.2 under 10.2, 3.a.1 under 3.4 og 17.8.1 under 1.4. De telles under den globale indikatoren. I status vises de også under delmålet der de er brukt.
+Noen globale indikatorer brukes i indikatorrapporten under et annet delmål enn FNs: 1.2.2 under 10.2, 3.a.1 under 3.4 og 17.8.1 under 1.4. De telles under det globale nummeret. I status vises de også under delmålet der de er brukt.
+
+<span class="ks">KS: Arbeidsbokas tellenøkkel (versjon 3.6) bygger på FNs UNSD-kode og slår sammen FNs gjentatte indikatorer. Status teller derfor per indikatornummer selv. Tellenøkkelen bør endres til indikatornummeret for globale indikatorer.</span>
 
 ### Fra arbeidsbok til indikatorsett
 
-| Radtype i arbeidsboka | Rader | Unike | I indikatorsettet |
-| --- | --- | --- | --- |
-| Global, inkludert 2 tematiske (UNESCO) | 253 | 237 | 34 rene globale og 75 kombinerte. 128 publiseres ikke av SSB og er utenfor settet |
-| Nasjonal variant (gjenbruk av global) | 87 | 0 | Telles under den globale indikatoren |
-| Nasjonal | 159 | 156 | 156 rene nasjonale. To rader (3.4.1 for kvinner og for menn) telles under 3.4.1, og 4.1.a står to ganger |
-| Forslag, ikke etablert | 236 | 230 | Utenfor settet. Vises som antall |
-| Henvisning | 13 | 0 | Telles ikke |
+| Radtype i arbeidsboka | Rader | I indikatorsettet |
+| --- | --- | --- |
+| Global, inkludert 2 tematiske (UNESCO) | 253 numre | 35 rene globale og 79 kombinerte. 139 publiseres ikke av SSB og er utenfor settet |
+| Nasjonal variant (gjenbruk av global) | 87 | Telles under det globale nummeret |
+| Nasjonal | 159 | 138 rene nasjonale. 18 er ikke publisert. To rader (3.4.1 for kvinner og for menn) telles under 3.4.1, og 4.1.a står to ganger |
+| Forslag, ikke etablert | 236 | 230 unike forslag, utenfor settet. Vises som antall |
+| Henvisning | 13 | Telles ikke |
 
 ### Avstemming mot ssb.no
 
-ssb.no teller indikatornumre, ikke unike indikatorer. Der er 35 numre publisert bare som globale, 79 både som globale og nasjonale (inkludert UNESCO-indikatorene 4.3.2 og 4.3.3) og 138 bare som nasjonale, til sammen 252. Etter tellenøkkelen blir det 247, fordi 11.b.1, 13.1.2, 11.b.2, 13.1.3 og 10.3.1 er samme FN-indikator som et annet nummer.
+Tellingen er den samme som på ssb.no: 35 numre bare på ssb.no/sdg, 79 begge steder (inkludert UNESCO-indikatorene 4.3.2 og 4.3.3) og 138 bare på ssb.no/baerekraftsmaalene, til sammen 252.
 
-<span class="ks">KS: Disse er ikke avklart: seks nasjonale indikatorer uten nummer og uten publiseringsstatus (fem under delmål 2.1 og 2.5, én under 5.5), én rad under 13.1.2 med uavklart forhold til den globale indikatoren, og to FN-indikatorer som er publisert ulikt under hvert sitt nummer (10.3.1 og 16.b.1, 15.a.1 og 15.b.1). Status viser dem under «Om dataene».</span>
+<span class="ks">KS: Disse er ikke avklart: seks nasjonale indikatorer uten nummer og uten publiseringsstatus (én under delmål 2.1, fire under 2.5 og én under 5.5), og én rad under 13.1.2 der indikatorrapporten trolig bruker feil nummer (innholdet tilsvarer 13.1.3). Status viser dem under «Om dataene».</span>
 
 ## Gi innspill {#innspill}
 
@@ -85,8 +87,8 @@ ssb.no teller indikatornumre, ikke unike indikatorer. Der er 35 numre publisert 
 </div>
 <textarea data-k="k2.ks2.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
 </fieldset>
-<fieldset class="ks-punkt" data-sporsmal="Skal indikatorsettet regnes som 265 (med upubliserte nasjonale indikatorer) eller 247 (bare publiserte)?">
-<legend>Skal indikatorsettet regnes som 265 (med upubliserte nasjonale indikatorer) eller 247 (bare publiserte)?</legend>
+<fieldset class="ks-punkt" data-sporsmal="Er det riktig at indikatorsettet er det som er publisert på ssb.no (252), og at upubliserte nasjonale indikatorer holdes utenfor?">
+<legend>Er det riktig at indikatorsettet er det som er publisert på ssb.no (252), og at upubliserte nasjonale indikatorer holdes utenfor?</legend>
 <div class="valg">
 <label><input type="radio" name="k2.ks3.vurdering" value="stemmer" data-k="k2.ks3.vurdering"> Teksten stemmer</label>
 <label><input type="radio" name="k2.ks3.vurdering" value="stemmer-ikke" data-k="k2.ks3.vurdering"> Må rettes</label>
@@ -103,14 +105,23 @@ ssb.no teller indikatornumre, ikke unike indikatorer. Der er 35 numre publisert 
 </div>
 <textarea data-k="k2.ks4.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
 </fieldset>
-<fieldset class="ks-punkt" data-sporsmal="Hva er riktig forhold for raden under 13.1.2 som er merket uavklart?">
-<legend>Hva er riktig forhold for raden under 13.1.2 som er merket uavklart?</legend>
+<fieldset class="ks-punkt" data-sporsmal="Bruker indikatorrapporten feil nummer for raden under 13.1.2, og hører den til 13.1.3?">
+<legend>Bruker indikatorrapporten feil nummer for raden under 13.1.2, og hører den til 13.1.3?</legend>
 <div class="valg">
 <label><input type="radio" name="k2.ks5.vurdering" value="stemmer" data-k="k2.ks5.vurdering"> Teksten stemmer</label>
 <label><input type="radio" name="k2.ks5.vurdering" value="stemmer-ikke" data-k="k2.ks5.vurdering"> Må rettes</label>
 <label><input type="radio" name="k2.ks5.vurdering" value="vet-ikke" data-k="k2.ks5.vurdering"> Vet ikke</label>
 </div>
 <textarea data-k="k2.ks5.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
+</fieldset>
+<fieldset class="ks-punkt" data-sporsmal="Skal tellenøkkelen i arbeidsboka bygge på indikatornummeret i stedet for UNSD-koden?">
+<legend>Skal tellenøkkelen i arbeidsboka bygge på indikatornummeret i stedet for UNSD-koden?</legend>
+<div class="valg">
+<label><input type="radio" name="k2.ks6.vurdering" value="stemmer" data-k="k2.ks6.vurdering"> Teksten stemmer</label>
+<label><input type="radio" name="k2.ks6.vurdering" value="stemmer-ikke" data-k="k2.ks6.vurdering"> Må rettes</label>
+<label><input type="radio" name="k2.ks6.vurdering" value="vet-ikke" data-k="k2.ks6.vurdering"> Vet ikke</label>
+</div>
+<textarea data-k="k2.ks6.kommentar" rows="2" placeholder="Hva er riktig? Hvor står det? (valgfritt)"></textarea>
 </fieldset>
 <h3>Andre innspill</h3>
 <label class="felt">Hva gjelder det?<select data-k="k2.gjelder"><option value="">Velg</option><option value="tekst">Teksten</option><option value="annet">Annet</option></select></label>

@@ -120,6 +120,8 @@ td.nr{font-weight:700;white-space:nowrap}
 #ttbody tr{cursor:pointer}#ttbody tr:hover{background:#f7f7f5}
 td.nv{color:#8a8a8a;font-style:italic}
 @media(max-width:640px){.tfac{grid-template-columns:minmax(0,1fr)}.tfac .fl{padding-top:0}}
+.kib{display:inline-block;vertical-align:middle;font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:#7a2e00;background:#fff1e6;border:1px solid #f0c9a8;border-radius:4px;padding:2px 6px;margin-left:6px}
+.kiwarn{border:1px solid #f0c9a8;background:#fff8f2;border-radius:10px;padding:16px 20px;font-size:15px;color:#3a2a1f;margin:0 0 16px;max-width:760px}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 32px;font-size:14px;color:var(--ink2)}
 @media (max-width:640px){h1{font-size:30px}.goals{grid-template-columns:repeat(6,minmax(0,1fr))}}
 </style>
@@ -190,12 +192,13 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 
 
 <section class="sec" id="taksonomi" aria-labelledby="h-taksonomi" style="max-width:none">
-<h2 id="h-taksonomi">Indikatorene i taksonomien</h2>
+<h2 id="h-taksonomi">Indikatorene i taksonomien <span class="kib">KI-forslag</span></h2>
 <p>SSBs taksonomi for indikatorer til bærekraftsmålene (<a href="https://www.ssb.no/natur-og-miljo/artikler-og-publikasjoner/taksonomi-for-klassifisering-av-indikatorer-til-baerekraftsmalene">Notater 2021/03</a>) klassifiserer en indikator etter tre dimensjoner: <strong>mål</strong> (hva den handler om), <strong>perspektiv</strong> (hva den brukes til) og <strong>kvalitet</strong> (hvor brukbar den er). Her kan du filtrere indikatorsettet etter klassifiseringen i arbeidsboka.</p>
-<div class="callout" style="margin-bottom:24px">Klassifiseringen er i gang. Det som ikke er vurdert, står som «ikke vurdert», slik at hullene er synlige. Seksjonen oppdateres når arbeidsboka fylles ut.</div>
-<h3 style="font-size:20px">Hvor mye er vurdert</h3>
+<div class="kiwarn" role="note"><strong>KI-genererte forslag, ikke en vedtatt klassifisering.</strong> Arbeidsboka er satt sammen med KI (Claude). Der indikatorrapporten har en klassifisering, som kvalitetsklasse og enkelte perspektivfelt, er den overført derfra. Koblingen til politiske initiativ og tolkningen av fritekst til faste kategorier på denne siden er laget av KI. Alt i denne seksjonen er arbeidsgrunnlag. Det er departementene som skal klassifisere indikatorene.</div>
+<p style="font-size:15px;color:#333;max-width:760px">Det som ikke er klassifisert, står som «ikke vurdert», slik at hullene er synlige. Seksjonen oppdateres når arbeidsboka fylles ut.</p>
+<h3 style="font-size:20px">Hvor mye er foreslått <span class="kib">KI-forslag</span></h3>
 <div class="tdek" id="tdek"></div>
-<h3 style="font-size:20px;margin-top:32px">Filtrer etter taksonomien</h3>
+<h3 style="font-size:20px;margin-top:32px">Filtrer etter taksonomien <span class="kib">KI-forslag</span></h3>
 <p style="font-size:15px;color:#333;max-width:760px;margin:0 0 12px">Velg én eller flere verdier. Innenfor en gruppe viser listen indikatorer med minst én av verdiene. Mellom gruppene må alle valg passe. Tallet viser hvor mange indikatorer som passer med de andre valgene.</p>
 <div class="controls" style="margin-bottom:12px">
 <div class="field"><label for="t-q">Søk</label><input type="search" id="t-q" placeholder="Nummer eller navn"></div>
@@ -206,13 +209,13 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 </div>
 <div class="tfacets" id="tfacets"></div>
 <p class="shown" id="tshown" aria-live="polite" style="margin-top:16px"></p>
-<div class="tablebox tablewin" tabindex="0" role="region" aria-label="Indikatorer etter taksonomien"><table><thead><tr><th scope="col">Nr.</th><th scope="col">Indikator</th><th scope="col">Type</th><th scope="col">Kvalitet</th><th scope="col">Evaluering</th><th scope="col">Utviklingsområde</th><th scope="col">Fordeling</th><th scope="col">Trippel bunnlinje</th><th scope="col" style="text-align:right">Initiativ</th></tr></thead><tbody id="ttbody"></tbody></table></div>
-<p style="font-size:14px;color:var(--ink3);max-width:760px">Utviklingsområde og evaluering er fritekst i arbeidsboka. Her er teksten tolket til taksonomiens 14 utviklingsområder og fem ledd i resultatkjeden. Tekst som ikke passer, står som «annen verdi». Den opprinnelige teksten står i detaljene. Politiske initiativ er koblet via delmålet, ikke via indikatoren, så koblingen sier ikke at initiativet bruker indikatoren.</p>
+<div class="tablebox tablewin" tabindex="0" role="region" aria-label="Indikatorer etter taksonomien, KI-genererte forslag"><table><thead><tr><th scope="col">Nr.</th><th scope="col">Indikator</th><th scope="col">Type</th><th scope="col">Kvalitet</th><th scope="col">Evaluering</th><th scope="col">Utviklingsområde</th><th scope="col">Fordeling</th><th scope="col">Trippel bunnlinje</th><th scope="col" style="text-align:right">Initiativ</th></tr></thead><tbody id="ttbody"></tbody></table></div>
+<p style="font-size:14px;color:var(--ink3);max-width:760px">Utviklingsområde og evaluering er fritekst i arbeidsboka. Her har KI tolket teksten til taksonomiens 14 utviklingsområder og fem ledd i resultatkjeden. Tekst som ikke passer, står som «annen verdi». Den opprinnelige teksten står i detaljene. Politiske initiativ er koblet via delmålet, ikke via indikatoren, så koblingen sier ikke at initiativet bruker indikatoren.</p>
 </section>
 
 <section class="sec" id="vurdering" aria-labelledby="h-vurdering" style="max-width:none">
 <h2 id="h-vurdering">Regjeringens vurdering og prioriteringer</h2>
-<p>I Meld. St. 35 (2024–2025) vurderer regjeringen om Norge når hvert av de 169 delmålene, og hvilken vei utviklingen går. Her vises vurderingen sammen med hvor godt SSB måler hvert delmål, regjeringens strategiske prioriteringer og indikatorene KS anbefaler for kommunene.</p>
+<p>I Meld. St. 35 (2024–2025) vurderer regjeringen om Norge når 126 av de 169 delmålene, og hvilken vei utviklingen går. De 43 delmålene med bokstav (for eksempel 1.a) gjelder Norges internasjonale arbeid. De skulle vurderes i Norges rapport til FN (VNR 2026), ikke i meldingen (Meld. St. 35, kap. 1, fotnote 4). Her vises vurderingen sammen med hvor godt SSB måler hvert delmål, regjeringens strategiske prioriteringer og indikatorene KS anbefaler for kommunene.</p>
 <div class="callout" style="margin-bottom:24px">Vurderingene er regjeringens, ikke SSBs. Kategoriene står slik de er i <a href="https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/">Meld. St. 35 (2024–2025)</a>. SSBs bidrag er indikatorene.</div>
 <div id="vurdering-mangler"></div>
 <h3 style="font-size:20px">Måloppnåelse per delmål</h3>
@@ -239,9 +242,9 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <h2 id="h-nivaer">Tre nivåer av indikatorer</h2>
 <p>Bærekraftsmålene måles på tre nivåer. Hvert nivå har sin egen indikatorliste og sin egen eier. Denne siden dekker de to første. Det tredje er tatt med fordi kommunene kan bruke de samme indikatorene.</p>
 <div class="flow">
-<div class="lvl"><p class="tag">GLOBALT</p><h3>FNs indikatorrammeverk</h3><p class="big">234</p><p>unike indikatorer, revidert i 2025. Noen står under flere delmål, så listen har 251 plasser. Forvaltes av FNs statistikkommisjon og ekspertgruppen IAEG-SDGs.</p><p>Indre ring i hjulet.</p></div>
-<div class="lvl"><p class="tag">NASJONALT</p><h3>SSBs indikatorsett</h3><p class="big" id="lvl-nat"></p><p>indikatorer, telt én gang hver: rene globale, kombinerte og rene nasjonale. De nasjonale bygger på målepunktene i Meld. St. 40 (2020–2021).</p><p>Alle tre ringene i hjulet.</p></div>
-<div class="lvl"><p class="tag">LOKALT</p><h3>Kommuner og fylker</h3><p class="big">7 sett</p><p>med rundt 1 100 indikatorer er klassifisert med taksonomien SSB utviklet for KS. Kommunene velger selv hvilke de bruker.</p><p>Ikke med i hjulet.</p></div>
+<div class="lvl"><p class="tag">GLOBALT</p><h3>FNs indikatorrammeverk</h3><p class="big">234</p><p>unike indikatorer, etter 2025-revisjonen og 2026-justeringene. Noen står under flere delmål, så listen har 251 numre. Forvaltes av FNs statistikkommisjon og ekspertgruppen IAEG-SDGs.</p><p>Indre ring i hjulet.</p></div>
+<div class="lvl"><p class="tag">NASJONALT</p><h3>SSBs indikatorsett</h3><p class="big" id="lvl-nat"></p><p>indikatornumre publisert på ssb.no: rene globale, kombinerte og rene nasjonale. De nasjonale bygger på målepunktene i Meld. St. 40 (2020–2021).</p><p>Alle tre ringene i hjulet.</p></div>
+<div class="lvl"><p class="tag">LOKALT</p><h3>Kommuner og fylker</h3><p class="big">KS</p><p>har klassifisert indikatorsett for kommuner og fylker med taksonomien SSB utviklet for KS. Kommunene velger selv hvilke de bruker.</p><p>Ikke med i hjulet.</p></div>
 </div>
 <p style="font-size:14px;color:var(--ink3)">På europeisk nivå følger Eurostat EUs utvikling med 102 indikatorer. Mange av dem tilsvarer globale eller nasjonale indikatorer her.</p>
 </section>
@@ -259,12 +262,12 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <tr><td>Arbeidsgruppen for bærekraftsindikatorer</td><td>Vedtar hvilke indikatorer som legges til eller fjernes</td></tr>
 <tr><td>KS</td><td>Hjelper kommuner og fylker med å velge indikatorer, blant annet med taksonomien</td></tr>
 </tbody></table></div>
-<div class="callout">Siden viser ikke om Norge ligger godt eller dårlig an. Regjeringens vurdering av alle 169 delmål står i <a href="https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/">Meld. St. 35 (2024–2025)</a> og i <a href="https://www.regjeringen.no/no/dokumenter/oppfolging-av-berekraftsmala-i-noreg/id3174026/">Oppfølging av berekraftsmåla i Noreg</a>.</div>
+<div class="callout">Siden viser ikke om Norge ligger godt eller dårlig an. Regjeringen vurderer 126 delmål i <a href="https://www.regjeringen.no/no/dokumenter/meld.-st.-35-20242025/id3110260/">Meld. St. 35 (2024–2025)</a> og alle 169 i den årlige rapporten <a href="https://www.regjeringen.no/no/dokumenter/oppfolging-av-berekraftsmala-i-noreg/id3174026/">Oppfølging av berekraftsmåla i Noreg</a>, som er et vedlegg til statsbudsjettet. Seksjonen om regjeringens vurdering bygger på stortingsmeldingen.</div>
 </section>
 
 <section class="sec" id="revisjon" aria-labelledby="h-revisjon">
 <h2 id="h-revisjon">FNs revisjon i 2025</h2>
-<p>FN gjennomgår indikatorlisten grundig hvert femte år. Endringene fra 2025 ble vedtatt av statistikkommisjonen i mars 2025. Sammenlignet med SSBs liste må <strong id="rev-n"></strong> globale indikatorer følges opp. Klikk på et nummer for å se indikatoren i oversikten.</p>
+<p>FN-resolusjonen om indikatorrammeverket fastsatte grundige gjennomganger i 2020 og 2025. I tillegg gjøres mindre justeringer årlig. Endringene fra 2025 ble vedtatt av statistikkommisjonen i mars 2025. Listen her bygger på 2025-revisjonen og justeringene fra mars 2026 (E/CN.3/2026/12). Sammenlignet med SSBs interne indikatorliste i SharePoint må <strong id="rev-n"></strong> globale indikatorer følges opp. Klikk på et nummer for å se indikatoren i oversikten.</p>
 <div id="rev"></div>
 </section>
 
@@ -284,7 +287,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <div class="lvl"><p class="tag">KLASSE 2</p><h3>Under utvikling</h3><p>Under utvikling, under planlegging eller uavklart, med forventet tid.</p></div>
 <div class="lvl"><p class="tag">KLASSE 3</p><h3>Kan ikke lages nå</h3><p>Mangler data, metode eller et målbart begrep.</p></div>
 </div>
-<p style="font-size:14px;color:var(--ink3)">Av de 236 forslagene fra Meld. St. 40 som ikke er laget, er 16 i klasse 1, 75 i klasse 2 og 136 i klasse 3, ifølge indikatorrapporten. Klassene er definert i <a href="https://www.ssb.no/natur-og-miljo/artikler-og-publikasjoner/taksonomi-for-klassifisering-av-indikatorer-til-baerekraftsmalene">SSB Notater 2021/03</a>.</p>
+<p style="font-size:14px;color:var(--ink3)"><span id="fkl"></span> Klassene er definert i <a href="https://www.ssb.no/natur-og-miljo/artikler-og-publikasjoner/taksonomi-for-klassifisering-av-indikatorer-til-baerekraftsmalene">SSB Notater 2021/03</a>.</p>
 </section>
 
 <section class="sec" id="kilder" aria-labelledby="h-kilder">
@@ -304,7 +307,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <div style="max-width:760px;font-size:15px;color:#333">
 <p>Dataene er hentet fra arbeidsboka «Bærekraftsindikatorer – all informasjon», <span id="om-ver"></span>.</p>
 <p><strong>Kilder for publisering og metadata.</strong> Publiseringsstatus og metadata følger kildene arbeidsboka regner som autoritative: ssb.no/sdg, ssb.no/baerekraftsmaalene og SSBs interne oversikt over indikatorene. SSBs indikatorliste i SharePoint brukes bare for opplysninger disse ikke har, som produsent og custodian agency.</p>
-<p><strong>Slik telles indikatorene.</strong> Arbeidsboka har én rad per indikator og delmål, så samme indikator kan stå flere ganger. Her telles hver indikator én gang, etter tellenøkkelen i arbeidsboka. En FN-indikator som står under flere delmål, telles én gang. En global indikator som også brukes i det nasjonale settet, telles under den globale indikatoren, også når det nasjonale settet viser en del av den eller har tilpasset den. Kategorien følger publiseringen: <em>ren global</em> er publisert bare på ssb.no/sdg, <em>kombinert</em> er publisert både som global og i det nasjonale settet, og <em>ren nasjonal</em> er en egen nasjonal indikator. <span id="ute-n"></span> FN-indikatorer som SSB ikke publiserer, er ikke med i settet.</p>
+<p><strong>Slik telles indikatorene.</strong> Telleenheten er indikatornummeret, slik ssb.no teller. Arbeidsboka har én rad per indikator og delmål, så samme nummer kan stå flere ganger. En FN-indikator som står under flere delmål, har ett nummer per delmål og telles én gang per nummer. En global indikator som også brukes i det nasjonale settet, telles under det globale nummeret, også når det nasjonale settet viser en del av den eller har tilpasset den. Nasjonale indikatorer som ikke er publisert, er ikke med i settet. Kategorien følger publiseringen: <em>ren global</em> er publisert bare på ssb.no/sdg, <em>kombinert</em> er publisert både som global og i det nasjonale settet, og <em>ren nasjonal</em> er en egen nasjonal indikator. <span id="ute-n"></span> FN-indikatornumre som SSB ikke publiserer, er heller ikke med.</p>
 <p><strong>Avstemming mot ssb.no.</strong> <span id="om-avst"></span></p>
 <p>Merknader til dataene:</p>
 <ul id="avklar"></ul>
@@ -321,28 +324,34 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);display
 <script>
 fetch('../data/indikatorer.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(D=>{
 document.querySelectorAll('.dato').forEach(e=>e.textContent=D.meta.dato||'');
-// Én enhet per unik indikator, etter arbeidsbokas tellenøkkel. Kategori etter publisering på ssb.no:
-// ren global (bare ssb.no/sdg), kombinert (både global og nasjonal) og ren nasjonal (egen nasjonal indikator)
+// Én enhet per indikatornummer, slik ssb.no teller. Nasjonale rader som gjenbruker en global indikator,
+// telles under det globale nummeret. Kategori etter publisering på ssb.no:
+// ren global (bare ssb.no/sdg), kombinert (både global og nasjonal) og ren nasjonal (egen nasjonal indikator).
+// Indikatorsettet er det som er publisert på ssb.no.
 const ROWS=D.indikatorer, isG=r=>r.type==='global'||r.type==='tematisk';
-const BY=new Map();ROWS.forEach(r=>{const k=r.nokkel||('rad-'+r.id+'-'+r.navn);if(!BY.has(k))BY.set(k,[]);BY.get(k).push(r)});
+const GROWS=ROWS.filter(isG), GID=new Set(GROWS.map(r=>r.id));
+function nokkel(r){
+ if(isG(r))return 'G:'+r.id;
+ if(GID.has(r.id))return 'G:'+r.id;
+ const same=GROWS.filter(g=>g.nokkel&&g.nokkel===r.nokkel);
+ if(same.length){const pre=same.find(g=>(r.id||'').startsWith(g.id+'.'));return 'G:'+(pre||same[0]).id}
+ return r.nokkel||('rad-'+r.id+'-'+r.navn);
+}
+const BY=new Map();ROWS.forEach(r=>{const k=nokkel(r);if(!BY.has(k))BY.set(k,[]);BY.get(k).push(r)});
 const agg=v=>{v=v.filter(Boolean);return v.length&&v.every(x=>x==='ja')?'ja':v.includes('nei')?'nei':null};
 const first=(l,f)=>(l.find(r=>r[f])||{})[f]||null, un=(l,f)=>[...new Set(l.map(r=>r[f]).filter(Boolean))];
-const U=[],UTE=[],ID2U=new Map(),AVKLAR=[];
+const U=[],UTE=[],UPUB=[],ID2U=new Map(),AVKLAR=[];
 for(const [key,rs] of BY){
  const g=rs.filter(isG),nat=rs.filter(r=>!isG(r)),ps=new Set(rs.map(r=>r.pub_ssb));
+ const p=g[0]||nat[0];
  let kat;
  if(g.length)kat=ps.has('Både global og nasjonal')?'kombinert':ps.has('Kun global')?'ren_global':null;
- else kat='ren_nasjonal';
- if(!kat){UTE.push(...g);continue}
- const want=kat==='kombinert'?'Både global og nasjonal':'Kun global';
- const p=g.find(r=>r.pub_ssb===want)||g[0]||nat[0];
- const ids=[...new Set(g.map(r=>r.id))],alias=ids.filter(x=>x!==p.id);
+ else kat=ps.has('Kun nasjonal')?'ren_nasjonal':null;
+ if(!kat){(g.length?UTE:UPUB).push(p);continue}
  const mg=agg(rs.map(r=>r.meta_global)),mn=agg(rs.map(r=>r.meta_nasjonal));
  const rel=kat==='ren_global'?[mg]:kat==='ren_nasjonal'?[mn]:[mg,mn];
- let status;
- if(kat==='ren_nasjonal'&&!rs.some(r=>r.pub_ssb==='Kun nasjonal'))status=rs.some(r=>r.pub_ssb==='Ikke publisert')?'ikke_pub':'ukjent';
- else status=rel.every(x=>x==='ja')?'pub_meta':rel.includes('nei')?'pub_nometa':'pub_ukjent';
- const u={k:U.length,id:p.id,alias,kat,type:kat,mal:p.mal,delmal:p.delmal,delmaler:[...new Set(rs.map(r=>r.delmal).filter(Boolean))],status,
+ const status=rel.every(x=>x==='ja')?'pub_meta':rel.includes('nei')?'pub_nometa':'pub_ukjent';
+ const u={k:U.length,id:p.id,alias:[],kat,type:kat,mal:p.mal,delmal:p.delmal,delmaler:[...new Set(rs.map(r=>r.delmal).filter(Boolean))],status,
   navn:g.length?(p.navn||p.navn_en):first(nat,'navn'),navn_en:g.length?p.navn_en:null,
   nasjonalt:g.length?[...new Map(nat.filter(r=>r.navn).map(r=>[r.navn.replace(/[.\s]+$/,'')+'|'+(r.forhold||''),[r.navn.replace(/[.\s]+$/,''),r.forhold]])).values()]:[],
   meta_global:mg,meta_nasjonal:mn,
@@ -353,12 +362,11 @@ for(const [key,rs] of BY){
   tax:{tbl:[...new Set(rs.flatMap(r=>(r.tbl||'').split(';').map(x=>x.trim()).filter(Boolean)))],strategisk:un(rs,'strategisk'),
    utv:un(rs,'utv_primar').concat(un(rs,'utv_sekundar')),evaluering:un(rs,'evaluering'),tid:un(rs,'ford_tid'),geo:un(rs,'ford_geo'),gruppe:un(rs,'ford_gruppe'),
    initiativ:[...new Set(rs.flatMap(r=>(r.initiativ||'').split(';').map(x=>x.trim()).filter(Boolean)))]}};
- U.push(u);ids.forEach(x=>ID2U.set(x,u));if(!g.length&&p.id)ID2U.set(p.id,u);
- if(!u.id)AVKLAR.push([u,'Mangler indikatornummer. Publiseringsstatus er ikke registrert']);
- if(new Set(g.map(r=>r.pub_ssb)).size>1)AVKLAR.push([u,`Samme FN-indikator har ulik publisering under ${ids.join(' og ')}`]);
- nat.filter(r=>r.forhold==='Uavklart').forEach(r=>AVKLAR.push([u,`Raden ${r.id} i det nasjonale settet har uavklart forhold til den globale indikatoren: «${r.navn}»`]));
+ U.push(u);ID2U.set(u.id,u);
+ nat.filter(r=>r.forhold==='Uavklart').forEach(r=>AVKLAR.push([u,`Indikatorrapporten bruker trolig feil nummer. Raden «${r.navn}» står under ${r.id}, men ser ut til å høre til en annen indikator`]));
 }
-const IND=U, UTENFOR=new Set(UTE.map(r=>r.nokkel)).size;
+UPUB.forEach(r=>AVKLAR.push([r,r.id?'Nasjonal indikator som ikke er publisert på ssb.no. Er ikke med i settet':'Nasjonal indikator uten nummer og publiseringsstatus. Er ikke med i settet']));
+const IND=U, UTENFOR=UTE.length;
 const G=[['Utrydde fattigdom','#E5243B'],['Utrydde sult','#DDA63A'],['God helse og livskvalitet','#4C9F38'],['God utdanning','#C5192D'],['Likestilling mellom kjønnene','#FF3A21'],['Rent vann og gode sanitærforhold','#26BDE2'],['Ren energi til alle','#FCC30B'],['Anstendig arbeid og økonomisk vekst','#A21942'],['Industri, innovasjon og infrastruktur','#FD6925'],['Mindre ulikhet','#DD1367'],['Bærekraftige byer og lokalsamfunn','#FD9D24'],['Ansvarlig forbruk og produksjon','#BF8B2E'],['Stoppe klimaendringene','#3F7E44'],['Livet i havet','#0A97D9'],['Livet på land','#56C02B'],['Fred, rettferdighet og velfungerende institusjoner','#00689D'],['Samarbeid for å nå målene','#19486A']];
 const ST={pub_meta:'Publisert med metadata',pub_nometa:'Publisert, metadata mangler',pub_ukjent:'Publisert, metadata ikke registrert',ikke_pub:'Ikke publisert på ssb.no',ukjent:'Publiseringsstatus ikke registrert'};
 const ORD={pub_meta:0,pub_nometa:1,pub_ukjent:2,ikke_pub:3,ukjent:4};
@@ -409,10 +417,10 @@ function match(i){
  const split=f=>`${n(i=>f(i)&&i.kat==='ren_global')} rene globale · ${n(i=>f(i)&&i.kat==='kombinert')} kombinerte · ${n(i=>f(i)&&i.kat==='ren_nasjonal')} rene nasjonale`;
  const fnAll=ROWS.filter(r=>isG(r)&&r.fn_samsvar&&r.fn_samsvar!=='Uendret').length;
  const pub=i=>i.status.startsWith('pub_'),pm=i=>i.status==='pub_meta',fn=i=>i.fn_samsvar&&i.fn_samsvar!=='Uendret';
- const K=[[IND.length,'Indikatorer i SSBs sett',split(()=>true)],[n(pub),'Publisert på ssb.no',split(pub)],[n(pm),'Publisert med metadata','Etter intern oversikt. Kombinerte må ha metadata både som global og nasjonal'],[n(fn),'Berørt av FNs revisjon i 2025',`I settet. ${fnAll} i hele FN-listen`]];
+ const K=[[IND.length,'Indikatorer på ssb.no',split(()=>true)],[n(pm),'Publisert med metadata','Etter intern oversikt. Kombinerte må ha metadata både som global og nasjonal'],[n(fn),'Berørt av FNs revisjon i 2025',`I settet. ${fnAll} i hele FN-listen`],[UPUB.length,'Nasjonale ikke publisert','I arbeidsboka, men ikke på ssb.no. Er ikke med i settet']];
  $('kpis').innerHTML=K.map(k=>`<div class="kpi"><p class="v">${k[0]}</p><p class="l">${k[1]}</p><p class="s">${k[2]}</p></div>`).join('');
  const fs=Object.values(D.meta.forslag_per_mal).reduce((a,b)=>a+b,0);
- $('kpinote').textContent=`Hver indikator telles én gang, etter tellenøkkelen i arbeidsboka. En FN-indikator som står under flere delmål, telles én gang. Utenfor settet: ${UTENFOR} FN-indikatorer som SSB ikke publiserer og ${fs} forslag fra Meld. St. 40 som ikke er laget. ${AVKLAR.length} merknader står under Om dataene.`;
+ $('kpinote').textContent=`Indikatorsettet er det som er publisert på ssb.no, telt per indikatornummer som på ssb.no. Utenfor settet: ${UTENFOR} FN-indikatornumre som SSB ikke publiserer, ${UPUB.length} nasjonale indikatorer som ikke er publisert, og ${fs} forslag fra Meld. St. 40 som ikke er laget. Merknader står under Om dataene.`;
 })();
 $('legend').innerHTML=Object.keys(ST).map(k=>`<li>${mini(k)}<span>${ST[k]}</span></li>`).join('');
 // goals
@@ -443,7 +451,7 @@ function renderDetail(){
  const el=$('detail');
  if(S.sel==null){el.innerHTML=`<h3>Detaljer</h3><p>Velg en indikator for å se publisering, metadata, FN-samsvar, kvalitetsklasse og hvem som produserer den.</p><p>Felt som ikke er registrert, står som det. Da er hullene synlige uten leting.</p>`;return}
  const i=IND[S.sel],ir=v=>v==null||v===''?'<dd class="miss">Ikke registrert</dd>':`<dd>${v}</dd>`;
- const f=[['Kategori',esc(TY[i.type])],['Delmål',esc(i.delmal)],['Publisering',esc(ST[i.status])],['Publisert dato',esc(i.publisert_dato)],['Metadata, global',i.meta_global?(i.meta_global==='ja'?'På plass':'Mangler'):null],['Metadata, nasjonal',i.meta_nasjonal?(i.meta_nasjonal==='ja'?'På plass':'Mangler'):null],['Også nummer',i.alias.length?esc(i.alias.join(', ')):null],['I det nasjonale settet',i.nasjonalt.length?i.nasjonalt.map(x=>esc(x[0])+(x[1]?` <span style="color:#5c5c5c">(${esc(x[1].toLowerCase())})</span>`:'')).join('<br>'):null],['I Statistical Annex 2026',i.annex2026?(i.annex2026==='ja'?'Ja':'Nei'):null],['FN-revisjonen 2025',esc(FNS[i.fn_samsvar]||'')],['Kvalitetsklasse',i.kvalitetsklasse?'Klasse '+i.kvalitetsklasse:'Ikke vurdert'],['Evaluering',i.tax.evaluering.length?esc(i.tax.evaluering.join(', ')):'Ikke vurdert'],['Utviklingsområde',i.tax.utv.length?esc(i.tax.utv.join('; ')):'Ikke vurdert'],['Strategisk prioritering',i.tax.strategisk.length?esc(i.tax.strategisk.join('; ')):'Ikke vurdert'],['Fordeling',[['Tid',i.tax.tid],['Geografi',i.tax.geo],['Gruppe',i.tax.gruppe]].filter(x=>x[1].length).map(x=>x[0]+': '+esc(x[1].join(', '))).join('<br>')||'Ikke vurdert'],['Trippel bunnlinje',i.tax.tbl.length?esc(i.tax.tbl.join(', ')):'Ikke vurdert'],['Politiske initiativ (via delmål)',i.tax.initiativ.length?i.tax.initiativ.map(esc).join('<br>'):null],['Produsent',esc(i.produsent)],['SSB-seksjon',esc(i.ssb_seksjon)],['Custodian agency',esc(i.custodian)],['Lenke',i.lenke?`<a href="${esc(i.lenke)}">${i.lenke.includes('statbank')?'Tabell i Statistikkbanken':'Side på ssb.no'}</a>`:null]];
+ const f=[['Kategori',esc(TY[i.type])],['Delmål',esc(i.delmal)],['Publisering',esc(ST[i.status])],['Publisert dato',esc(i.publisert_dato)],['Metadata, global',i.meta_global?(i.meta_global==='ja'?'På plass':'Mangler'):null],['Metadata, nasjonal',i.meta_nasjonal?(i.meta_nasjonal==='ja'?'På plass':'Mangler'):null],['Også nummer',i.alias.length?esc(i.alias.join(', ')):null],['I det nasjonale settet',i.nasjonalt.length?i.nasjonalt.map(x=>esc(x[0])+(x[1]?` <span style="color:#5c5c5c">(${esc(x[1].toLowerCase())})</span>`:'')).join('<br>'):null],['I Statistical Annex 2026',i.annex2026?(i.annex2026==='ja'?'Ja':'Nei'):null],['FN-revisjonen 2025',esc(FNS[i.fn_samsvar]||'')],['Taksonomi','<span class="kib">KI-forslag</span> <span style="font-weight:400">Ikke vurdert av departementene</span>'],['Kvalitetsklasse',i.kvalitetsklasse?'Klasse '+i.kvalitetsklasse:'Ikke vurdert'],['Evaluering',i.tax.evaluering.length?esc(i.tax.evaluering.join(', ')):'Ikke vurdert'],['Utviklingsområde',i.tax.utv.length?esc(i.tax.utv.join('; ')):'Ikke vurdert'],['Strategisk prioritering',i.tax.strategisk.length?esc(i.tax.strategisk.join('; ')):'Ikke vurdert'],['Fordeling',[['Tid',i.tax.tid],['Geografi',i.tax.geo],['Gruppe',i.tax.gruppe]].filter(x=>x[1].length).map(x=>x[0]+': '+esc(x[1].join(', '))).join('<br>')||'Ikke vurdert'],['Trippel bunnlinje',i.tax.tbl.length?esc(i.tax.tbl.join(', ')):'Ikke vurdert'],['Politiske initiativ (via delmål)',i.tax.initiativ.length?i.tax.initiativ.map(esc).join('<br>'):null],['Produsent',esc(i.produsent)],['SSB-seksjon',esc(i.ssb_seksjon)],['Custodian agency',esc(i.custodian)],['Lenke',i.lenke?`<a href="${esc(i.lenke)}">${i.lenke.includes('statbank')?'Tabell i Statistikkbanken':'Side på ssb.no'}</a>`:null]];
  const hide=i.kat==='ren_global'?['Publisert dato','Metadata, nasjonal','Lenke','I det nasjonale settet']:i.kat==='ren_nasjonal'?['I Statistical Annex 2026','FN-revisjonen 2025','Custodian agency','Metadata, global','Også nummer','I det nasjonale settet']:[];
  if(!i.alias.length)hide.push('Også nummer');
  if(!(i.produsent||'').includes('SSB'))hide.push('SSB-seksjon');
@@ -474,9 +482,9 @@ render();
  $('lvl-nat').textContent=IND.length;
  $('avklar').innerHTML=AVKLAR.map(([r,g])=>`<li>${esc(r.id||'Uten nummer')} ${esc(r.navn||'')} (delmål ${esc(r.delmal)}): ${esc(g)}</li>`).join('');
  $('ute-n').textContent=UTENFOR;
+ {const k=D.meta.forslag_klasse;if(k)$('fkl').textContent=`Av de ${k['1']+k['2']+k['3']+k.ingen} unike forslagene fra Meld. St. 40 som ikke er laget, er ${k['1']} i klasse 1, ${k['2']} i klasse 2 og ${k['3']} i klasse 3. ${k.ingen} har ingen klasse i indikatorrapporten.`;}
  $('om-ver').textContent=D.meta.versjon?`versjon ${D.meta.versjon} (${D.meta.dato})`:`per ${D.meta.dato}`;
- const pubU=IND.filter(i=>i.status.startsWith('pub_')),aliasPub=pubU.flatMap(u=>u.alias.filter(a=>ROWS.some(r=>isG(r)&&r.id===a&&r.pub_ssb&&r.pub_ssb!=='Ikke publisert')));
- $('om-avst').textContent=`ssb.no teller indikatornumre og kommer til ${pubU.length+aliasPub.length} publiserte indikatorer. Her telles ${pubU.length}, fordi ${aliasPub.join(', ')} er samme FN-indikator som et annet nummer og telles under det.`;
+ $('om-avst').textContent=`Settet har ${IND.length} indikatornumre, det samme som ssb.no: ${IND.filter(i=>i.kat==='ren_global').length} bare på ssb.no/sdg, ${IND.filter(i=>i.kat==='kombinert').length} begge steder og ${IND.filter(i=>i.kat==='ren_nasjonal').length} bare på ssb.no/baerekraftsmaalene. ${UPUB.length} nasjonale indikatorer i arbeidsboka er ikke publisert og er ikke med.`;
  const G2=[['Ny – ikke i SharePoint-lista','Nye indikatorer som mangler i SSBs liste','Må legges inn og vurderes.'],['Erstattet i 2025-revisjonen – SharePoint-info ikke overført','Erstattet med ny indikator med samme nummer','SSBs opplysninger gjelder den gamle indikatoren og er ikke overført.'],['Revidert i 2025-revisjonen – kontroller','Revidert innhold','Definisjonen er endret. Beregningen må kontrolleres.'],['Endret ordlyd i 2025-revisjonen','Endret ordlyd','Bare formuleringen er endret. Navnet bør oppdateres.']];
  let tot=0;
  $('rev').innerHTML=G2.map(g=>{const l=ROWS.filter(r=>isG(r)&&r.fn_samsvar===g[0]);tot+=l.length;const inn=l.filter(r=>ID2U.has(r.id)).length;return `<div class="grp"><h3>${g[1]} (${l.length}, ${inn} i settet)</h3><p>${g[2]}</p><div class="chips">${l.map(r=>{const u=ID2U.get(r.id);return u?`<button type="button" class="chip" data-k="${u.k}" title="${esc(r.navn||r.navn_en||'')}">${esc(r.id)}</button>`:`<span class="chip off" title="Ikke i SSBs sett: ${esc(r.navn||r.navn_en||'')}">${esc(r.id)}</span>`}).join('')}</div></div>`}).join('');
@@ -543,7 +551,7 @@ render();
 (function(){
  const DM=D.delmal||[],PR=D.prioriteringer||[],KS=D.ks||[];
  if(!DM.length){$('vurdering-mangler').innerHTML='<p class="shown">Dataene har ikke regjeringens vurdering ennå. Oppdater med en arbeidsbok som har fanen Status Meld. St. 35.</p>';}
- const KAT=[['Nådd','#dbe8ef','#1a1a1a',''],['Nærme, men med forbedringspotensial','#8db4c9','#1a1a1a',''],['Ikke nådd, stort forbedringspotensial','#2c5e7a','#ffffff',''],['Ikke vurdert','#ffffff','#5c5c5c','1px dashed #8a8a8a']];
+ const KAT=[['Nådd','#dbe8ef','#1a1a1a',''],['Nærme, men med forbedringspotensial','#8db4c9','#1a1a1a',''],['Ikke nådd, stort forbedringspotensial','#2c5e7a','#ffffff',''],['Ikke vurdert i meldingen (delmål med bokstav, vurderes i VNR 2026)','#ffffff','#5c5c5c','1px dashed #8a8a8a']];
  const kat=m=>KAT.find(k=>k[0]===m)||KAT[3];
  const PIL={'Positiv':'↗','Stagnert':'→','Negativ':'↘'};
  $('vlegend').innerHTML=KAT.map(k=>`<li><span class="vsw" style="background:${k[1]};${k[3]?'border:'+k[3]:''}"></span>${esc(k[0])}</li>`).join('')+'<li>Utvikling: ↗ positiv · → stagnert · ↘ negativ</li>';
@@ -573,7 +581,7 @@ render();
  const FB=['Nærme, men med forbedringspotensial','Ikke nådd, stort forbedringspotensial'];
  const gap=DM.filter(d=>FB.includes(d.maloppnaelse)).map((d,o)=>{const l=perDM.get(d.delmal)||[];return {d,o,n:l.length,m:l.filter(i=>i.status==='pub_meta').length,k:(ksDM.get(d.delmal)||[]).length}}).sort((a,b)=>a.n-b.n||a.o-b.o);
  const uten=gap.filter(x=>x.n===0).length;
- $('gap-ingress').textContent=`Regjeringen ser forbedringspotensial i ${gap.length} delmål. For ${uten} av dem har SSB ingen indikator i settet. Tabellen viser delmålene med færrest indikatorer først. Velg en rad for å se delmålet.`;
+ $('gap-ingress').textContent=`Av de 126 delmålene som er vurdert i meldingen, ser regjeringen forbedringspotensial i ${gap.length}. For ${uten} av dem har SSB ingen indikator i settet. Tabellen viser delmålene med færrest indikatorer først. Velg en rad for å se delmålet.`;
  $('gap').innerHTML=gap.map(x=>`<tr data-d="${esc(x.d.delmal)}"><td class="nr">${esc(x.d.delmal)}</td><td>${esc(x.d.maloppnaelse)}</td><td>${esc(x.d.utvikling||'–')}</td><td style="text-align:right${x.n===0?';font-weight:700':''}">${x.n}</td><td style="text-align:right">${x.m}</td><td style="text-align:right">${x.k}</td></tr>`).join('');
  $('gap').addEventListener('click',e=>{const r=e.target.closest('tr');if(!r)return;valgt=r.dataset.d;grid();detalj();$('vgrid').scrollIntoView({behavior:'smooth'})});
  // prioriteringer

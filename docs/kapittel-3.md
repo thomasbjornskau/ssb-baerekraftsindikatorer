@@ -15,13 +15,13 @@ Indikatorene nummereres etter mål, delmål og løpenummer.
 
 Delmål med bokstav (som 3.a) er FNs delmål om virkemidler for gjennomføring. De må ikke forveksles med nasjonale indikatorer: 1.a.2 er en global indikator under delmål 1.a, mens 1.2.a er en nasjonal indikator under delmål 1.2.
 
-Noen FN-indikatorer står under flere delmål, med ulike nummer. Et eksempel er 1.5.3, 11.b.1 og 13.1.2. De telles som én indikator, se [kapittel 2](kapittel-2.md).
+Noen FN-indikatorer står under flere delmål, med ulike nummer. Et eksempel er 1.5.3, 11.b.1 og 13.1.2. Hvert nummer telles for seg, se [kapittel 2](kapittel-2.md).
 
 <span class="ks">KS: Det finnes ikke en skrevet regel for hvilken bokstav en ny nasjonal indikator får, eller om en bokstav kan gjenbrukes når en indikator tas ut. Forslag: Nye indikatorer får neste ledige bokstav under delmålet, og bokstaver gjenbrukes ikke.</span>
 
 ### Når FN endrer listen
 
-FN gjennomgår indikatorlisten grundig hvert femte år og gjør mindre justeringer hvert år. Ved revisjonen i 2025 ble SSBs liste sammenlignet tekst for tekst med FN-listen. Resultatet:
+FN-resolusjonen om indikatorrammeverket fastsatte grundige gjennomganger i 2020 og 2025. I tillegg justeres listen årlig, sist i mars 2026 (E/CN.3/2026/12). Etter 2025-revisjonen ble SSBs interne indikatorliste i SharePoint sammenlignet tekst for tekst med FN-listen. Resultatet:
 
 | Utfall | Antall | Hva gjøres |
 | --- | --- | --- |

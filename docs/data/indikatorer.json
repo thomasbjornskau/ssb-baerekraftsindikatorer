@@ -1,8 +1,8 @@
 {
  "meta": {
-  "kilde": "Bærekraftsindikatorer – all informasjon, versjon 3.4 (18.12.2026), fanen Vurdering",
-  "dato": "18.12.2026",
-  "versjon": "3.4",
+  "kilde": "Bærekraftsindikatorer – all informasjon, versjon 3.6 (21.12.2026), fanen Vurdering",
+  "dato": "21.12.2026",
+  "versjon": "3.6",
   "forslag_per_mal": {
    "1": 12,
    "2": 6,
@@ -21,6 +21,12 @@
    "15": 27,
    "16": 17,
    "17": 19
+  },
+  "forslag_klasse": {
+   "1": 16,
+   "2": 74,
+   "3": 131,
+   "ingen": 9
   },
   "forslag_rader": 236,
   "henvisninger": 13
@@ -14352,10 +14358,10 @@
    "type": "global",
    "navn": "Gjennomsnittlig surhetsgrad i havet (pH) målt ved et avtalt antall representative målestasjoner",
    "navn_en": "Average marine acidity (pH) measured at agreed suite of representative sampling stations",
-   "status": "pub_ukjent",
+   "status": "pub_nometa",
    "publisert": "ja",
    "publisert_dato": null,
-   "metadata": null,
+   "metadata": "nei",
    "annex2026": "ja",
    "fn_samsvar": "Uendret",
    "kvalitetsklasse": null,
@@ -14370,7 +14376,7 @@
    "pub_ssb": "Kun global",
    "pub_global": "ja",
    "pub_nasjonal": "nei",
-   "meta_global": null,
+   "meta_global": "nei",
    "meta_nasjonal": null,
    "tbl": null,
    "strategisk": null,
@@ -18383,7 +18389,7 @@
    "mal": 17,
    "delmal": "17.19",
    "type": "global",
-   "navn": "Folke- og boligtelling siste ti år; registrering av fødsler og dødsfall (17.19.2.a og 17.19.2.b)",
+   "navn": "17.19.2.a: Har utført minst én folke- og boligtelling i løpet av de ti siste årene\n17.19.2.b: Har registrert 100 prosent av alle fødsler og 80 prosent av alle dødsfall",
    "navn_en": "Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100 per cent birth registration and 80 per cent death registration",
    "status": "pub_meta",
    "publisert": "ja",

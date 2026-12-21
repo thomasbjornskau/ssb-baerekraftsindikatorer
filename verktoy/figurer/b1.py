@@ -25,10 +25,10 @@ r(440,735,960,240,D1,D2,1)
 t(1368,758,"NORGE",15,OS,"600",GR,"end")
 # left labels
 rows=[(1,215,"Mål","17","i Agenda 2030 (2015)"),(2,395,"Delmål","169","under de 17 målene"),
-      (3,575,"Globale indikatorer","234","unike, revidert i 2025"),(4,760,"SSBs indikatorsett","265","34 rene globale · 75 kombinerte")]
+      (3,575,"Globale indikatorer","234","unike, revidert i 2025"),(4,760,"SSBs indikatorsett","252","35 rene globale · 79 kombinerte")]
 for n,y,name,num,sub in rows:
     mark(80,y+12,n); t(108,y+20,name,24,RB,"bold"); t(108,y+76,num,52,TC,"bold"); t(108,y+106,sub,17,OS,"normal",GR)
-t(108,760+130,"156 rene nasjonale",17,OS,"normal",GR); t(108,760+164,"+ 230 forslag som ikke",17,OS,"normal",GR); t(108,760+188,"er etablert",17,OS,"normal",GR)
+t(108,760+130,"138 rene nasjonale",17,OS,"normal",GR); t(108,760+164,"+ 230 forslag som ikke",17,OS,"normal",GR); t(108,760+188,"er etablert",17,OS,"normal",GR)
 # connectors (structure)
 l(680,300,680,395); l(740,485,740,575); l(1160,485,1160,575); l(500,485,500,772)
 o.append(f'<polyline points="1370,440 1385,440 1385,836 1360,836" fill="none" stroke="{D5}" stroke-width="2"/>')
@@ -47,7 +47,7 @@ r(1440,180,420,806,D1,"none",0,rx=2); r(1440,180,420,5,G4,"none",0,rx=0)
 pts=[("Mål",["17 bærekraftsmål i Agenda 2030,","vedtatt av FN i 2015."]),
      ("Delmål",["169 delmål. Nummereres med","målet foran: 3.5."]),
      ("Globale indikatorer",["234 unike indikatorer, vedtatt","i 2017 og revidert i 2025.","Felles for alle land."]),
-     ("SSBs indikatorsett",["265 indikatorer, telt én gang:","rene globale, kombinerte (publisert","både som global og nasjonal) og","rene nasjonale med bokstav.","230 forslag er ikke etablert."])]
+     ("SSBs indikatorsett",["252 indikatornumre på ssb.no:","rene globale, kombinerte (publisert","både som global og nasjonal) og","rene nasjonale med bokstav.","230 forslag er ikke etablert."])]
 y=232
 for i,(h,lines) in enumerate(pts,1):
     mark(1475,y-7,i); t(1502,y,h,20,RB,"bold")

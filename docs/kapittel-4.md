@@ -98,11 +98,10 @@ Status bruker registreringen i arbeidsboka, etter SSBs interne oversikt. En komb
 
 | I status | Betyr | Indikatorer |
 | --- | --- | --- |
-| Publisert med metadata | Publisert, og metadata er på plass | 173 |
-| Publisert, metadata mangler | Publisert, men metadata mangler, helt eller delvis | 73 |
-| Publisert, metadata ikke registrert | Publisert, men metadata er ikke registrert | 1 |
-| Ikke publisert | Nasjonal indikator som ikke er publisert på ssb.no | 12 |
-| Publiseringsstatus ikke registrert | Nasjonal indikator uten nummer og publiseringsstatus | 6 |
+| Publisert med metadata | Publisert, og metadata er på plass | 178 |
+| Publisert, metadata mangler | Publisert, men metadata mangler, helt eller delvis | 74 |
+
+Tallene er indikatornumre i settet (252). De 18 nasjonale indikatorene som ikke er publisert, er ikke med.
 
 Status kontrollerer ikke innholdet i boksene.
 

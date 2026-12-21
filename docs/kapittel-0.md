@@ -10,7 +10,7 @@ FNs medlemsland vedtok Agenda 2030 i 2015. Agendaen har 17 bærekraftsmål og 16
 
 ### Mål, delmål og indikatorer
 
-Hvert bærekraftsmål har flere delmål. For å følge med på utviklingen vedtok FN i 2017 et globalt indikatorrammeverk. Etter revisjonen i 2025 har rammeverket 234 unike indikatorer.
+Hvert bærekraftsmål har flere delmål. For å følge med på utviklingen vedtok FN i 2017 et globalt indikatorrammeverk. Etter 2025-revisjonen og 2026-justeringene har rammeverket 234 unike indikatorer.
 
 Indikatorene nummereres etter mål og delmål. Eksempel:
 
@@ -37,13 +37,15 @@ Mange globale indikatorer brukes også i det nasjonale settet. De fleste er uend
 
 ### SSBs indikatorsett
 
-SSBs indikatorsett består av 265 indikatorer, og 247 av dem er publisert på ssb.no. Hver indikator telles én gang:
+SSBs indikatorsett er indikatorene som er publisert på ssb.no: 252 indikatornumre. Hvert nummer telles én gang, slik ssb.no teller:
 
 | Kategori | Antall | Forklaring |
 | --- | --- | --- |
-| Ren global | 34 | Global indikator som er publisert bare på ssb.no/sdg |
-| Kombinert | 75 | Global indikator som også er publisert i det nasjonale settet |
-| Ren nasjonal | 156 | Nasjonal indikator med bokstav. 138 er publisert |
+| Ren global | 35 | Global indikator som er publisert bare på ssb.no/sdg |
+| Kombinert | 79 | Global indikator som også er publisert i det nasjonale settet |
+| Ren nasjonal | 138 | Nasjonal indikator med bokstav |
+
+I tillegg har arbeidsboka 18 nasjonale indikatorer som ikke er publisert. De er ikke med i settet.
 
 I eksempelet over er 3.5.2 en ren global indikator, og 3.5.a og 3.5.b er rene nasjonale. 3.5.1 publiseres ikke av SSB og er ikke med i settet.
 
@@ -65,7 +67,7 @@ SSB publiserer indikatorene på [ssb.no/baerekraftsmaalene](https://www.ssb.no/b
 
 ### Endringer i FNs indikatorliste
 
-FN gjennomgår indikatorlisten hvert femte år og gjør mindre justeringer årlig. Etter revisjonen i 2025 må 35 indikatorer i FN-listen følges opp. 9 av dem er i SSBs indikatorsett. Kapittel 3 beskriver hvordan endringene håndteres.
+FN-resolusjonen om indikatorrammeverket fastsatte grundige gjennomganger i 2020 og 2025, og listen justeres i tillegg årlig. Etter revisjonen i 2025 må 35 indikatorer i FN-listen følges opp. 9 av dem er i SSBs indikatorsett. Kapittel 3 beskriver hvordan endringene håndteres.
 
 ### Status
 

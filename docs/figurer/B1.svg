@@ -28,9 +28,9 @@
 <circle cx="80" cy="772" r="15" fill="#274247" stroke="none" stroke-width="1"/>
 <text x="80" y="778" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
 <text x="108" y="780" font-family="Roboto, Arial, sans-serif" font-size="24" font-weight="bold" fill="#274247" text-anchor="start">SSBs indikatorsett</text>
-<text x="108" y="836" font-family="Roboto Condensed, Arial Narrow, Arial, sans-serif" font-size="52" font-weight="bold" fill="#274247" text-anchor="start">265</text>
-<text x="108" y="866" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">34 rene globale · 75 kombinerte</text>
-<text x="108" y="890" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">156 rene nasjonale</text>
+<text x="108" y="836" font-family="Roboto Condensed, Arial Narrow, Arial, sans-serif" font-size="52" font-weight="bold" fill="#274247" text-anchor="start">252</text>
+<text x="108" y="866" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">35 rene globale · 79 kombinerte</text>
+<text x="108" y="890" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">138 rene nasjonale</text>
 <text x="108" y="924" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">+ 230 forslag som ikke</text>
 <text x="108" y="948" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#5e787a" text-anchor="start">er etablert</text>
 <line x1="680" y1="300" x2="680" y2="395" stroke="#274247" stroke-width="2"/>
@@ -85,7 +85,7 @@
 <circle cx="1475" cy="628" r="15" fill="#274247" stroke="none" stroke-width="1"/>
 <text x="1475" y="634" font-family="Roboto, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
 <text x="1502" y="635" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="bold" fill="#274247" text-anchor="start">SSBs indikatorsett</text>
-<text x="1502" y="667" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">265 indikatorer, telt én gang:</text>
+<text x="1502" y="667" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">252 indikatornumre på ssb.no:</text>
 <text x="1502" y="692" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">rene globale, kombinerte (publisert</text>
 <text x="1502" y="717" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">både som global og nasjonal) og</text>
 <text x="1502" y="742" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="normal" fill="#274247" text-anchor="start">rene nasjonale med bokstav.</text>

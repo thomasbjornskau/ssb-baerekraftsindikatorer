@@ -49,14 +49,14 @@
     const g = (r, k) => (C[k] == null || C[k] < 0 || C[k] >= r.length) ? null : r[C[k]];
     const inds = [], forslag = {}, feil = [];
     for (let m = 1; m <= 17; m++) forslag[String(m)] = 0;
-    let forslagRader = 0, henv = 0;
+    let forslagRader = 0, henv = 0; const fklasse = { '1': 0, '2': 0, '3': 0, ingen: 0 };
     rader.slice(hi + 1).forEach((r, n) => {
       if (!r || r[0] == null || (g(r, 'mal') == null && g(r, 'navn') == null)) return;
       const t = TYPEMAP[s(g(r, 'type'))];
       if (!t) { feil.push(`Rad ${n + hi + 2}: ukjent type «${g(r, 'type')}»`); return; }
       const mal = parseInt(g(r, 'mal'), 10);
       const uv = g(r, 'unik'), unik = typeof uv === 'number' ? Math.trunc(uv) : null;
-      if (t === 'forslag') { forslagRader++; if (unik === 1) forslag[String(mal)]++; return; }
+      if (t === 'forslag') { forslagRader++; if (unik === 1) { forslag[String(mal)]++; const fq = g(r, 'kvalitet'); fklasse[typeof fq === 'number' ? String(Math.trunc(fq)) : 'ingen']++; } return; }
       if (t === 'henvisning') { henv++; return; }
       const pubSsb = s(g(r, 'pub_ssb')), mi = g(r, 'meta_intern');
       const metaG = metaflagg(mi, 'Global'), metaN = metaflagg(mi, 'Nasjonal');
@@ -86,7 +86,7 @@
       });
     });
     const metaObj = { kilde: versjonTekst ? `Bærekraftsindikatorer – all informasjon, versjon ${versjonTekst} (${datoTekst}), fanen Vurdering` : `Bærekraftsindikatorer – all informasjon (arbeidsbok, ${datoTekst}), fanen Vurdering`,
-      dato: datoTekst, versjon: versjonTekst || null, forslag_per_mal: forslag, forslag_rader: forslagRader, henvisninger: henv };
+      dato: datoTekst, versjon: versjonTekst || null, forslag_per_mal: forslag, forslag_klasse: fklasse, forslag_rader: forslagRader, henvisninger: henv };
     return { data: { meta: metaObj, indikatorer: inds }, feil };
   }
 

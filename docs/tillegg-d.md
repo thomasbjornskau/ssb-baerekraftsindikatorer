@@ -9,7 +9,7 @@
 | Indikator | En måling som følger utviklingen for et delmål, nummerert som 1.2.2 |
 | Global indikator | Indikator fra FNs globale indikatorrammeverk |
 | Nasjonal spesifisering | Utsnitt eller nasjonal tilpasning av en global indikator, med samme nummer. Arbeidsboka kaller radene «nasjonal variant (gjenbruk)» og beskriver forholdet i kolonnen «Forhold til global indikator» |
-| Tellenøkkel | Arbeidsbokas nøkkel for unik indikator. Rader med samme nøkkel er samme indikator |
+| Tellenøkkel | Arbeidsbokas nøkkel for unik indikator. For globale indikatorer bygger den på UNSD-koden. Status teller i stedet per indikatornummer |
 | Nasjonal indikator | Egen norsk indikator for et delmål, med bokstav som 1.2.a |
 | Forslag | Indikator foreslått i Meld. St. 40 som ikke er etablert |
 | Målepunkt | Det Meld. St. 40 foreslår å måle for et delmål. SSB lager indikatorene som svarer til målepunktene |

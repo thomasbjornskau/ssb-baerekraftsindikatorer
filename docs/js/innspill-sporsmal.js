@@ -25,9 +25,10 @@ window.INNSPILL_SPORSMAL = {
   "ks": [
    "Er inndelingen i rene globale, kombinerte og rene nasjonale riktig, og er det riktig at kategorien følger publiseringen på ssb.no?",
    "Er «nasjonal spesifisering» et nyttig samlebegrep for utsnitt og nasjonale tilpasninger, eller bør veilederen bare bruke arbeidsbokas begreper?",
-   "Skal indikatorsettet regnes som 265 (med upubliserte nasjonale indikatorer) eller 247 (bare publiserte)?",
+   "Er det riktig at indikatorsettet er det som er publisert på ssb.no (252), og at upubliserte nasjonale indikatorer holdes utenfor?",
    "Hva skal skje med de seks nasjonale indikatorene uten nummer?",
-   "Hva er riktig forhold for raden under 13.1.2 som er merket uavklart?"
+   "Bruker indikatorrapporten feil nummer for raden under 13.1.2, og hører den til 13.1.3?",
+   "Skal tellenøkkelen i arbeidsboka bygge på indikatornummeret i stedet for UNSD-koden?"
   ]
  },
  "k3": {

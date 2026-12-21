@@ -91,6 +91,7 @@ def rens(rader, dato_tekst=None, versjon_tekst=None):
     inds, feil = [], []
     forslag = {str(m): 0 for m in range(1, 18)}
     forslag_rader = henv = 0
+    fklasse = {'1': 0, '2': 0, '3': 0, 'ingen': 0}
     for n, r in enumerate(rader[hi + 1:], start=hi + 2):
         if not r or r[0] is None or (g(r, 'mal') is None and g(r, 'navn') is None):
             continue
@@ -104,6 +105,8 @@ def rens(rader, dato_tekst=None, versjon_tekst=None):
             forslag_rader += 1
             if unik == 1:
                 forslag[str(mal)] += 1
+                q = g(r, 'kvalitet')
+                fklasse[str(int(q)) if isinstance(q, (int, float)) else 'ingen'] += 1
             continue
         if t == 'henvisning':
             henv += 1; continue
@@ -143,7 +146,7 @@ def rens(rader, dato_tekst=None, versjon_tekst=None):
         })
     meta = {'kilde': f'Bærekraftsindikatorer – all informasjon, versjon {versjon_tekst} ({dato_tekst}), fanen Vurdering'
             if versjon_tekst else f'Bærekraftsindikatorer – all informasjon (arbeidsbok, {dato_tekst}), fanen Vurdering',
-            'dato': dato_tekst, 'versjon': versjon_tekst, 'forslag_per_mal': forslag, 'forslag_rader': forslag_rader,
+            'dato': dato_tekst, 'versjon': versjon_tekst, 'forslag_per_mal': forslag, 'forslag_klasse': fklasse, 'forslag_rader': forslag_rader,
             'henvisninger': henv}
     return {'meta': meta, 'indikatorer': inds}, feil
 
